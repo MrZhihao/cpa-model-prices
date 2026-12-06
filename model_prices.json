@@ -294,6 +294,7 @@
   },
   "aiand/deepseek-ai/deepseek-v4-pro": {
     "cache_read_input_token_cost": 2.5E-7,
+    "deprecation_date": "2026-12-01",
     "input_cost_per_token": 0.000001,
     "litellm_provider": "aiand",
     "max_input_tokens": 1048576,
@@ -301,6 +302,7 @@
     "mode": "chat",
     "output_cost_per_token": 0.0000025,
     "source": "https://api.aiand.com/v1/models",
+    "successor_model": "aiand/deepseek-ai/deepseek-v4-pro-0813",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -465,6 +467,7 @@
   },
   "aiand/qwen/qwen3.6-27b": {
     "cache_read_input_token_cost": 2E-7,
+    "deprecation_date": "2026-12-01",
     "input_cost_per_token": 3.2E-7,
     "litellm_provider": "aiand",
     "max_input_tokens": 262144,
@@ -472,6 +475,7 @@
     "mode": "chat",
     "output_cost_per_token": 0.0000032,
     "source": "https://api.aiand.com/v1/models",
+    "successor_model": "aiand/qwen/qwen3.8-27b",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -76827,6 +76831,7 @@
     "supports_audio_input": false,
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false
   },
   "gemini-2.5-pro": {
@@ -76926,6 +76931,7 @@
     "supports_parallel_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
+    "supports_speech_metadata": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
@@ -79065,6 +79071,7 @@
     "supports_audio_input": false,
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false,
     "tpm": 4000000
   },
@@ -79176,6 +79183,7 @@
     "supports_function_calling": false,
     "supports_prompt_caching": true,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": false,
@@ -79728,6 +79736,7 @@
     ],
     "supports_function_calling": false,
     "supports_response_schema": false,
+    "supports_speech_metadata": false,
     "supports_web_search": false,
     "tpm": 4000000
   },
@@ -80321,7 +80330,8 @@
     "supported_endpoints": [
       "/v1/audio/speech"
     ],
-    "supports_prompt_caching": false
+    "supports_prompt_caching": false,
+    "supports_speech_metadata": true
   },
   "gemini/gemini-3.8-flash-tts": {
     "input_cost_per_token": 5E-7,
@@ -80341,7 +80351,8 @@
     "supported_endpoints": [
       "/v1/audio/speech"
     ],
-    "supports_prompt_caching": false
+    "supports_prompt_caching": false,
+    "supports_speech_metadata": true
   },
   "gemini/gemini-3.8-live": {
     "input_cost_per_audio_token": 0.000003,
@@ -125351,7 +125362,8 @@
     "mode": "audio_speech",
     "output_cost_per_audio_token": 0.00001,
     "output_cost_per_token": 0.00001,
-    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supports_speech_metadata": true
   },
   "vertex_ai/gemini-2.5-flash-tts": {
     "input_cost_per_token": 5E-7,
@@ -125360,7 +125372,8 @@
     "mode": "audio_speech",
     "output_cost_per_audio_token": 0.00001,
     "output_cost_per_token": 0.00001,
-    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supports_speech_metadata": true
   },
   "vertex_ai/gemini-2.5-pro-tts": {
     "input_cost_per_token": 0.000001,
@@ -125369,7 +125382,8 @@
     "mode": "audio_speech",
     "output_cost_per_audio_token": 0.00002,
     "output_cost_per_token": 0.00002,
-    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supports_speech_metadata": true
   },
   "vertex_ai/gemini-3-flash-preview": {
     "cache_read_input_audio_token_cost": 1E-7,
@@ -125807,7 +125821,8 @@
     "mode": "audio_speech",
     "output_cost_per_audio_token": 0.00002,
     "output_cost_per_token": 0.00002,
-    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing"
+    "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
+    "supports_speech_metadata": true
   },
   "vertex_ai/gemini-3.1-pro-preview": {
     "cache_read_input_token_cost": 2E-7,
@@ -126446,7 +126461,8 @@
     "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
-    ]
+    ],
+    "supports_speech_metadata": true
   },
   "vertex_ai/gemini-3.8-flash-tts": {
     "input_cost_per_token": 5E-7,
@@ -126459,7 +126475,8 @@
     "source": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
     "supported_endpoints": [
       "/v1/audio/speech"
-    ]
+    ],
+    "supports_speech_metadata": true
   },
   "vertex_ai/gemini-3.8-live": {
     "gemini_audio_only_live": true,
