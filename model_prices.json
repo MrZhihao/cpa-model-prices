@@ -15632,8 +15632,10 @@
     "supported_output_modalities": [
       "text"
     ],
+    "supports_max_completion_tokens": false,
     "supports_native_streaming": true,
-    "supports_pdf_input": false
+    "supports_pdf_input": false,
+    "supports_stream_options": false
   },
   "azure_ai/Cohere-Embed-V5-Fast": {
     "deprecation_date": "2027-08-10",
@@ -19286,7 +19288,9 @@
     "source": "https://marketplace.microsoft.com/en/marketplace/apps/000-000.ministral-3b-2410-offer?tab=Overview",
     "successor_model": "ministral-ministral-4b-instruct",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true
   },
   "azure_ai/mistral-document-ai-2512": {
@@ -19310,7 +19314,9 @@
     "output_cost_per_token": 0.0000015,
     "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -19328,9 +19334,11 @@
     "successor_model": "azure_ai/mistral-medium-3-5",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
+    "supports_max_completion_tokens": true,
     "supports_pdf_input": false,
     "supports_reasoning": true,
     "supports_response_schema": true,
+    "supports_stream_options": true,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -19343,7 +19351,9 @@
     "output_cost_per_token": 0.000006,
     "source": "https://marketplace.microsoft.com/en/marketplace/apps/000-000.mistral-ai-large-2407-offer?tab=Overview",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true
   },
   "azure_ai/mistral-medium-2505": {
@@ -19358,7 +19368,9 @@
     "successor_model": "azure_ai/mistral-medium-3-5",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true
   },
   "azure_ai/mistral-medium-3-5": {
@@ -19378,8 +19390,10 @@
     "supported_output_modalities": [
       "text"
     ],
+    "supports_max_completion_tokens": true,
     "supports_pdf_input": false,
     "supports_response_schema": true,
+    "supports_stream_options": true,
     "supports_vision": true
   },
   "azure_ai/mistral-nemo": {
@@ -19394,7 +19408,9 @@
     "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
     "successor_model": "azure_ai/mistral-small-2503",
     "supports_function_calling": true,
-    "supports_pdf_input": false
+    "supports_max_completion_tokens": false,
+    "supports_pdf_input": false,
+    "supports_stream_options": false
   },
   "azure_ai/mistral-ocr-2505": {
     "litellm_provider": "azure_ai",
@@ -19431,7 +19447,9 @@
     "output_cost_per_token": 3E-7,
     "successor_model": "mistralai-mistral-small-4-119b-2603",
     "supports_function_calling": true,
+    "supports_max_completion_tokens": false,
     "supports_pdf_input": false,
+    "supports_stream_options": false,
     "supports_tool_choice": true,
     "supports_vision": true
   },
@@ -43213,32 +43231,16 @@
   "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna": {
     "cache_creation_input_token_cost": 3.375E-7,
     "cache_creation_input_token_cost_above_272k_tokens": 6.75E-7,
-    "cache_creation_input_token_cost_above_272k_tokens_flex": 3.3E-7,
-    "cache_creation_input_token_cost_above_272k_tokens_priority": 0.00000132,
-    "cache_creation_input_token_cost_flex": 1.65E-7,
-    "cache_creation_input_token_cost_priority": 6.6E-7,
     "cache_read_input_token_cost": 2.7E-8,
     "cache_read_input_token_cost_above_272k_tokens": 5.4E-8,
-    "cache_read_input_token_cost_above_272k_tokens_flex": 2.64E-8,
-    "cache_read_input_token_cost_above_272k_tokens_priority": 1.056E-7,
-    "cache_read_input_token_cost_flex": 1.32E-8,
-    "cache_read_input_token_cost_priority": 5.28E-8,
     "input_cost_per_token": 2.7E-7,
     "input_cost_per_token_above_272k_tokens": 5.4E-7,
-    "input_cost_per_token_above_272k_tokens_flex": 2.64E-7,
-    "input_cost_per_token_above_272k_tokens_priority": 0.000001056,
-    "input_cost_per_token_flex": 1.32E-7,
-    "input_cost_per_token_priority": 5.28E-7,
     "litellm_provider": "bedrock_mantle",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
     "output_cost_per_token": 0.00000162,
     "output_cost_per_token_above_272k_tokens": 0.00000243,
-    "output_cost_per_token_above_272k_tokens_flex": 0.000001188,
-    "output_cost_per_token_above_272k_tokens_priority": 0.000004752,
-    "output_cost_per_token_flex": 7.92E-7,
-    "output_cost_per_token_priority": 0.000003168,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.0144,
       "search_context_size_low": 0.0144,
@@ -43270,32 +43272,16 @@
   "bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra": {
     "cache_creation_input_token_cost": 0.000003375,
     "cache_creation_input_token_cost_above_272k_tokens": 0.00000675,
-    "cache_creation_input_token_cost_above_272k_tokens_flex": 0.0000033,
-    "cache_creation_input_token_cost_above_272k_tokens_priority": 0.0000132,
-    "cache_creation_input_token_cost_flex": 0.00000165,
-    "cache_creation_input_token_cost_priority": 0.0000066,
     "cache_read_input_token_cost": 2.7E-7,
     "cache_read_input_token_cost_above_272k_tokens": 5.4E-7,
-    "cache_read_input_token_cost_above_272k_tokens_flex": 2.64E-7,
-    "cache_read_input_token_cost_above_272k_tokens_priority": 0.000001056,
-    "cache_read_input_token_cost_flex": 1.32E-7,
-    "cache_read_input_token_cost_priority": 5.28E-7,
     "input_cost_per_token": 0.0000027,
     "input_cost_per_token_above_272k_tokens": 0.0000054,
-    "input_cost_per_token_above_272k_tokens_flex": 0.00000264,
-    "input_cost_per_token_above_272k_tokens_priority": 0.00001056,
-    "input_cost_per_token_flex": 0.00000132,
-    "input_cost_per_token_priority": 0.00000528,
     "litellm_provider": "bedrock_mantle",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
     "output_cost_per_token": 0.0000162,
     "output_cost_per_token_above_272k_tokens": 0.0000243,
-    "output_cost_per_token_above_272k_tokens_flex": 0.00001188,
-    "output_cost_per_token_above_272k_tokens_priority": 0.00004752,
-    "output_cost_per_token_flex": 0.00000792,
-    "output_cost_per_token_priority": 0.00003168,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.0144,
       "search_context_size_low": 0.0144,
@@ -80912,7 +80898,7 @@
     "supports_web_search": true
   },
   "gemini-2.5-flash-preview-tts": {
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "input_cost_per_token": 5E-7,
     "input_cost_per_token_batches": 2.5E-7,
@@ -83277,7 +83263,7 @@
     "tpm": 250000
   },
   "gemini/gemini-2.5-flash-preview-tts": {
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "input_cost_per_token": 5E-7,
     "input_cost_per_token_batches": 2.5E-7,
@@ -83378,7 +83364,7 @@
   },
   "gemini/gemini-2.5-pro-preview-tts": {
     "cache_read_input_token_cost": 1.25E-7,
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "input_cost_per_audio_token": 7E-7,
     "input_cost_per_token": 0.000001,
@@ -83943,7 +83929,7 @@
     "tpm": 250000
   },
   "gemini/gemini-3.1-flash-tts-preview": {
-    "deprecation_date": "2026-12-18",
+    "deprecation_date": "2027-01-30",
     "deprecation_source": "https://ai.google.dev/gemini-api/docs/deprecations",
     "input_cost_per_token": 0.000001,
     "input_cost_per_token_batches": 5E-7,
@@ -106496,6 +106482,38 @@
     "supports_tool_choice": true,
     "supports_vision": false
   },
+  "novita/deepseek/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6E-9,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "novita/deepseek/deepseek-v4.1-flash-1214": {
+    "cache_read_input_token_cost": 6E-9,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "novita/deepseek/deepseek_v3": {
     "input_cost_per_token": 8.900000000000001E-7,
     "litellm_provider": "novita",
@@ -106982,6 +107000,24 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "novita/moonshotai/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 0.000002,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 0.000002,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "novita/nousresearch/hermes-2-pro-llama-3-8b": {
     "input_cost_per_token": 1.4E-7,
     "litellm_provider": "novita",
@@ -107059,12 +107095,12 @@
     "supports_tool_choice": true
   },
   "novita/qwen/qwen-mt-plus": {
-    "input_cost_per_token": 2.5E-7,
+    "input_cost_per_token": 2.59E-7,
     "litellm_provider": "novita",
     "max_input_tokens": 16384,
     "max_output_tokens": 8192,
     "mode": "chat",
-    "output_cost_per_token": 7.5E-7,
+    "output_cost_per_token": 7.75E-7,
     "supports_system_messages": true
   },
   "novita/qwen/qwen2.5-7b-instruct": {
@@ -107492,6 +107528,24 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "novita/qwen/qwen4-max": {
+    "cache_creation_input_token_cost": 0.000001767,
+    "cache_creation_input_token_cost_above_1hr": 0.000002827,
+    "cache_read_input_token_cost": 7.1E-8,
+    "input_cost_per_token": 0.000001413,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000424,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "novita/sao10k/l3-70b-euryale-v2.1": {
     "input_cost_per_token": 0.00000148,
     "litellm_provider": "novita",
@@ -107849,6 +107903,22 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": false
+  },
+  "novita/zai-org/glm-5.4": {
+    "cache_read_input_token_cost": 2.6E-7,
+    "input_cost_per_token": 0.0000014,
+    "litellm_provider": "novita",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000044,
+    "source": "https://novita.ai/pricing",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "novita/zai-org/glm-5v-turbo": {
     "cache_read_input_token_cost": 2.4E-7,
