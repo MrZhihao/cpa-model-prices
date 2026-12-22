@@ -3200,6 +3200,63 @@
       "region": "us-east-1"
     }
   },
+  "anthropic.claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000008,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_1hr": 0.000008,
+    "cache_read_input_token_cost": 2E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "anthropic.claude-sonnet-4-20250514-v1:0": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_200k_tokens": 0.0000075,
@@ -3501,6 +3558,65 @@
       "model": "anthropic.claude-opus-5-5",
       "region": "us-east-1"
     }
+  },
+  "anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000004,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_read_input_token_cost": 1E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
   },
   "anthropic.claude-v1": {
     "anthropic_chat_model_config": {
@@ -6278,22 +6394,22 @@
     "supports_xhigh_reasoning_effort": true
   },
   "azure/apac/gpt-6.3-astra": {
-    "cache_creation_input_token_cost": 0.000011,
-    "cache_creation_input_token_cost_above_12hr": 0.000022,
-    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000044,
-    "cache_creation_input_token_cost_above_272k_tokens": 0.000022,
-    "cache_read_input_token_cost": 4.4E-7,
-    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
+    "cache_creation_input_token_cost": 0.000012,
+    "cache_creation_input_token_cost_above_12hr": 0.000024,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000048,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.000024,
+    "cache_read_input_token_cost": 4.8E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 9.6E-7,
     "deprecation_date": "2027-12-11",
     "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
-    "input_cost_per_token": 0.0000088,
-    "input_cost_per_token_above_272k_tokens": 0.0000176,
+    "input_cost_per_token": 0.0000096,
+    "input_cost_per_token_above_272k_tokens": 0.0000192,
     "litellm_provider": "azure",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "output_cost_per_token": 0.000044,
-    "output_cost_per_token_above_272k_tokens": 0.000066,
+    "output_cost_per_token": 0.000048,
+    "output_cost_per_token_above_272k_tokens": 0.000072,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -8078,22 +8194,22 @@
     "supports_xhigh_reasoning_effort": true
   },
   "azure/eu/gpt-6.3-astra": {
-    "cache_creation_input_token_cost": 0.000011,
-    "cache_creation_input_token_cost_above_12hr": 0.000022,
-    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000044,
-    "cache_creation_input_token_cost_above_272k_tokens": 0.000022,
-    "cache_read_input_token_cost": 4.4E-7,
-    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
+    "cache_creation_input_token_cost": 0.000012,
+    "cache_creation_input_token_cost_above_12hr": 0.000024,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000048,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.000024,
+    "cache_read_input_token_cost": 4.8E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 9.6E-7,
     "deprecation_date": "2027-12-11",
     "deprecation_source": "https://management.azure.com/subscriptions/{subscriptionId}/providers/Microsoft.CognitiveServices/locations/eastus/models?api-version=2024-10-01",
-    "input_cost_per_token": 0.0000088,
-    "input_cost_per_token_above_272k_tokens": 0.0000176,
+    "input_cost_per_token": 0.0000096,
+    "input_cost_per_token_above_272k_tokens": 0.0000192,
     "litellm_provider": "azure",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "chat",
-    "output_cost_per_token": 0.000044,
-    "output_cost_per_token_above_272k_tokens": 0.000066,
+    "output_cost_per_token": 0.000048,
+    "output_cost_per_token_above_272k_tokens": 0.000072,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -8714,7 +8830,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": false
+    "supports_web_search": true
   },
   "azure/gpt-4.1-2025-04-14": {
     "cache_read_input_token_cost": 5E-7,
@@ -8759,7 +8875,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": false
+    "supports_web_search": true
   },
   "azure/gpt-4.1-mini": {
     "cache_read_input_token_cost": 1E-7,
@@ -8804,7 +8920,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": false
+    "supports_web_search": true
   },
   "azure/gpt-4.1-mini-2025-04-14": {
     "cache_read_input_token_cost": 1E-7,
@@ -8849,7 +8965,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": false
+    "supports_web_search": true
   },
   "azure/gpt-4.1-nano": {
     "cache_read_input_token_cost": 2.5E-8,
@@ -11471,7 +11587,8 @@
     "successor_model": "azure_ai/gpt-6.1-terra",
     "supported_endpoints": [
       "/v1/chat/completions",
-      "/v1/responses"
+      "/v1/responses",
+      "/v1/decisions"
     ],
     "supported_modalities": [
       "text",
@@ -14326,7 +14443,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": false
+    "supports_web_search": true
   },
   "azure/us/gpt-4.1-mini": {
     "cache_read_input_token_cost": 1.1E-7,
@@ -14393,7 +14510,7 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_vision": true,
-    "supports_web_search": false
+    "supports_web_search": true
   },
   "azure/us/gpt-4.1-nano": {
     "cache_read_input_token_cost": 2.8E-8,
@@ -18051,6 +18168,43 @@
     "supports_xhigh_reasoning_effort": true,
     "thinking_always_on": true
   },
+  "azure_ai/claude-opus-5-6": {
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_1hr": 0.000008,
+    "cache_read_input_token_cost": 2E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000004,
+    "litellm_provider": "azure_ai",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "azure_ai/claude-opus-latest": {
     "alias_of": "azure_ai/claude-opus-5-5"
   },
@@ -18183,6 +18337,44 @@
     "supports_function_calling": true,
     "supports_max_reasoning_effort": true,
     "supports_mid_conversation_system": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
+  "azure_ai/claude-sonnet-5-6": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_read_input_token_cost": 1E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000002,
+    "litellm_provider": "azure_ai",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/claude-models",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_between_tools_thinking": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
     "supports_pdf_input": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -24895,10 +25087,10 @@
     "alias_of": "global.anthropic.claude-haiku-5-5"
   },
   "bedrock/claude-opus-latest": {
-    "alias_of": "global.anthropic.claude-opus-5-5"
+    "alias_of": "global.anthropic.claude-opus-5-6"
   },
   "bedrock/claude-sonnet-latest": {
-    "alias_of": "global.anthropic.claude-sonnet-5-5"
+    "alias_of": "global.anthropic.claude-sonnet-5-6"
   },
   "bedrock/claude_platform/claude-fable-5": {
     "anthropic_chat_model_config": {
@@ -25221,7 +25413,7 @@
       "search_context_size_medium": 0.01
     },
     "source": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing",
-    "successor_model": "bedrock/claude_platform/claude-opus-5-5",
+    "successor_model": "bedrock/claude_platform/claude-opus-5-6",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -25523,6 +25715,67 @@
     "supports_xhigh_reasoning_effort": true,
     "thinking_always_on": true
   },
+  "bedrock/claude_platform/claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000008,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_provider_config": {
+      "supports_compaction": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_1hr": 0.000008,
+    "cache_creation_input_token_cost_batches": 0.0000025,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "prompt_cache_min_tokens": 512.0,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing",
+    "supports_adaptive_thinking": true,
+    "supports_anthropic_compaction": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_low_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
+    "supports_output_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "bedrock/claude_platform/claude-sonnet-4-5": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.000006,
@@ -25555,7 +25808,7 @@
       "search_context_size_medium": 0.01
     },
     "source": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing",
-    "successor_model": "bedrock/claude_platform/claude-sonnet-5-5",
+    "successor_model": "bedrock/claude_platform/claude-sonnet-5-6",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -25727,6 +25980,69 @@
     "supports_computer_use": true,
     "supports_forced_tool_use": false,
     "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
+    "supports_output_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
+  "bedrock/claude_platform/claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000004,
+      "supports_adaptive_thinking": true,
+      "supports_between_tools_thinking": false,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_provider_config": {
+      "supports_compaction": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "prompt_cache_min_tokens": 512.0,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing#claude-platform-on-aws-pricing",
+    "supports_adaptive_thinking": true,
+    "supports_anthropic_compaction": true,
+    "supports_assistant_prefill": false,
+    "supports_between_tools_thinking": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_low_reasoning_effort": true,
     "supports_max_reasoning_effort": true,
     "supports_mid_conversation_system": true,
     "supports_native_structured_output": true,
@@ -33142,6 +33458,59 @@
     "supports_xhigh_reasoning_effort": true,
     "thinking_always_on": true
   },
+  "bedrock/us-gov-east-1/anthropic.claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000096,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000006,
+    "cache_creation_input_token_cost_above_1hr": 0.0000096,
+    "cache_read_input_token_cost": 2.4E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.0000048,
+    "input_cost_per_token_batches": 0.0000024,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000024,
+    "output_cost_per_token_batches": 0.000012,
+    "prompt_cache_min_tokens": 512.0,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "bedrock/us-gov-east-1/anthropic.claude-sonnet-4-5-20250929-v1:0": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000072,
@@ -33269,6 +33638,62 @@
     "output_cost_per_token": 0.000012,
     "prompt_cache_min_tokens": 512,
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_between_tools_thinking": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
+  "bedrock/us-gov-east-1/anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000048,
+      "supports_adaptive_thinking": true,
+      "supports_between_tools_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000003,
+    "cache_creation_input_token_cost_above_1hr": 0.0000048,
+    "cache_read_input_token_cost": 1.2E-7,
+    "input_cost_per_token": 0.0000024,
+    "input_cost_per_token_batches": 0.0000012,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000012,
+    "output_cost_per_token_batches": 0.000006,
+    "prompt_cache_min_tokens": 512.0,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-east-1/index.json",
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
@@ -34157,6 +34582,59 @@
       "region": "us-gov-west-1"
     }
   },
+  "bedrock/us-gov-west-1/anthropic.claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000096,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000006,
+    "cache_creation_input_token_cost_above_1hr": 0.0000096,
+    "cache_read_input_token_cost": 2.4E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.0000048,
+    "input_cost_per_token_batches": 0.0000024,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000024,
+    "output_cost_per_token_batches": 0.000012,
+    "prompt_cache_min_tokens": 512.0,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "bedrock/us-gov-west-1/anthropic.claude-sonnet-4-5-20250929-v1:0": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000072,
@@ -34327,6 +34805,62 @@
       "model": "anthropic.claude-sonnet-5-5",
       "region": "us-gov-west-1"
     }
+  },
+  "bedrock/us-gov-west-1/anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000048,
+      "supports_adaptive_thinking": true,
+      "supports_between_tools_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000003,
+    "cache_creation_input_token_cost_above_1hr": 0.0000048,
+    "cache_read_input_token_cost": 1.2E-7,
+    "input_cost_per_token": 0.0000024,
+    "input_cost_per_token_batches": 0.0000012,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000012,
+    "output_cost_per_token_batches": 0.000006,
+    "prompt_cache_min_tokens": 512.0,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_between_tools_thinking": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
   },
   "bedrock/us-gov-west-1/meta.llama3-70b-instruct-v1:0": {
     "deprecation_date": "2027-05-09",
@@ -47323,6 +47857,26 @@
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true
   },
+  "chatgpt/gpt-6.3-astra-law": {
+    "litellm_provider": "chatgpt",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses"
+    ],
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": false,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true
+  },
   "chatgpt/gpt-rosalind-discovery": {
     "litellm_provider": "chatgpt",
     "mode": "responses",
@@ -47908,7 +48462,7 @@
       "search_context_size_medium": 0.01
     },
     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "successor_model": "claude-opus-5-5",
+    "successor_model": "claude-opus-5-6",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -47955,7 +48509,7 @@
       "search_context_size_medium": 0.01
     },
     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "successor_model": "claude-opus-5-5",
+    "successor_model": "claude-opus-5-6",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -48392,8 +48946,67 @@
     "supports_xhigh_reasoning_effort": true,
     "thinking_always_on": true
   },
+  "claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000008,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "anthropic_provider_config": {
+      "supports_compaction": true
+    },
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_1hr": 0.000008,
+    "cache_creation_input_token_cost_batches": 0.0000025,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "anthropic",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "prompt_cache_min_tokens": 512.0,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_adaptive_thinking": true,
+    "supports_anthropic_compaction": true,
+    "supports_assistant_prefill": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_low_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
+    "supports_output_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "claude-opus-latest": {
-    "alias_of": "claude-opus-5-5"
+    "alias_of": "claude-opus-5-6"
   },
   "claude-sonnet-4-5": {
     "anthropic_chat_model_config": {
@@ -48424,7 +49037,7 @@
       "search_context_size_medium": 0.01
     },
     "source": "https://platform.claude.com/docs/en/about-claude/pricing",
-    "successor_model": "claude-sonnet-5-5",
+    "successor_model": "claude-sonnet-5-6",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -48465,7 +49078,7 @@
       "search_context_size_medium": 0.01
     },
     "source": "https://docs.anthropic.com/en/docs/about-claude/pricing",
-    "successor_model": "claude-sonnet-5-5",
+    "successor_model": "claude-sonnet-5-6",
     "supports_assistant_prefill": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
@@ -48705,8 +49318,69 @@
     "supports_xhigh_reasoning_effort": true,
     "thinking_always_on": true
   },
+  "claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000004,
+      "supports_adaptive_thinking": true,
+      "supports_between_tools_thinking": false,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "anthropic_provider_config": {
+      "supports_compaction": true
+    },
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "anthropic",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "prompt_cache_min_tokens": 512.0,
+    "provider_specific_entry": {
+      "us": 1.1
+    },
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
+    "supports_adaptive_thinking": true,
+    "supports_anthropic_compaction": true,
+    "supports_assistant_prefill": false,
+    "supports_between_tools_thinking": false,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_low_reasoning_effort": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": true,
+    "supports_output_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "claude-sonnet-latest": {
-    "alias_of": "claude-sonnet-5-5"
+    "alias_of": "claude-sonnet-5-6"
   },
   "clf_ai_gateway/deepseek-v4-flash": {
     "cache_read_input_token_cost": 5E-9,
@@ -58703,6 +59377,76 @@
     },
     "mode": "search"
   },
+  "eevo/eevo-1": {
+    "input_cost_per_token": 4.2E-8,
+    "litellm_provider": "eevo",
+    "max_input_tokens": 73728,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://eevo.io/docs/reference/models-pricing",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supports_box_questions": true,
+    "supports_vision": true
+  },
+  "eevo/eevo-1.1": {
+    "input_cost_per_token": 4.2E-8,
+    "litellm_provider": "eevo",
+    "max_input_tokens": 16384,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://eevo.io/docs/reference/models-pricing",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supports_box_questions": true,
+    "supports_vision": true
+  },
+  "eevo/eevo-1.2": {
+    "input_cost_per_token": 4.2E-8,
+    "litellm_provider": "eevo",
+    "max_input_tokens": 73728,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://eevo.io/docs/reference/models-pricing",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supports_box_questions": true,
+    "supports_vision": true
+  },
+  "eevo/eevo-1.3": {
+    "input_cost_per_token": 4.2E-8,
+    "litellm_provider": "eevo",
+    "max_input_tokens": 73728,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://eevo.io/docs/reference/models-pricing",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supports_box_questions": true,
+    "supports_vision": true
+  },
+  "eevo/eevo-1.4": {
+    "input_cost_per_token": 4.2E-8,
+    "litellm_provider": "eevo",
+    "max_input_tokens": 73728,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://eevo.io/docs/reference/models-pricing",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supports_box_questions": true,
+    "supports_vision": true
+  },
   "elevenlabs/eleven_flash_v2": {
     "input_cost_per_character": 0.00004,
     "litellm_provider": "elevenlabs",
@@ -64638,13 +65382,13 @@
   "fal_ai/bytedance/seedance-2.6/image-to-video": {
     "litellm_provider": "fal_ai",
     "metadata": {
-      "comment": "fal bills $0.0226 per 1k tokens (720p), $0.0248 per 1k tokens (1080p), and $0.0100 per 1k tokens (4k) with tokens = h*w*seconds*24/1024; per second rates derived from that formula at 1280x720, 1920x1080, and 3840x2160; output_cost_per_second is the default resolution 720p rate"
+      "comment": "fal bills $0.0234 per 1k tokens (720p), $0.0256 per 1k tokens (1080p), and $0.0104 per 1k tokens (4k) with tokens = h*w*seconds*24/1024; per second rates derived from that formula at 1280x720, 1920x1080, and 3840x2160; output_cost_per_second is the default resolution 720p rate"
     },
     "mode": "video_generation",
-    "output_cost_per_second": 0.48816,
-    "output_cost_per_second_1080p": 1.20528,
-    "output_cost_per_second_4k": 1.944,
-    "output_cost_per_second_720p": 0.48816,
+    "output_cost_per_second": 0.50544,
+    "output_cost_per_second_1080p": 1.24416,
+    "output_cost_per_second_4k": 2.02176,
+    "output_cost_per_second_720p": 0.50544,
     "source": "https://fal.ai/models/bytedance/seedance-2.6/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -64660,13 +65404,13 @@
   "fal_ai/bytedance/seedance-2.6/text-to-video": {
     "litellm_provider": "fal_ai",
     "metadata": {
-      "comment": "fal bills $0.0226 per 1k tokens (720p), $0.0248 per 1k tokens (1080p), and $0.0100 per 1k tokens (4k) with tokens = h*w*seconds*24/1024; per second rates derived from that formula at 1280x720, 1920x1080, and 3840x2160; output_cost_per_second is the default resolution 720p rate"
+      "comment": "fal bills $0.0234 per 1k tokens (720p), $0.0256 per 1k tokens (1080p), and $0.0104 per 1k tokens (4k) with tokens = h*w*seconds*24/1024; per second rates derived from that formula at 1280x720, 1920x1080, and 3840x2160; output_cost_per_second is the default resolution 720p rate"
     },
     "mode": "video_generation",
-    "output_cost_per_second": 0.48816,
-    "output_cost_per_second_1080p": 1.20528,
-    "output_cost_per_second_4k": 1.944,
-    "output_cost_per_second_720p": 0.48816,
+    "output_cost_per_second": 0.50544,
+    "output_cost_per_second_1080p": 1.24416,
+    "output_cost_per_second_4k": 2.02176,
+    "output_cost_per_second_720p": 0.50544,
     "source": "https://fal.ai/models/bytedance/seedance-2.6/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -64867,10 +65611,13 @@
     ]
   },
   "fal_ai/decart/lucy-2-5/realtime": {
+    "deprecation_date": "2026-12-27",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.02,
     "source": "https://fal.ai/models/decart/lucy-2-5/realtime",
+    "successor_model": "fal_ai/vast/eden-live-5b-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -64883,10 +65630,13 @@
     ]
   },
   "fal_ai/decart/lucy-2-6/realtime": {
+    "deprecation_date": "2026-12-27",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.02,
     "source": "https://fal.ai/models/decart/lucy-2-6/realtime",
+    "successor_model": "fal_ai/vast/eden-live-5b-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -64915,6 +65665,8 @@
     ]
   },
   "fal_ai/decart/lucy-restyle": {
+    "deprecation_date": "2026-12-27",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.01,
@@ -64931,10 +65683,13 @@
     ]
   },
   "fal_ai/decart/lucy2-vton/realtime": {
+    "deprecation_date": "2026-12-27",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.02,
     "source": "https://fal.ai/models/decart/lucy2-vton/realtime",
+    "successor_model": "fal_ai/vast/eden-live-5b-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -65352,6 +66107,8 @@
     "supports_vision": true
   },
   "fal_ai/fal-ai/creatify/aurora": {
+    "deprecation_date": "2027-01-03",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate"
@@ -69083,6 +69840,8 @@
     ]
   },
   "fal_ai/fal-ai/krea-wan-14b/text-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.025,
@@ -69098,6 +69857,8 @@
     ]
   },
   "fal_ai/fal-ai/krea-wan-14b/video-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.025,
@@ -72444,6 +73205,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-22-vace-fun-a14b/depth": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.075"
@@ -72465,6 +73228,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-22-vace-fun-a14b/inpainting": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.075"
@@ -72474,6 +73239,7 @@
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_720p": 0.1,
     "source": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/inpainting",
+    "successor_model": "fal_ai/minimax/h3-max/insert-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72486,6 +73252,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-22-vace-fun-a14b/outpainting": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.075"
@@ -72495,6 +73263,7 @@
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_720p": 0.1,
     "source": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/outpainting",
+    "successor_model": "fal_ai/minimax/h3-max/reframe-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72507,6 +73276,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-22-vace-fun-a14b/reframe": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.075"
@@ -72516,6 +73287,7 @@
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_720p": 0.1,
     "source": "https://fal.ai/models/fal-ai/wan-22-vace-fun-a14b/reframe",
+    "successor_model": "fal_ai/minimax/h3-max/reframe-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72591,10 +73363,13 @@
     ]
   },
   "fal_ai/fal-ai/wan-i2v-lora": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_video": 0.75,
     "source": "https://fal.ai/models/fal-ai/wan-i2v-lora",
+    "successor_model": "fal_ai/minimax/h3-max/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72607,10 +73382,13 @@
     ]
   },
   "fal_ai/fal-ai/wan-pro/image-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_video": 0.8,
     "source": "https://fal.ai/models/fal-ai/wan-pro/image-to-video",
+    "successor_model": "fal_ai/minimax/h3-max/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72623,10 +73401,13 @@
     ]
   },
   "fal_ai/fal-ai/wan-t2v-lora": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_video": 0.75,
     "source": "https://fal.ai/models/fal-ai/wan-t2v-lora",
+    "successor_model": "fal_ai/minimax/h3-max/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72639,6 +73420,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-14b": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.06"
@@ -72660,6 +73443,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-14b/depth": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.06"
@@ -72681,6 +73466,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-14b/inpainting": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.06"
@@ -72690,6 +73477,7 @@
     "output_cost_per_second_480p": 0.04,
     "output_cost_per_second_720p": 0.08,
     "source": "https://fal.ai/models/fal-ai/wan-vace-14b/inpainting",
+    "successor_model": "fal_ai/minimax/h3-max/insert-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72702,6 +73490,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-14b/outpainting": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.06"
@@ -72711,6 +73501,7 @@
     "output_cost_per_second_480p": 0.04,
     "output_cost_per_second_720p": 0.08,
     "source": "https://fal.ai/models/fal-ai/wan-vace-14b/outpainting",
+    "successor_model": "fal_ai/minimax/h3-max/reframe-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72723,6 +73514,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-14b/pose": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.06"
@@ -72744,6 +73537,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-14b/reframe": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.06"
@@ -72753,6 +73548,7 @@
     "output_cost_per_second_480p": 0.04,
     "output_cost_per_second_720p": 0.08,
     "source": "https://fal.ai/models/fal-ai/wan-vace-14b/reframe",
+    "successor_model": "fal_ai/minimax/h3-max/reframe-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72765,6 +73561,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-apps/long-reframe": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of output video by resolution, converted from the page rate per 2 seconds ($0.08 per 2s at 720p, $0.04 per 2s at 480p); output_cost_per_second is the 720p rate because the default resolution is auto; 580p ($0.06 per 2s) has no catalog field, 240p and 360p are not priced on the page; seconds are rounded up to a multiple of 2"
@@ -72774,6 +73572,7 @@
     "output_cost_per_second_480p": 0.02,
     "output_cost_per_second_720p": 0.04,
     "source": "https://fal.ai/models/fal-ai/wan-vace-apps/long-reframe",
+    "successor_model": "fal_ai/minimax/h3-max/reframe-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72786,6 +73585,8 @@
     ]
   },
   "fal_ai/fal-ai/wan-vace-apps/video-edit": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; the page's resolution default is auto or unstated, so output_cost_per_second is the highest tier (720p); tiers without a catalog field: 580p $0.075"
@@ -72807,6 +73608,8 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-14b/animate/move": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per video second of output by resolution, where a video second is 16 frames; output_cost_per_second is the default resolution 480p rate; 580p is $0.06 per video second and has no catalog field"
@@ -72828,6 +73631,8 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-14b/animate/replace": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per video second of output by resolution, where a video second is 16 frames; output_cost_per_second is the default resolution 480p rate; 580p is $0.06 per video second and has no catalog field"
@@ -72849,6 +73654,8 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-14b/speech-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 480p rate; tiers without a catalog field: 580p $0.15"
@@ -72858,6 +73665,7 @@
     "output_cost_per_second_480p": 0.1,
     "output_cost_per_second_720p": 0.2,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-14b/speech-to-video",
+    "successor_model": "fal_ai/minimax/h3-max/lip-sync/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72870,10 +73678,13 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-5b/image-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_video": 0.15,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-5b/image-to-video",
+    "successor_model": "fal_ai/minimax/h3-max-turbo/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72886,19 +73697,25 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-5b/text-to-image": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "image_generation",
     "output_cost_per_image": 0.016,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-5b/text-to-image",
+    "successor_model": "fal_ai/fal-ai/wan/v2.7/text-to-image",
     "supported_endpoints": [
       "/v1/images/generations"
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-5b/text-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_video": 0.15,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-5b/text-to-video",
+    "successor_model": "fal_ai/minimax/h3-max-turbo/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72911,10 +73728,13 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/image-to-image": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "image_generation",
     "output_cost_per_image": 0.05,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-image",
+    "successor_model": "fal_ai/fal-ai/wan/v2.7/edit",
     "supported_endpoints": [
       "/v1/images/edits",
       "/v1/images/generations"
@@ -72922,6 +73742,8 @@
     "supports_vision": true
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/image-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 580p $0.06"
@@ -72931,6 +73753,7 @@
     "output_cost_per_second_480p": 0.04,
     "output_cost_per_second_720p": 0.08,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-video",
+    "successor_model": "fal_ai/minimax/h3-max/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72943,10 +73766,13 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/image-to-video/lora": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.1,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/image-to-video/lora",
+    "successor_model": "fal_ai/minimax/h3-max/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72959,24 +73785,32 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/text-to-image": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "image_generation",
     "output_cost_per_image": 0.025,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-image",
+    "successor_model": "fal_ai/fal-ai/wan/v2.7/text-to-image",
     "supported_endpoints": [
       "/v1/images/generations"
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/text-to-image/lora": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "image_generation",
     "output_cost_per_image": 0.05,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-image/lora",
+    "successor_model": "fal_ai/fal-ai/wan/v2.7/text-to-image",
     "supported_endpoints": [
       "/v1/images/generations"
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/text-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 580p $0.06"
@@ -72986,6 +73820,7 @@
     "output_cost_per_second_480p": 0.04,
     "output_cost_per_second_720p": 0.08,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-video",
+    "successor_model": "fal_ai/minimax/h3-max/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -72997,10 +73832,13 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/text-to-video/lora": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "mode": "video_generation",
     "output_cost_per_second": 0.1,
     "source": "https://fal.ai/models/fal-ai/wan/v2.2-a14b/text-to-video/lora",
+    "successor_model": "fal_ai/minimax/h3-max/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -73012,6 +73850,8 @@
     ]
   },
   "fal_ai/fal-ai/wan/v2.2-a14b/video-to-video": {
+    "deprecation_date": "2027-01-04",
+    "deprecation_source": "https://api.fal.ai/v1/models",
     "litellm_provider": "fal_ai",
     "metadata": {
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 720p rate; tiers without a catalog field: 580p $0.06"
@@ -78652,12 +79492,12 @@
         "pattern": "claude-(?:fable|mythos)-|claude-(?:opus|sonnet)-(?:5[-._](?:[5-9]|[1-9]\\d)|[6-9])(?!\\d)"
       },
       {
-        "description": "Claude Sonnet at 5.5 or higher, under any provider namespace, like the mapped Sonnet 5.5 rows. These accept thinking.type=between_tools, which reasoning_effort none maps to since they cannot turn thinking off. The minor is capped at two digits so a date suffix is never read as a minor.",
+        "description": "Claude Sonnet 5.5 only, under any provider namespace, like the mapped Sonnet 5.5 rows. It accepts thinking.type=between_tools, which reasoning_effort none maps to since it cannot turn thinking off. Sonnet 5.6 rejects between_tools with a 400, so later versions stay out until a mapped row says otherwise.",
         "model_info": {
           "supports_between_tools_thinking": true
         },
         "name": "claude-between-tools-thinking",
-        "pattern": "claude-sonnet-(?:5[-._](?:[5-9]|[1-9]\\d)|[6-9])(?!\\d)"
+        "pattern": "claude-sonnet-5[-._]5(?!\\d)"
       },
       {
         "description": "Claude at major 5 or higher, in any id shape that contains claude-<family>-<major>. Anthropic's thinking docs list every Claude 5+ model as thinking by default (on or always on) when the request sends no thinking param, and every 4.x as off. Two-digit majors are deliberately not matched so ids like claude-opus-41 (4.1) are not read as major 41. The response_format json tool is then left unforced, since a forced tool call skips the model's thinking.",
@@ -81856,6 +82696,24 @@
     "mode": "chat",
     "output_cost_per_token": 2E-7
   },
+  "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash": {
+    "cache_read_input_token_cost": 3E-8,
+    "cache_read_input_token_cost_priority": 3.75E-8,
+    "input_cost_per_token": 1.5E-7,
+    "input_cost_per_token_priority": 1.875E-7,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5E-7,
+    "output_cost_per_token_priority": 6.25E-7,
+    "source": "https://docs.fireworks.ai/serverless/pricing.md",
+    "supports_function_calling": false,
+    "supports_prompt_caching": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": false,
+    "supports_vision": true
+  },
   "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us": {
     "cache_read_input_token_cost": 3E-8,
     "cache_read_input_token_cost_priority": 3.75E-8,
@@ -83750,6 +84608,33 @@
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 5E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://api.friendli.ai/serverless/v1/models",
+    "supports_function_calling": true,
+    "supports_image_input": true,
+    "supports_native_structured_output": true,
+    "supports_parallel_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "friendliai/zai-org/GLM-5.4": {
+    "cache_read_input_token_cost": 2.6E-7,
+    "comment": "GLM 5.4",
+    "input_cost_per_token": 0.0000014,
+    "litellm_provider": "friendliai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000044,
     "reasoning_effort_levels": [
       "low",
       "high",
@@ -89581,86 +90466,6 @@
   "gemini/gemini-4-helium": {
     "alias_of": "gemini/gemini-helium"
   },
-  "gemini/gemini-4-helium-eap": {
-    "cache_read_input_token_cost": 7.5E-8,
-    "cache_read_input_token_cost_batches": 3.75E-8,
-    "cache_read_input_token_cost_flex": 3.75E-8,
-    "cache_read_input_token_cost_priority": 1.35E-7,
-    "gemini_chat_model_config": {
-      "output_cost_per_reasoning_token": 0.0000075,
-      "supports_continuation": true,
-      "supports_media_in_tool_response": null,
-      "supports_part_media_resolution": null
-    },
-    "gemini_provider_config": {
-      "supports_logprobs": false,
-      "supports_search_tools_with_functions": true,
-      "supports_url_context": true
-    },
-    "google_maps_grounding_cost_per_query": 0.014,
-    "input_cost_per_token": 0.0000015,
-    "input_cost_per_token_batches": 7.5E-7,
-    "input_cost_per_token_flex": 7.5E-7,
-    "input_cost_per_token_priority": 0.0000027,
-    "litellm_provider": "gemini",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
-    "mode": "chat",
-    "output_cost_per_reasoning_token": 0.0000075,
-    "output_cost_per_token": 0.0000075,
-    "output_cost_per_token_batches": 0.00000375,
-    "output_cost_per_token_flex": 0.00000375,
-    "output_cost_per_token_priority": 0.0000135,
-    "prompt_cache_min_tokens": 4096.0,
-    "rpm": 2000.0,
-    "search_context_cost_per_query": {
-      "search_context_size_high": 0.014,
-      "search_context_size_low": 0.014,
-      "search_context_size_medium": 0.014
-    },
-    "search_free_requests": {
-      "count": 5000,
-      "period": "month",
-      "shared_group": "gemini-3"
-    },
-    "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
-    "supported_endpoints": [
-      "/v1/chat/completions",
-      "/v1/completions"
-    ],
-    "supported_modalities": [
-      "text",
-      "image",
-      "audio",
-      "video"
-    ],
-    "supported_output_modalities": [
-      "text"
-    ],
-    "supports_audio_input": true,
-    "supports_audio_output": false,
-    "supports_computer_use": true,
-    "supports_continuation": true,
-    "supports_function_calling": true,
-    "supports_logprobs": false,
-    "supports_minimal_reasoning_effort": true,
-    "supports_native_streaming": true,
-    "supports_parallel_function_calling": true,
-    "supports_pdf_input": true,
-    "supports_prompt_caching": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_search_tools_with_functions": true,
-    "supports_system_messages": true,
-    "supports_tool_choice": true,
-    "supports_url_context": true,
-    "supports_video_input": true,
-    "supports_vision": true,
-    "supports_web_search": true,
-    "supports_xhigh_reasoning_effort": true,
-    "tpm": 800000.0,
-    "web_search_billing_unit": "per_query"
-  },
   "gemini/gemini-4-hydrogen": {
     "cache_read_input_token_cost": 7.5E-8,
     "cache_read_input_token_cost_batches": 3.75E-8,
@@ -92645,6 +93450,7 @@
     "cache_read_input_token_cost": 5E-7,
     "cache_read_input_token_cost_above_200k_tokens": 0.000001,
     "deprecation_date": "2026-10-19",
+    "deprecation_source": "https://github.blog/changelog/2026-10-19-github-copilot-models-deprecated-on-october-19-2026",
     "input_cost_per_token": 0.000002,
     "input_cost_per_token_above_200k_tokens": 0.000004,
     "litellm_provider": "github_copilot",
@@ -93688,6 +94494,65 @@
       "region": "us-east-1"
     }
   },
+  "global.anthropic.claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000008,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "supports_native_structured_output_by_default": true,
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_1hr": 0.000008,
+    "cache_read_input_token_cost": 2E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output_by_default": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "global.anthropic.claude-sonnet-4-20250514-v1:0": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_200k_tokens": 0.0000075,
@@ -93991,6 +94856,65 @@
       "model": "global.anthropic.claude-opus-5-5",
       "region": "us-east-1"
     }
+  },
+  "global.anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.000004,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_1hr": 0.000004,
+    "cache_read_input_token_cost": 1E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
   },
   "global.cohere.embed-v4:0": {
     "input_cost_per_token": 1.2E-7,
@@ -102026,6 +102950,50 @@
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true
   },
+  "gpt-6.2-cyber": {
+    "cache_creation_input_token_cost": 0.00005,
+    "cache_creation_input_token_cost_above_12hr": 0.0001,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.0002,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.0001,
+    "cache_read_input_token_cost": 0.000002,
+    "cache_read_input_token_cost_above_272k_tokens": 0.000004,
+    "input_cost_per_token": 0.00004,
+    "input_cost_per_token_above_272k_tokens": 0.00008,
+    "litellm_provider": "openai",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "openai_chat_model_config": {
+      "cache_creation_input_token_cost_above_12hr": 0.0001,
+      "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.0002,
+      "cache_creation_input_token_cost_above_272k_tokens": 0.0001,
+      "cache_read_input_token_cost_above_272k_tokens": 0.000004,
+      "input_cost_per_token_above_272k_tokens": 0.00008,
+      "output_cost_per_token_above_272k_tokens": 0.0003
+    },
+    "output_cost_per_token": 0.0002,
+    "output_cost_per_token_above_272k_tokens": 0.0003,
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_computer_use": false,
+    "supports_function_calling": false,
+    "supports_native_streaming": false,
+    "supports_pdf_input": false,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_search": false,
+    "supports_vision": false,
+    "supports_web_search": false
+  },
   "gpt-6.2-sol": {
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_12hr": 0.000005,
@@ -102471,6 +103439,94 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_web_search": true,
+    "supports_xhigh_reasoning_effort": true
+  },
+  "gpt-6.3-astra-law": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_12hr": 0.00002,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.00004,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 8E-7,
+    "fedramp_uplift_multiplier": 1.1,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_above_272k_tokens": 0.000016,
+    "litellm_provider": "openai",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "openai_chat_model_config": {
+      "cache_creation_input_token_cost_above_12hr": 0.00002,
+      "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.00004,
+      "cache_creation_input_token_cost_above_272k_tokens": 0.00002,
+      "cache_read_input_token_cost_above_272k_tokens": 8E-7,
+      "input_cost_per_token_above_272k_tokens": 0.000016,
+      "output_cost_per_token_above_272k_tokens": 0.00006,
+      "reasoning_contexts": [
+        "auto",
+        "current_turn",
+        "all_turns"
+      ],
+      "reasoning_modes": [
+        "standard"
+      ]
+    },
+    "openai_provider_config": {
+      "fedramp_uplift_multiplier": 1.1,
+      "regional_processing_uplift_multiplier_eu": 1.1,
+      "regional_processing_uplift_multiplier_us": 1.1
+    },
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_above_272k_tokens": 0.00006,
+    "reasoning_contexts": [
+      "auto",
+      "current_turn",
+      "all_turns"
+    ],
+    "reasoning_modes": [
+      "standard"
+    ],
+    "regional_processing_uplift_multiplier_eu": 1.1,
+    "regional_processing_uplift_multiplier_us": 1.1,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://developers.openai.com/api/docs/pricing",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/batch",
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_audio_input": true,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_minimal_reasoning_effort": false,
+    "supports_native_streaming": true,
+    "supports_none_reasoning_effort": false,
+    "supports_parallel_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_prompt_cache_breakpoint": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_tool_search": true,
+    "supports_video_input": true,
     "supports_vision": true,
     "supports_web_search": true,
     "supports_xhigh_reasoning_effort": true
@@ -104716,6 +105772,67 @@
       "model": "anthropic.claude-sonnet-5",
       "region": "us-east-1"
     }
+  },
+  "in.anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000044,
+      "supports_adaptive_thinking": true,
+      "supports_between_tools_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.00000275,
+    "cache_creation_input_token_cost_above_1hr": 0.0000044,
+    "cache_read_input_token_cost": 1.1E-7,
+    "input_cost_per_token": 0.0000022,
+    "input_cost_per_token_batches": 0.0000011,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000011,
+    "output_cost_per_token_batches": 0.0000055,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/ap-south-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_between_tools_thinking": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
   },
   "in.moonshotai.kimi-k3": {
     "bedrock_provider_config": {
@@ -110595,6 +111712,7 @@
     "input_cost_per_token": 0.0000014,
     "litellm_provider": "mistral",
     "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000044,
     "source": "https://docs.mistral.ai/models/zai-glm-5-3",
@@ -134039,7 +135157,7 @@
     "cache_read_input_token_cost": 6E-9,
     "input_cost_per_token": 3E-7,
     "litellm_provider": "together_ai",
-    "max_input_tokens": 1000000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.0000012,
@@ -134053,7 +135171,7 @@
     "cache_read_input_token_cost": 6E-9,
     "input_cost_per_token": 3E-7,
     "litellm_provider": "together_ai",
-    "max_input_tokens": 1000000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.0000012,
@@ -134069,7 +135187,7 @@
     "cache_read_input_token_cost": 1.2E-8,
     "input_cost_per_token": 6E-7,
     "litellm_provider": "together_ai",
-    "max_input_tokens": 1000000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.0000024,
@@ -135490,6 +136608,59 @@
       "region": "us-gov-west-1"
     }
   },
+  "us-gov.anthropic.claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000096,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000006,
+    "cache_creation_input_token_cost_above_1hr": 0.0000096,
+    "cache_read_input_token_cost": 2.4E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.0000048,
+    "input_cost_per_token_batches": 0.0000024,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000024,
+    "output_cost_per_token_batches": 0.000012,
+    "prompt_cache_min_tokens": 512.0,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "us-gov.anthropic.claude-sonnet-4-5-20250929-v1:0": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000072,
@@ -135668,6 +136839,62 @@
       "model": "anthropic.claude-sonnet-5-5",
       "region": "us-gov-west-1"
     }
+  },
+  "us-gov.anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000048,
+      "supports_adaptive_thinking": true,
+      "supports_between_tools_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.000003,
+    "cache_creation_input_token_cost_above_1hr": 0.0000048,
+    "cache_read_input_token_cost": 1.2E-7,
+    "input_cost_per_token": 0.0000024,
+    "input_cost_per_token_batches": 0.0000012,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000012,
+    "output_cost_per_token_batches": 0.000006,
+    "prompt_cache_min_tokens": 512.0,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-gov-west-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_between_tools_thinking": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
   },
   "us-gov.nvidia.nemotron-nano-12b-v2": {
     "deprecation_date": "2027-03-30",
@@ -137278,6 +138505,65 @@
       "region": "us-east-1"
     }
   },
+  "us.anthropic.claude-opus-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000088,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "supports_native_structured_output_by_default": true,
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.0000055,
+    "cache_creation_input_token_cost_above_1hr": 0.0000088,
+    "cache_read_input_token_cost": 2.2E-7,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 0.0000044,
+    "input_cost_per_token_batches": 0.0000022,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000022,
+    "output_cost_per_token_batches": 0.000011,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output_by_default": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
+  },
   "us.anthropic.claude-sonnet-4-20250514-v1:0": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_200k_tokens": 0.0000075,
@@ -137581,6 +138867,65 @@
       "model": "us.anthropic.claude-opus-5-5",
       "region": "us-east-1"
     }
+  },
+  "us.anthropic.claude-sonnet-5-6": {
+    "anthropic_chat_model_config": {
+      "cache_creation_input_token_cost_above_1hr": 0.0000044,
+      "supports_adaptive_thinking": true,
+      "supports_forced_tool_use": false,
+      "supports_output_config": true,
+      "supports_per_turn_effort": true,
+      "thinking_always_on": true,
+      "thinking_on_by_default": null
+    },
+    "bedrock_converse_supports_strict_tools": false,
+    "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_provider_config": {
+      "converse_supports_strict_tools": false,
+      "output_config_effort_ceiling": "xhigh",
+      "supports_parallel_tool_use_config": true,
+      "supports_tool_schema_defs": true
+    },
+    "cache_creation_input_token_cost": 0.00000275,
+    "cache_creation_input_token_cost_above_1hr": 0.0000044,
+    "cache_read_input_token_cost": 1.1E-7,
+    "input_cost_per_token": 0.0000022,
+    "input_cost_per_token_batches": 0.0000011,
+    "litellm_provider": "bedrock_converse",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000011,
+    "output_cost_per_token_batches": 0.0000055,
+    "prompt_cache_min_tokens": 512.0,
+    "search_context_cost_per_query": {
+      "search_context_size_high": 0.01,
+      "search_context_size_low": 0.01,
+      "search_context_size_medium": 0.01
+    },
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/current/us-east-1/index.json",
+    "supports_adaptive_thinking": true,
+    "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output": true,
+    "supports_computer_use": true,
+    "supports_forced_tool_use": false,
+    "supports_function_calling": true,
+    "supports_max_reasoning_effort": true,
+    "supports_mid_conversation_system": true,
+    "supports_native_structured_output": false,
+    "supports_output_config": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_sampling_params": false,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "supports_xhigh_reasoning_effort": true,
+    "thinking_always_on": true
   },
   "us.cohere.embed-v4:0": {
     "input_cost_per_token": 1.2E-7,
@@ -150981,7 +152326,7 @@
     "alias_of": "zai/glm-5.3-flash"
   },
   "zai/glm-latest": {
-    "alias_of": "zai/glm-5.3"
+    "alias_of": "zai/glm-5.4"
   },
   "zerogpu/LFM2.5-1.2B-Instruct": {
     "input_cost_per_token": 2E-8,
