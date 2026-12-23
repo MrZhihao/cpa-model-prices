@@ -38352,8 +38352,8 @@
     "supports_tool_search": true,
     "supports_vision": true,
     "token_count_model": {
-      "litellm_provider": "bedrock",
-      "model": "anthropic.claude-haiku-4-5-20251001-v1:0"
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-haiku-4-5"
     }
   },
   "bedrock_mantle/anthropic.claude-haiku-5-5": {
@@ -54193,6 +54193,413 @@
     "supports_tool_choice": true,
     "supports_vision": false
   },
+  "coreweave/MiniMaxAI/MiniMax-M3": {
+    "cache_read_input_token_cost": 5E-8,
+    "input_cost_per_token": 2.3E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 9.6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/Qwen/Qwen3.6-35B-A3B": {
+    "cache_read_input_token_cost": 3.5E-8,
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 8.9E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/Qwen/Qwen3.8-27B": {
+    "cache_read_input_token_cost": 1.5E-7,
+    "input_cost_per_token": 2E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000125,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/Qwen/Qwen4-35B-A3B": {
+    "cache_read_input_token_cost": 3E-9,
+    "input_cost_per_token": 6E-8,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 3.6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "coreweave/deepseek-ai/DeepSeek-V3.1": {
+    "cache_read_input_token_cost": 2E-7,
+    "deprecation_date": "2027-01-11",
+    "deprecation_source": "https://docs.coreweave.com/products/inference/serverless/lifecycle",
+    "input_cost_per_token": 5E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 161000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000015,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "successor_model": "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": false,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/deepseek-ai/DeepSeek-V4-Flash-0731": {
+    "cache_read_input_token_cost": 1.5E-8,
+    "input_cost_per_token": 6E-8,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 1.8E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/deepseek-ai/DeepSeek-V4-Pro-0813": {
+    "cache_read_input_token_cost": 4.4E-8,
+    "input_cost_per_token": 0.00000127,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000396,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/deepseek-ai/DeepSeek-V4.1-Flash": {
+    "cache_read_input_token_cost": 2E-9,
+    "input_cost_per_token": 1.3E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5.9E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+    "cache_read_input_token_cost": 6E-9,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "coreweave/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "cache_read_input_token_cost": 3E-9,
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "coreweave/google/gemma-4-26B-A4B-it": {
+    "cache_read_input_token_cost": 5E-8,
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 3E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/google/gemma-4-31B-it": {
+    "cache_read_input_token_cost": 1E-7,
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 3.4E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/ibm-granite/granite-4.2-8b": {
+    "cache_read_input_token_cost": 1.5E-8,
+    "input_cost_per_token": 6E-8,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1.5E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/meta-llama/Llama-3.1-8B-Instruct": {
+    "cache_read_input_token_cost": 2.2E-7,
+    "input_cost_per_token": 2.2E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 2.2E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": false,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/meta-llama/Llama-3.3-70B-Instruct": {
+    "cache_read_input_token_cost": 7.1E-7,
+    "input_cost_per_token": 7.1E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 7.1E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": false,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/moonshotai/Kimi-K2.6": {
+    "cache_read_input_token_cost": 1.5E-7,
+    "input_cost_per_token": 6.5E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000341,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/moonshotai/Kimi-K2.7-Code": {
+    "cache_read_input_token_cost": 1.2E-7,
+    "input_cost_per_token": 6E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.000003,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B": {
+    "cache_read_input_token_cost": 1E-7,
+    "deprecation_date": "2026-12-21",
+    "deprecation_source": "https://docs.coreweave.com/products/inference/serverless/lifecycle",
+    "input_cost_per_token": 5E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000215,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "successor_model": "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": {
+    "cache_read_input_token_cost": 1E-8,
+    "input_cost_per_token": 5E-8,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 1.6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B": {
+    "cache_read_input_token_cost": 2E-8,
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 4.7E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "coreweave/openai/gpt-oss-120b": {
+    "cache_read_input_token_cost": 3E-8,
+    "input_cost_per_token": 3E-8,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1.7E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/openai/gpt-oss-20b": {
+    "cache_read_input_token_cost": 3E-8,
+    "input_cost_per_token": 3E-8,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1.3E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/reflection/Beam-1.0-501B-A23B": {
+    "cache_read_input_token_cost": 4E-8,
+    "input_cost_per_token": 2.6E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.000001,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/zai-org/GLM-5.2": {
+    "cache_read_input_token_cost": 1.4E-7,
+    "input_cost_per_token": 6.2E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000242,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/zai-org/GLM-5.3": {
+    "cache_read_input_token_cost": 1.9E-7,
+    "input_cost_per_token": 7.5E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.000003,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "coreweave/zai-org/GLM-5.3-Flash": {
+    "cache_read_input_token_cost": 2E-8,
+    "input_cost_per_token": 1.2E-7,
+    "litellm_provider": "coreweave",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 3.8E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
   "crusoe/Qwen/Qwen3-235B-A22B-Instruct-2507": {
     "deprecation_date": "2026-09-12",
     "deprecation_source": "https://docs.crusoe.ai/serverless-inference/available-models",
@@ -63355,6 +63762,7 @@
     ]
   },
   "elevenlabs/eleven_v4_turbo": {
+    "elevenlabs_supports_realtime_dialogue": true,
     "input_cost_per_character": 0.00004,
     "litellm_provider": "elevenlabs",
     "metadata": {
@@ -76719,6 +77127,10 @@
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3",
     "supported_endpoints": [
       "/v1/videos"
@@ -76740,6 +77152,10 @@
     "output_cost_per_second_1080p": 0.4,
     "output_cost_per_second_4k": 0.6,
     "output_cost_per_second_720p": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1",
     "supported_endpoints": [
       "/v1/videos"
@@ -76758,6 +77174,10 @@
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 7,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/extend-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76780,6 +77200,10 @@
     "output_cost_per_second_1080p": 0.15,
     "output_cost_per_second_4k": 0.35,
     "output_cost_per_second_720p": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/fast",
     "supported_endpoints": [
       "/v1/videos"
@@ -76798,6 +77222,10 @@
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 7,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/fast/extend-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76820,6 +77248,10 @@
     "output_cost_per_second_1080p": 0.15,
     "output_cost_per_second_4k": 0.35,
     "output_cost_per_second_720p": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/fast/first-last-frame-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76842,6 +77274,10 @@
     "output_cost_per_second_1080p": 0.15,
     "output_cost_per_second_4k": 0.35,
     "output_cost_per_second_720p": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/fast/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76864,6 +77300,10 @@
     "output_cost_per_second_1080p": 0.15,
     "output_cost_per_second_4k": 0.35,
     "output_cost_per_second_720p": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/fast/reference-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76886,6 +77326,10 @@
     "output_cost_per_second_1080p": 0.4,
     "output_cost_per_second_4k": 0.6,
     "output_cost_per_second_720p": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/first-last-frame-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76908,6 +77352,10 @@
     "output_cost_per_second_1080p": 0.4,
     "output_cost_per_second_4k": 0.6,
     "output_cost_per_second_720p": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76929,6 +77377,10 @@
     "output_cost_per_second": 0.05,
     "output_cost_per_second_1080p": 0.08,
     "output_cost_per_second_720p": 0.05,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/lite",
     "supported_endpoints": [
       "/v1/videos"
@@ -76949,6 +77401,10 @@
     "output_cost_per_second": 0.05,
     "output_cost_per_second_1080p": 0.08,
     "output_cost_per_second_720p": 0.05,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/lite/first-last-frame-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76970,6 +77426,10 @@
     "output_cost_per_second": 0.05,
     "output_cost_per_second_1080p": 0.08,
     "output_cost_per_second_720p": 0.05,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/lite/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -76992,6 +77452,10 @@
     "output_cost_per_second_1080p": 0.4,
     "output_cost_per_second_4k": 0.6,
     "output_cost_per_second_720p": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3.1/reference-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -77011,6 +77475,10 @@
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3/fast",
     "supported_endpoints": [
       "/v1/videos"
@@ -77029,6 +77497,10 @@
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.15,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3/fast/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -77048,6 +77520,10 @@
     },
     "mode": "video_generation",
     "output_cost_per_second": 0.4,
+    "provider_specific_entry": {
+      "fal_ai_default_duration_seconds": 8,
+      "fal_ai_uses_duration_seconds_suffix": true
+    },
     "source": "https://fal.ai/models/fal-ai/veo3/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -86801,10 +87277,10 @@
     "output_cost_per_token": 5E-7,
     "output_cost_per_token_priority": 6.25E-7,
     "source": "https://docs.fireworks.ai/serverless/pricing.md",
-    "supports_function_calling": false,
+    "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
-    "supports_tool_choice": false,
+    "supports_tool_choice": true,
     "supports_vision": true
   },
   "fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us": {
@@ -86819,10 +87295,10 @@
     "output_cost_per_token": 5E-7,
     "output_cost_per_token_priority": 6.25E-7,
     "source": "https://docs.fireworks.ai/serverless/pricing.md",
-    "supports_function_calling": false,
+    "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
-    "supports_tool_choice": false,
+    "supports_tool_choice": true,
     "supports_vision": true
   },
   "fireworks_ai/accounts/fireworks/models/yi-34b": {
@@ -87019,17 +87495,14 @@
     "supports_vision": true
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
-    "cache_read_input_token_cost": 1.5E-9,
+    "cache_read_input_token_cost": 0.0,
     "input_cost_per_token": 7.5E-8,
     "litellm_provider": "fireworks_ai",
     "max_input_tokens": 1048576,
     "max_output_tokens": 393216,
-    "metadata": {
-      "comment": "at the rate Fireworks bills, 50% of Standard ($0.075 input, $0.0015 cached input, and $0.30 output per 1M), from the rated usage cost of three calls on 2026-12-17; the serverless models API and the pricing page list $0.075, $0.00, and $0.60 (ruling fireworks-ai-deepseek-v4p1-flash-1214-flex-add-billed-rate)"
-    },
     "mode": "chat",
-    "output_cost_per_token": 3E-7,
-    "source": "https://docs.fireworks.ai/serverless/pricing.md",
+    "output_cost_per_token": 6E-7,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
     "supports_prompt_caching": true,
@@ -87039,13 +87512,13 @@
     "supports_vision": true
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot": {
-    "cache_read_input_token_cost": 7.5E-10,
+    "cache_read_input_token_cost": 0.0,
     "input_cost_per_token": 3.75E-8,
     "litellm_provider": "fireworks_ai",
     "max_input_tokens": 1048576,
     "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 1.5E-7,
+    "output_cost_per_token": 3E-7,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
@@ -128967,25 +129440,31 @@
   "qwen_ai_platform/qwen-image-2.0": {
     "litellm_provider": "qwen_ai_platform",
     "mode": "image_generation",
+    "output_cost_per_image": 0.028671,
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwen_ai_platform/qwen-image-2.0-pro": {
     "litellm_provider": "qwen_ai_platform",
     "mode": "image_generation",
+    "output_cost_per_image": 0.071676,
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwen_ai_platform/qwen-image-3.0": {
     "litellm_provider": "qwen_ai_platform",
     "mode": "image_generation",
+    "output_cost_per_image": 0.024754,
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwen_ai_platform/qwen-image-3.0-pro": {
@@ -128993,7 +129472,8 @@
     "mode": "image_generation",
     "source": "https://www.alibabacloud.com/help/en/model-studio/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwen_ai_platform/qwen-max": {
@@ -130922,25 +131402,31 @@
   "qwencloud/qwen-image-2.0": {
     "litellm_provider": "qwencloud",
     "mode": "image_generation",
+    "output_cost_per_image": 0.035,
     "source": "https://www.qwencloud.com/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwencloud/qwen-image-2.0-pro": {
     "litellm_provider": "qwencloud",
     "mode": "image_generation",
+    "output_cost_per_image": 0.075,
     "source": "https://www.qwencloud.com/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwencloud/qwen-image-3.0": {
     "litellm_provider": "qwencloud",
     "mode": "image_generation",
+    "output_cost_per_image": 0.03,
     "source": "https://www.qwencloud.com/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwencloud/qwen-image-3.0-pro": {
@@ -130948,7 +131434,8 @@
     "mode": "image_generation",
     "source": "https://www.qwencloud.com/models",
     "supported_endpoints": [
-      "/v1/images/generations"
+      "/v1/images/generations",
+      "/v1/images/edits"
     ]
   },
   "qwencloud/qwen-max": {
@@ -155137,11 +155624,11 @@
     "cache_read_input_token_cost": 5E-8,
     "input_cost_per_token": 2.3E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 9.6E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -155206,24 +155693,24 @@
     "cache_read_input_token_cost": 3.5E-8,
     "input_cost_per_token": 1E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 8.9E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
   "wandb/Qwen/Qwen3.8-27B": {
     "cache_read_input_token_cost": 1.5E-7,
-    "input_cost_per_token": 4E-7,
+    "input_cost_per_token": 2E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 0.000003,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "output_cost_per_token": 0.00000125,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -155248,11 +155735,11 @@
     "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
     "input_cost_per_token": 5E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 128000,
+    "max_input_tokens": 161000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "output_cost_per_token": 0.0000015,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "successor_model": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "supports_prompt_caching": true,
     "supports_reasoning": true
@@ -155274,14 +155761,14 @@
     "supports_vision": false
   },
   "wandb/deepseek-ai/DeepSeek-V4-Flash-0731": {
-    "cache_read_input_token_cost": 5E-8,
-    "input_cost_per_token": 1.3E-7,
+    "cache_read_input_token_cost": 1.5E-8,
+    "input_cost_per_token": 6E-8,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 2.7E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "output_cost_per_token": 1.8E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": false
@@ -155304,12 +155791,12 @@
   },
   "wandb/deepseek-ai/DeepSeek-V4-Pro-0813": {
     "cache_read_input_token_cost": 4.4E-8,
-    "input_cost_per_token": 0.00000131,
+    "input_cost_per_token": 0.00000127,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.00000396,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true
   },
@@ -155317,11 +155804,11 @@
     "cache_read_input_token_cost": 2E-9,
     "input_cost_per_token": 1.3E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 5.9E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -155330,11 +155817,11 @@
     "cache_read_input_token_cost": 6E-9,
     "input_cost_per_token": 3E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 0.0000012,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "output_cost_per_token": 6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -155343,7 +155830,7 @@
     "cache_read_input_token_cost": 3E-9,
     "input_cost_per_token": 1.5E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 6E-7,
@@ -155358,11 +155845,11 @@
     "cache_read_input_token_cost": 5E-8,
     "input_cost_per_token": 1E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 3E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -155370,13 +155857,15 @@
     "supports_vision": true
   },
   "wandb/google/gemma-4-31B-it": {
+    "cache_read_input_token_cost": 1E-7,
     "input_cost_per_token": 1E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 3.4E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -155397,10 +155886,10 @@
     "cache_read_input_token_cost": 1.5E-8,
     "input_cost_per_token": 6E-8,
     "litellm_provider": "wandb",
-    "max_input_tokens": 131000,
+    "max_input_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 1.5E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true
   },
@@ -155418,22 +155907,26 @@
     "supports_vision": false
   },
   "wandb/meta-llama/Llama-3.1-8B-Instruct": {
+    "cache_read_input_token_cost": 2.2E-7,
     "input_cost_per_token": 2.2E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 128000,
+    "max_input_tokens": 131072,
     "max_output_tokens": 128000,
     "mode": "chat",
     "output_cost_per_token": 2.2E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference"
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_prompt_caching": true
   },
   "wandb/meta-llama/Llama-3.3-70B-Instruct": {
+    "cache_read_input_token_cost": 7.1E-7,
     "input_cost_per_token": 7.1E-7,
     "litellm_provider": "wandb",
     "max_input_tokens": 128000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "output_cost_per_token": 7.1E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/"
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_prompt_caching": true
   },
   "wandb/moonshotai/Kimi-K2.5": {
     "cache_read_input_token_cost": 1E-7,
@@ -155453,11 +155946,11 @@
     "cache_read_input_token_cost": 1.5E-7,
     "input_cost_per_token": 6.5E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.00000341,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -155466,11 +155959,11 @@
     "cache_read_input_token_cost": 1.2E-7,
     "input_cost_per_token": 6E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.000003,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -155481,25 +155974,25 @@
     "deprecation_source": "https://docs.wandb.ai/inference/lifecycle",
     "input_cost_per_token": 5E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.00000215,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "successor_model": "wandb/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": false
   },
   "wandb/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B": {
-    "cache_read_input_token_cost": 4E-8,
-    "input_cost_per_token": 7E-8,
+    "cache_read_input_token_cost": 1E-8,
+    "input_cost_per_token": 5E-8,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 262144,
     "max_output_tokens": 262144,
     "mode": "chat",
-    "output_cost_per_token": 2E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "output_cost_per_token": 1.6E-7,
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": false
@@ -155508,11 +156001,11 @@
     "cache_read_input_token_cost": 2E-8,
     "input_cost_per_token": 1.5E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 943718,
     "mode": "chat",
     "output_cost_per_token": 4.7E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -155521,33 +156014,37 @@
     "supports_vision": true
   },
   "wandb/openai/gpt-oss-120b": {
+    "cache_read_input_token_cost": 3E-8,
     "input_cost_per_token": 3E-8,
     "litellm_provider": "wandb",
-    "max_input_tokens": 131000,
+    "max_input_tokens": 131072,
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 1.7E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "wandb/openai/gpt-oss-20b": {
+    "cache_read_input_token_cost": 3E-8,
     "input_cost_per_token": 3E-8,
     "litellm_provider": "wandb",
-    "max_input_tokens": 131000,
+    "max_input_tokens": 131072,
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 1.3E-7,
-    "source": "https://wandb.ai/site/pricing/tokens/",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "wandb/reflection/Beam-1.0-501B-A23B": {
     "cache_read_input_token_cost": 4E-8,
-    "input_cost_per_token": 3E-7,
+    "input_cost_per_token": 2.6E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.000001,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -155559,11 +156056,11 @@
     "cache_read_input_token_cost": 1.4E-7,
     "input_cost_per_token": 6.2E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 262000,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.00000242,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": false
@@ -155572,10 +156069,10 @@
     "cache_read_input_token_cost": 1.9E-7,
     "input_cost_per_token": 7.5E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.000003,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -155587,10 +156084,10 @@
     "cache_read_input_token_cost": 2E-8,
     "input_cost_per_token": 1.2E-7,
     "litellm_provider": "wandb",
-    "max_input_tokens": 1049000,
+    "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 3.8E-7,
-    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "source": "https://trace.wandb.ai/inference/modelsdev/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
