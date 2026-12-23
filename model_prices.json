@@ -4531,7 +4531,7 @@
     "thinking_always_on": true
   },
   "anthropic_google_cloud/claude-opus-latest": {
-    "alias_of": "anthropic_google_cloud/claude-opus-5-5"
+    "alias_of": "anthropic_google_cloud/claude-opus-5-6"
   },
   "anthropic_google_cloud/claude-sonnet-4-6": {
     "cache_creation_input_token_cost": 0.00000375,
@@ -4718,7 +4718,7 @@
     "thinking_always_on": true
   },
   "anthropic_google_cloud/claude-sonnet-latest": {
-    "alias_of": "anthropic_google_cloud/claude-sonnet-5-5"
+    "alias_of": "anthropic_google_cloud/claude-sonnet-5-6"
   },
   "anyscale/HuggingFaceH4/zephyr-7b-beta": {
     "input_cost_per_token": 1.5E-7,
@@ -35967,7 +35967,6 @@
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000048,
       "supports_adaptive_thinking": true,
-      "supports_between_tools_thinking": true,
       "supports_forced_tool_use": false,
       "supports_output_config": true,
       "supports_per_turn_effort": true,
@@ -35998,7 +35997,6 @@
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
-    "supports_between_tools_thinking": true,
     "supports_computer_use": true,
     "supports_forced_tool_use": false,
     "supports_function_calling": true,
@@ -37172,7 +37170,6 @@
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000048,
       "supports_adaptive_thinking": true,
-      "supports_between_tools_thinking": true,
       "supports_forced_tool_use": false,
       "supports_output_config": true,
       "supports_per_turn_effort": true,
@@ -37185,7 +37182,12 @@
       "converse_supports_strict_tools": false,
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-sonnet-5-5",
+        "region": "us-gov-west-1"
+      }
     },
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
@@ -37203,7 +37205,6 @@
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
-    "supports_between_tools_thinking": true,
     "supports_computer_use": true,
     "supports_forced_tool_use": false,
     "supports_function_calling": true,
@@ -37222,7 +37223,12 @@
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-sonnet-5-5",
+      "region": "us-gov-west-1"
+    }
   },
   "bedrock/us-gov-west-1/meta.llama3-70b-instruct-v1:0": {
     "cache_read_input_token_cost_batches": 0.0,
@@ -57622,11 +57628,25 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The published rates reflect a 50% promotion in effect through December 31, 2026. From January 1, 2027 the standard rates, twice those shown, apply: input 21.428, output 107.142, and cache read 2.142 DBU per 1M tokens, and on Priority 38.572, 192.858, and 3.858."
     },
     "mode": "chat",
     "output_cost_per_token": 0.00000374997,
     "output_cost_per_token_priority": 0.00000675003,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000149996,
+        "cache_creation_input_token_cost_priority": 0.00000270004,
+        "cache_read_input_token_cost": 1.4994E-7,
+        "cache_read_input_token_cost_priority": 2.7006E-7,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.00000149996,
+        "input_cost_per_token_priority": 0.00000270004,
+        "output_cost_per_token": 0.00000749994,
+        "output_cost_per_token_priority": 0.00001350006,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "successor_model": "databricks/system.ai.gemini-4-hydrogen",
     "supported_modalities": [
@@ -57657,11 +57677,25 @@
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The published rates reflect a 50% promotion in effect through December 31, 2026. From January 1, 2027 the standard rates, twice those shown, apply: input 21.428, output 107.142, and cache read 2.142 DBU per 1M tokens, and on Priority 38.572, 192.858, and 3.858."
     },
     "mode": "chat",
     "output_cost_per_token": 0.00000374997,
     "output_cost_per_token_priority": 0.00000675003,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000149996,
+        "cache_creation_input_token_cost_priority": 0.00000270004,
+        "cache_read_input_token_cost": 1.4994E-7,
+        "cache_read_input_token_cost_priority": 2.7006E-7,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.00000149996,
+        "input_cost_per_token_priority": 0.00000270004,
+        "output_cost_per_token": 0.00000749994,
+        "output_cost_per_token_priority": 0.00001350006,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "supported_modalities": [
       "text",
@@ -59320,21 +59354,23 @@
     "thinking_always_on": true
   },
   "databricks/system.ai.claude-opus-5-6": {
-    "cache_creation_input_token_cost": 0.000004,
-    "cache_creation_input_token_cost_above_1hr": 0.000004,
-    "cache_read_input_token_cost": 2E-7,
+    "cache_creation_input_token_cost": 0.00000500003,
+    "cache_creation_input_token_cost_above_1hr": 0.00000800002,
+    "cache_read_input_token_cost": 1.9999E-7,
     "default_reasoning_effort": "medium",
-    "input_cost_per_token": 0.000004,
+    "input_cost_per_token": 0.00000400001,
+    "input_dbu_cost_per_token": 0.000057143,
     "litellm_provider": "databricks",
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "metadata": {
-      "notes": "Claude Opus 5.6 on Databricks is available only through Unity Gateway with the model service name system.ai.claude-opus-5-6, hosted through Amazon Bedrock. The Databricks pricing pages list no rate for it yet, so the costs per token are Anthropic's own rates for the model, which equal the Amazon Bedrock Global rates. Cache writes bill at the input rate until Databricks publishes a cache write rate."
+      "notes": "Claude Opus 5.6 on Databricks is available only through Unity Gateway with the model service name system.ai.claude-opus-5-6, hosted through Amazon Bedrock. Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00002,
+    "output_cost_per_token": 0.00001999998,
+    "output_dbu_cost_per_token": 0.000285714,
     "prompt_cache_min_tokens": 512.0,
-    "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+    "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supports_adaptive_thinking": true,
     "supports_anthropic_thinking_payload": true,
     "supports_assistant_prefill": false,
@@ -59355,21 +59391,23 @@
     "thinking_always_on": true
   },
   "databricks/system.ai.claude-sonnet-5-6": {
-    "cache_creation_input_token_cost": 0.000002,
-    "cache_creation_input_token_cost_above_1hr": 0.000002,
-    "cache_read_input_token_cost": 1E-7,
+    "cache_creation_input_token_cost": 0.00000249998,
+    "cache_creation_input_token_cost_above_1hr": 0.00000400001,
+    "cache_read_input_token_cost": 1.0003E-7,
     "default_reasoning_effort": "medium",
-    "input_cost_per_token": 0.000002,
+    "input_cost_per_token": 0.00000199997,
+    "input_dbu_cost_per_token": 0.000028571,
     "litellm_provider": "databricks",
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "metadata": {
-      "notes": "Claude Sonnet 5.6 on Databricks is available only through Unity Gateway with the model service name system.ai.claude-sonnet-5-6, hosted through Amazon Bedrock. The Databricks pricing pages list no rate for it yet, so the costs per token are Anthropic's own rates for the model, which equal the Amazon Bedrock Global rates. Cache writes bill at the input rate until Databricks publishes a cache write rate."
+      "notes": "Claude Sonnet 5.6 on Databricks is available only through Unity Gateway with the model service name system.ai.claude-sonnet-5-6, hosted through Amazon Bedrock. Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00001,
+    "output_cost_per_token": 0.00000999999,
+    "output_dbu_cost_per_token": 0.000142857,
     "prompt_cache_min_tokens": 512.0,
-    "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+    "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supports_adaptive_thinking": true,
     "supports_anthropic_thinking_payload": true,
     "supports_assistant_prefill": false,
@@ -59521,18 +59559,44 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-helium": {
-    "cache_creation_input_token_cost": 0.0000015,
-    "cache_read_input_token_cost": 7.5E-8,
-    "input_cost_per_token": 0.0000015,
+    "cache_creation_input_token_cost": 0.00000150002,
+    "cache_creation_input_token_cost_priority": 0.00000269998,
+    "cache_read_input_token_cost": 7.498E-8,
+    "cache_read_input_token_cost_priority": 1.3502E-7,
+    "input_cost_per_token": 0.00000150002,
+    "input_cost_per_token_priority": 0.00000269998,
+    "input_dbu_cost_per_token": 0.000026786,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "metadata": {
-      "notes": "Gemini Helium on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-helium, on a global endpoint, and Databricks accepts text, image, video, and audio inputs. The Databricks pricing pages list no rate for it yet, so the costs per token are the Vertex AI Global rates for gemini-helium. Cache writes bill at the input rate until Databricks publishes a cache write rate."
+      "notes": "Gemini Helium on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-helium, on a global endpoint, and Databricks accepts text, image, video, and audio inputs. Costs per token are the published Global DBU rates for Gemini 4 Helium times $0.070 per DBU, less the 20% promotional discount Databricks applies to this model until January 31, 2027. From February 1, 2027 the regular rates apply: input 26.786, output 133.929, cache read 1.339, and cache write 33.482 DBU per 1M tokens, and on Priority 48.214, 241.071, 2.411, and 60.268. The Databricks pricing page says the cache write pricing on the Gemini 4 Hydrogen, 4 Helium row is effective as of January 12, 2027, so until then cache writes bill at the input rate. The '*_dbu_cost_per_token' fields are the published DBU rates before the discount and are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.0000075,
-    "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
+    "output_cost_per_token": 0.00000750002,
+    "output_cost_per_token_priority": 0.00001349998,
+    "output_dbu_cost_per_token": 0.000133929,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000187499,
+        "cache_creation_input_token_cost_priority": 0.00000337501,
+        "effective_at": "2027-01-12T08:00:00Z",
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      },
+      {
+        "cache_creation_input_token_cost": 0.00000234374,
+        "cache_creation_input_token_cost_priority": 0.00000421876,
+        "cache_read_input_token_cost": 9.373E-8,
+        "cache_read_input_token_cost_priority": 1.6877E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000187502,
+        "input_cost_per_token_priority": 0.00000337498,
+        "output_cost_per_token": 0.00000937503,
+        "output_cost_per_token_priority": 0.00001687497,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
+    "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
       "image",
@@ -66457,7 +66521,12 @@
       "converse_supports_strict_tools": false,
       "supports_native_structured_output_by_default": true,
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-opus-5",
+        "region": "eu-west-1"
+      }
     },
     "cache_creation_input_token_cost": 0.0000055,
     "cache_creation_input_token_cost_above_1hr": 0.0000088,
@@ -66501,7 +66570,12 @@
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-opus-5",
+      "region": "eu-west-1"
+    }
   },
   "eu.anthropic.claude-sonnet-4-20250514-v1:0": {
     "anthropic_chat_model_config": {
@@ -66763,7 +66837,12 @@
       "converse_supports_strict_tools": false,
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-sonnet-5",
+        "region": "eu-west-1"
+      }
     },
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
@@ -66807,7 +66886,12 @@
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-sonnet-5",
+      "region": "eu-west-1"
+    }
   },
   "eu.cohere.embed-v4:0": {
     "cache_read_input_token_cost_batches": 0.0,
@@ -69501,6 +69585,15 @@
       "/v1/images/generations"
     ],
     "supports_vision": true
+  },
+  "fal_ai/comfy-org/tatami/image-to-material": {
+    "litellm_provider": "fal_ai",
+    "metadata": {
+      "comment": "image to PBR material maps (basecolor, normal, height, roughness, and ambient occlusion); fal bills $0.04 per megapixel of the input image, once for all five maps, and reports the megapixel count in the x-fal-billable-units header of the completed queue result; the count is whole megapixels with a minimum of 1 (512x512 and 1024x1024 are 1 unit, 1536x1024 is 2, 2048x2048 is 4, measured 2026-12-23); served through the /fal_ai pass-through route"
+    },
+    "mode": "image_generation",
+    "output_cost_per_billable_unit": 0.04,
+    "source": "https://fal.ai/models/comfy-org/tatami/image-to-material"
   },
   "fal_ai/creatify/boreal": {
     "litellm_provider": "fal_ai",
@@ -86583,7 +86676,7 @@
     "input_cost_per_token": 0.0000015,
     "input_cost_per_token_priority": 0.000001875,
     "litellm_provider": "fireworks_ai",
-    "max_input_tokens": 262144,
+    "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.0000045,
     "output_cost_per_token_priority": 0.000005625,
@@ -87807,7 +87900,7 @@
     "cache_read_input_token_cost": 3.75E-8,
     "input_cost_per_token": 7.5E-7,
     "litellm_provider": "fireworks_ai",
-    "max_input_tokens": 262144,
+    "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.00000225,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
@@ -110423,7 +110516,6 @@
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000044,
       "supports_adaptive_thinking": true,
-      "supports_between_tools_thinking": true,
       "supports_forced_tool_use": false,
       "supports_output_config": true,
       "supports_per_turn_effort": true,
@@ -110459,7 +110551,6 @@
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
-    "supports_between_tools_thinking": true,
     "supports_computer_use": true,
     "supports_forced_tool_use": false,
     "supports_function_calling": true,
@@ -112051,7 +112142,12 @@
       "converse_supports_strict_tools": false,
       "supports_native_structured_output_by_default": true,
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-opus-4-8",
+        "region": "ap-northeast-1"
+      }
     },
     "cache_creation_input_token_cost": 0.0000055,
     "cache_creation_input_token_cost_above_1hr": 0.0000088,
@@ -112095,7 +112191,12 @@
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-opus-4-8",
+      "region": "ap-northeast-1"
+    }
   },
   "jp.anthropic.claude-sonnet-4-5-20250929-v1:0": {
     "anthropic_chat_model_config": {
@@ -116344,6 +116445,26 @@
     "output_cost_per_token": 0.0000012,
     "output_cost_per_token_batches": 6E-7,
     "source": "https://docs.mistral.ai/models/deepseek-v4-flash-1017",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "mistral/deepseek-v4-1-flash-1214": {
+    "cache_read_input_token_cost": 7E-9,
+    "cache_read_input_token_cost_batches": 3.5E-9,
+    "input_cost_per_token": 3E-7,
+    "input_cost_per_token_batches": 1.5E-7,
+    "litellm_provider": "mistral",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "output_cost_per_token_batches": 6E-7,
+    "source": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -141911,7 +142032,6 @@
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_1hr": 0.0000048,
       "supports_adaptive_thinking": true,
-      "supports_between_tools_thinking": true,
       "supports_forced_tool_use": false,
       "supports_output_config": true,
       "supports_per_turn_effort": true,
@@ -141924,7 +142044,12 @@
       "converse_supports_strict_tools": false,
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-sonnet-5-5",
+        "region": "us-gov-west-1"
+      }
     },
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
@@ -141942,7 +142067,6 @@
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
-    "supports_between_tools_thinking": true,
     "supports_computer_use": true,
     "supports_forced_tool_use": false,
     "supports_function_calling": true,
@@ -141961,7 +142085,12 @@
     "supports_tool_search": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-sonnet-5-5",
+      "region": "us-gov-west-1"
+    }
   },
   "us-gov.nvidia.nemotron-nano-12b-v2": {
     "cache_read_input_token_cost_batches": 0.0,
@@ -143100,7 +143229,12 @@
     "bedrock_provider_config": {
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-mythos-5",
+        "region": "us-east-1"
+      }
     },
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
@@ -143135,7 +143269,12 @@
     "supports_tool_schema_defs": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-mythos-5",
+      "region": "us-east-1"
+    }
   },
   "us.anthropic.claude-mythos-5-2": {
     "anthropic_chat_model_config": {
@@ -143150,7 +143289,12 @@
     "bedrock_provider_config": {
       "output_config_effort_ceiling": "xhigh",
       "supports_parallel_tool_use_config": true,
-      "supports_tool_schema_defs": true
+      "supports_tool_schema_defs": true,
+      "token_count_model": {
+        "litellm_provider": "bedrock_mantle",
+        "model": "anthropic.claude-mythos-5",
+        "region": "us-east-1"
+      }
     },
     "cache_creation_input_token_cost": 0.000011,
     "cache_creation_input_token_cost_above_1hr": 0.0000176,
@@ -143185,7 +143329,12 @@
     "supports_tool_schema_defs": true,
     "supports_vision": true,
     "supports_xhigh_reasoning_effort": true,
-    "thinking_always_on": true
+    "thinking_always_on": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock_mantle",
+      "model": "anthropic.claude-mythos-5",
+      "region": "us-east-1"
+    }
   },
   "us.anthropic.claude-mythos-preview": {
     "anthropic_chat_model_config": {
