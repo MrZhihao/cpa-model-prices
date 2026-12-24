@@ -11719,7 +11719,9 @@
     "cache_creation_input_token_cost_above_12hr": 5E-7,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000001,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 5E-7,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 0.000001,
     "cache_creation_input_token_cost_above_12hr_flex": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_priority": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_flex": 2.5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_priority": 0.000001,
@@ -11788,7 +11790,9 @@
     "cache_creation_input_token_cost_above_12hr": 5E-7,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000001,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 5E-7,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 0.000001,
     "cache_creation_input_token_cost_above_12hr_flex": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_priority": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_flex": 2.5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_priority": 0.000001,
@@ -20391,7 +20395,9 @@
     "cache_creation_input_token_cost_above_12hr": 5E-7,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000001,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 5E-7,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 0.000001,
     "cache_creation_input_token_cost_above_12hr_flex": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_priority": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_flex": 2.5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_priority": 0.000001,
@@ -20400,13 +20406,17 @@
     "cache_read_input_token_cost": 2E-8,
     "cache_read_input_token_cost_above_272k_tokens": 4E-8,
     "cache_read_input_token_cost_above_272k_tokens_flex": 2E-8,
+    "cache_read_input_token_cost_above_272k_tokens_priority": 8E-8,
     "cache_read_input_token_cost_flex": 1E-8,
+    "cache_read_input_token_cost_priority": 4E-8,
     "deprecation_date": "2028-01-11",
     "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "input_cost_per_token": 2E-7,
     "input_cost_per_token_above_272k_tokens": 4E-7,
     "input_cost_per_token_above_272k_tokens_flex": 2E-7,
+    "input_cost_per_token_above_272k_tokens_priority": 8E-7,
     "input_cost_per_token_flex": 1E-7,
+    "input_cost_per_token_priority": 4E-7,
     "litellm_provider": "azure_ai",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
@@ -20414,7 +20424,9 @@
     "output_cost_per_token": 0.0000012,
     "output_cost_per_token_above_272k_tokens": 0.0000018,
     "output_cost_per_token_above_272k_tokens_flex": 9E-7,
+    "output_cost_per_token_above_272k_tokens_priority": 0.0000036,
     "output_cost_per_token_flex": 6E-7,
+    "output_cost_per_token_priority": 0.0000024,
     "source": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -20441,7 +20453,9 @@
     "cache_creation_input_token_cost_above_12hr": 5E-7,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens": 0.000001,
     "cache_creation_input_token_cost_above_12hr_above_272k_tokens_flex": 5E-7,
+    "cache_creation_input_token_cost_above_12hr_above_272k_tokens_priority": 0.000001,
     "cache_creation_input_token_cost_above_12hr_flex": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_priority": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens": 5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_flex": 2.5E-7,
     "cache_creation_input_token_cost_above_272k_tokens_priority": 0.000001,
@@ -20450,13 +20464,17 @@
     "cache_read_input_token_cost": 2E-8,
     "cache_read_input_token_cost_above_272k_tokens": 4E-8,
     "cache_read_input_token_cost_above_272k_tokens_flex": 2E-8,
+    "cache_read_input_token_cost_above_272k_tokens_priority": 8E-8,
     "cache_read_input_token_cost_flex": 1E-8,
+    "cache_read_input_token_cost_priority": 4E-8,
     "deprecation_date": "2028-01-11",
     "deprecation_source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
     "input_cost_per_token": 2E-7,
     "input_cost_per_token_above_272k_tokens": 4E-7,
     "input_cost_per_token_above_272k_tokens_flex": 2E-7,
+    "input_cost_per_token_above_272k_tokens_priority": 8E-7,
     "input_cost_per_token_flex": 1E-7,
+    "input_cost_per_token_priority": 4E-7,
     "litellm_provider": "azure_ai",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
@@ -20464,7 +20482,9 @@
     "output_cost_per_token": 0.0000012,
     "output_cost_per_token_above_272k_tokens": 0.0000018,
     "output_cost_per_token_above_272k_tokens_flex": 9E-7,
+    "output_cost_per_token_above_272k_tokens_priority": 0.0000036,
     "output_cost_per_token_flex": 6E-7,
+    "output_cost_per_token_priority": 0.0000024,
     "source": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -51190,6 +51210,7 @@
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
+    "supports_bedrock_native_structured_output_by_default": true,
     "supports_computer_use": true,
     "supports_forced_tool_use": true,
     "supports_function_calling": true,
@@ -58208,6 +58229,8 @@
     "cache_creation_input_token_cost_priority": 5.25E-7,
     "cache_read_input_token_cost": 7E-9,
     "cache_read_input_token_cost_priority": 1.225E-8,
+    "deprecation_date": "2027-02-19",
+    "deprecation_source": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy",
     "input_cost_per_token": 3.0002E-7,
     "input_cost_per_token_priority": 5.25E-7,
     "input_dbu_cost_per_token": 0.000004286,
@@ -58222,6 +58245,7 @@
     "output_cost_per_token_priority": 0.0000021,
     "output_dbu_cost_per_token": 0.000017143,
     "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "successor_model": "databricks/databricks-deepseek-v4-1-flash-1214",
     "supported_modalities": [
       "text",
       "image"
@@ -58238,6 +58262,8 @@
   "databricks/databricks-deepseek-v4-1-flash-1017-fast": {
     "cache_creation_input_token_cost": 5.9997E-7,
     "cache_read_input_token_cost": 1.4E-8,
+    "deprecation_date": "2027-01-22",
+    "deprecation_source": "https://docs.databricks.com/aws/en/machine-learning/retired-models-policy",
     "input_cost_per_token": 5.9997E-7,
     "input_dbu_cost_per_token": 0.000008571,
     "litellm_provider": "databricks",
@@ -58250,6 +58276,7 @@
     "output_cost_per_token": 0.00000240002,
     "output_dbu_cost_per_token": 0.000034286,
     "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
+    "successor_model": "databricks/databricks-deepseek-v4-1-flash-1214-fast",
     "supported_modalities": [
       "text",
       "image"
@@ -82807,6 +82834,28 @@
       "video"
     ]
   },
+  "fal_ai/minimax/h3-max/image-to-video/loop": {
+    "litellm_provider": "fal_ai",
+    "metadata": {
+      "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 768p rate; standard rate; the page still prints a 35% promotion ending October 31, which has passed, and fal billed the standard $0.05 per second at 480p on 2026-12-24 (ruling fal-ai-promotional-rates-apply-until-promotion-ends)"
+    },
+    "mode": "video_generation",
+    "output_cost_per_second": 0.08,
+    "output_cost_per_second_1080p": 0.16,
+    "output_cost_per_second_480p": 0.05,
+    "output_cost_per_second_768p": 0.08,
+    "source": "https://fal.ai/models/minimax/h3-max/image-to-video/loop",
+    "supported_endpoints": [
+      "/v1/videos"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "video"
+    ]
+  },
   "fal_ai/minimax/h3-max/insert-video": {
     "litellm_provider": "fal_ai",
     "metadata": {
@@ -83008,6 +83057,27 @@
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
     "source": "https://fal.ai/models/minimax/h3-max/text-to-video",
+    "supported_endpoints": [
+      "/v1/videos"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "video"
+    ]
+  },
+  "fal_ai/minimax/h3-max/text-to-video/loop": {
+    "litellm_provider": "fal_ai",
+    "metadata": {
+      "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 768p rate; standard rate; the page still prints a 35% promotion ending October 31, which has passed, and fal billed the standard $0.05 per second at 480p on 2026-12-24 (ruling fal-ai-promotional-rates-apply-until-promotion-ends)"
+    },
+    "mode": "video_generation",
+    "output_cost_per_second": 0.08,
+    "output_cost_per_second_1080p": 0.16,
+    "output_cost_per_second_480p": 0.05,
+    "output_cost_per_second_768p": 0.08,
+    "source": "https://fal.ai/models/minimax/h3-max/text-to-video/loop",
     "supported_endpoints": [
       "/v1/videos"
     ],
@@ -83392,10 +83462,10 @@
       "comment": "per second of generated video by resolution; output_cost_per_second is the default resolution 1080p rate"
     },
     "mode": "video_generation",
-    "output_cost_per_second": 0.32,
-    "output_cost_per_second_1080p": 0.32,
-    "output_cost_per_second_480p": 0.08,
-    "output_cost_per_second_768p": 0.16,
+    "output_cost_per_second": 0.16,
+    "output_cost_per_second_1080p": 0.16,
+    "output_cost_per_second_480p": 0.04,
+    "output_cost_per_second_768p": 0.08,
     "source": "https://fal.ai/models/pixelcut/looping-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -85061,6 +85131,20 @@
         "pattern": "^(?!.*search-api)(?:[a-z0-9_.-]+/)*(?:ft:)?(?:o[1-9]\\d*(?![a-z0-9])|gpt-[5-9](?:\\.\\d+)?(?![0-9.])|(?:gpt-\\d+(?:\\.\\d+)?(?:-[a-z0-9]+)*-)?(?:codex|deep-research|chat-latest)(?![a-z0-9]))"
       },
       {
+        "description": "Gemini 2.5 and later 2.x chat models use request-wide media resolution in generationConfig when per-part resolution is unavailable.",
+        "fill_missing_for_providers": [
+          "gemini",
+          "vertex_ai",
+          "vertex_ai_beta",
+          "vertex_ai-language-models"
+        ],
+        "model_info": {
+          "gemini_supports_global_media_resolution": true
+        },
+        "name": "gemini-request-wide-media-resolution",
+        "pattern": "^gemini/gemini-(?!.*(?:-tts|-image|-live|-audio|-embedding|-computer-use|-robotics|-transcribe|-translate))2[.-][5-9]-(?:pro|flash)(?:-|$)"
+      },
+      {
         "description": "Gemini 3 and later chat families accept per-part media resolution and nested media in tool responses.",
         "fill_missing_for_providers": [
           "gemini",
@@ -85871,25 +85955,6 @@
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
-    "supports_prompt_caching": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
-  "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1017-us": {
-    "cache_read_input_token_cost": 9E-9,
-    "cache_read_input_token_cost_priority": 1.125E-8,
-    "input_cost_per_token": 4.5E-7,
-    "input_cost_per_token_priority": 5.625E-7,
-    "litellm_provider": "fireworks_ai",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 393216,
-    "mode": "chat",
-    "output_cost_per_token": 0.0000018,
-    "output_cost_per_token_priority": 0.00000225,
-    "source": "https://docs.fireworks.ai/serverless/us-only-serverless",
-    "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
@@ -89266,7 +89331,10 @@
     "max_input_tokens": 262144,
     "mode": "decisions",
     "output_cost_per_token": 0.0,
-    "source": "https://docs.fireworks.ai"
+    "source": "https://docs.fireworks.ai",
+    "supported_endpoints": [
+      "/v1/systemone"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/spot-deepseek-v4-flash": {
     "cache_read_input_token_cost": 1.4E-8,
@@ -91264,6 +91332,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -91326,6 +91395,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -91386,6 +91456,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -91447,6 +91518,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -91611,6 +91683,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -93042,6 +93115,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -93102,6 +93176,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -94320,6 +94395,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": false,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -94382,6 +94458,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": false,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -94443,6 +94520,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": false,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -94507,6 +94585,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": false,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -94668,6 +94747,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -97040,6 +97120,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -97100,6 +97181,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -97957,6 +98039,7 @@
     "alias_of": "gemini/gemini-nano-banana-3"
   },
   "gemini/nano-banana-pro-preview": {
+    "gemini_supports_media_resolution": false,
     "input_cost_per_image": 0.0011,
     "input_cost_per_token": 0.000002,
     "input_cost_per_token_batches": 0.000001,
@@ -111675,6 +111758,38 @@
     "supports_system_messages": true,
     "supports_vision": true
   },
+  "in.anthropic.claude-haiku-4-5-20251001-v1:0": {
+    "cache_creation_input_token_cost": 0.000001375,
+    "cache_creation_input_token_cost_above_1hr": 0.0000022,
+    "cache_read_input_token_cost": 1.1E-7,
+    "input_cost_per_token": 0.0000011,
+    "input_cost_per_token_batches": 5.5E-7,
+    "litellm_provider": "bedrock",
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000055,
+    "output_cost_per_token_batches": 0.00000275,
+    "prompt_cache_min_tokens": 4096,
+    "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/20261214105736/ap-south-1/index.json",
+    "supports_assistant_prefill": true,
+    "supports_computer_use": true,
+    "supports_function_calling": true,
+    "supports_native_structured_output": true,
+    "supports_parallel_tool_use_config": true,
+    "supports_pdf_input": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_tool_schema_defs": true,
+    "supports_tool_search": true,
+    "supports_vision": true,
+    "token_count_model": {
+      "litellm_provider": "bedrock",
+      "model": "anthropic.claude-haiku-4-5-20251001-v1:0"
+    }
+  },
   "in.anthropic.claude-haiku-5-5": {
     "anthropic_chat_model_config": {
       "cache_creation_input_token_cost_above_100k_tokens": 6.875E-7,
@@ -111778,6 +111893,7 @@
     "source": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrockFoundationModels/20261109224312/ap-south-1/index.json",
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
+    "supports_bedrock_native_structured_output_by_default": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
     "supports_max_reasoning_effort": true,
@@ -111832,6 +111948,7 @@
     "supports_adaptive_thinking": true,
     "supports_assistant_prefill": false,
     "supports_bedrock_native_structured_output": true,
+    "supports_bedrock_native_structured_output_by_default": true,
     "supports_computer_use": true,
     "supports_function_calling": true,
     "supports_max_reasoning_effort": true,
@@ -111875,7 +111992,7 @@
     "cache_read_input_token_cost": 1.1E-7,
     "input_cost_per_token": 0.0000022,
     "input_cost_per_token_batches": 0.0000011,
-    "litellm_provider": "bedrock_converse",
+    "litellm_provider": "bedrock",
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "mode": "chat",
@@ -120216,6 +120333,8 @@
     "source": "https://nebius.com/prices"
   },
   "nebius/MiniMaxAI/MiniMax-M2.5": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 3E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 196608,
@@ -120236,6 +120355,7 @@
     "output_cost_per_token": 0.0000012,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -120269,12 +120389,21 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.000003,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ],
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true
   },
   "nebius/NousResearch/Hermes-4-70B": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 1.3E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 131072,
@@ -120286,6 +120415,8 @@
     "supports_reasoning": true
   },
   "nebius/Qwen/QwQ-32B": {
+    "deprecation_date": "2025-11-03",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/deprecation/deprecated-models",
     "input_cost_per_token": 1.5E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 32768,
@@ -120328,6 +120459,8 @@
     "supports_function_calling": true
   },
   "nebius/Qwen/Qwen2.5-72B-Instruct": {
+    "deprecation_date": "2025-11-03",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/deprecation/deprecated-models",
     "input_cost_per_token": 1.3E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 128000,
@@ -120348,6 +120481,8 @@
     "supports_function_calling": true
   },
   "nebius/Qwen/Qwen2.5-VL-72B-Instruct": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 2.5E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 32000,
@@ -120359,6 +120494,8 @@
     "supports_vision": true
   },
   "nebius/Qwen/Qwen3-14B": {
+    "deprecation_date": "2025-11-03",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/deprecation/deprecated-models",
     "input_cost_per_token": 8E-8,
     "litellm_provider": "nebius",
     "max_input_tokens": 32768,
@@ -120391,6 +120528,8 @@
     "supports_response_schema": true
   },
   "nebius/Qwen/Qwen3-30B-A3B": {
+    "deprecation_date": "2025-11-03",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/deprecation/deprecated-models",
     "input_cost_per_token": 1E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 32768,
@@ -120410,9 +120549,12 @@
     "output_cost_per_token": 3E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_response_schema": true
   },
   "nebius/Qwen/Qwen3-32B": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 1E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 40960,
@@ -120441,6 +120583,8 @@
     "source": "https://tokenfactory.nebius.com/models/catalog/embedding/Qwen%2FQwen3-Embedding-8B"
   },
   "nebius/Qwen/Qwen3-Next-80B-A3B-Thinking": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 1.5E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 128000,
@@ -120470,8 +120614,16 @@
     "max_input_tokens": 1000000,
     "mode": "chat",
     "output_cost_per_token": 0.000003,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -120508,6 +120660,8 @@
     "supports_function_calling": true
   },
   "nebius/deepseek-ai/DeepSeek-V3": {
+    "deprecation_date": "2025-11-03",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/deprecation/deprecated-models",
     "input_cost_per_token": 5E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 128000,
@@ -120528,6 +120682,8 @@
     "supports_function_calling": true
   },
   "nebius/deepseek-ai/DeepSeek-V4-Flash": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 1.4E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 1048576,
@@ -120571,6 +120727,7 @@
     "output_cost_per_token": 0.00000396,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/deepseek-ai/DeepSeek-V4.1-Flash": {
@@ -120595,6 +120752,7 @@
     "output_cost_per_token": 0.0000012,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -120607,6 +120765,7 @@
     "output_cost_per_token": 0.0000024,
     "source": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai%2FDeepSeek-V4.1-Flash-1017-fast",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -120620,6 +120779,7 @@
     "output_cost_per_token": 3E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_vision": true
   },
   "nebius/intfloat/e5-mistral-7b-instruct": {
@@ -120631,6 +120791,8 @@
     "source": "https://nebius.com/prices"
   },
   "nebius/meta-llama/Llama-3.3-70B-Instruct": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 1.3E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 131072,
@@ -120686,8 +120848,15 @@
     "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.00000425,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_video_input": true,
     "supports_vision": true
@@ -120738,6 +120907,7 @@
     "output_cost_per_token": 0.000015,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -120748,6 +120918,13 @@
     "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.00001,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "max"
+    ],
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -120755,6 +120932,8 @@
     "supports_vision": true
   },
   "nebius/nvidia/Cosmos3-Super-Reasoner": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 1E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 262144,
@@ -120787,6 +120966,8 @@
     "supports_function_calling": true
   },
   "nebius/nvidia/Llama-3_1-Nemotron-Ultra-253B-v1": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 6E-7,
     "litellm_provider": "nebius",
     "max_input_tokens": 131072,
@@ -120806,9 +120987,12 @@
     "output_cost_per_token": 2.4E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/nvidia/Nemotron-3-Nano-Omni": {
+    "deprecation_date": "2026-08-31",
+    "deprecation_source": "https://docs.tokenfactory.nebius.com/august-2026-deprecation-notice",
     "input_cost_per_token": 6E-8,
     "litellm_provider": "nebius",
     "max_input_tokens": 262144,
@@ -120830,6 +121014,7 @@
     "output_cost_per_token": 0.000003,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/nvidia/Nemotron-3.5-Super-VL": {
@@ -120841,6 +121026,7 @@
     "output_cost_per_token": 9E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_video_input": true,
     "supports_vision": true
@@ -120855,6 +121041,7 @@
     "output_cost_per_token": 2.4E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/nvidia/nemotron-3-super-120b-a12b": {
@@ -120867,6 +121054,7 @@
     "output_cost_per_token": 9E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/openai/gpt-oss-120b": {
@@ -120877,8 +121065,14 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 6E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true
   },
@@ -120901,8 +121095,17 @@
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.000001,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/thinkingmachines/Inkling-2-Small": {
@@ -120914,6 +121117,7 @@
     "output_cost_per_token": 0.000001,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_vision": true
@@ -120940,6 +121144,7 @@
     "output_cost_per_token": 0.0000044,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/zai-org/GLM-5.3": {
@@ -120952,6 +121157,7 @@
     "output_cost_per_token": 0.0000044,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true
   },
   "nebius/zai-org/GLM-5.3-Flash": {
@@ -120964,6 +121170,7 @@
     "output_cost_per_token": 5E-7,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
   },
@@ -120978,7 +121185,8 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_response_schema": true
+    "supports_response_schema": true,
+    "supports_vision": true
   },
   "nimble/search": {
     "input_cost_per_query": 0.005,
@@ -126372,28 +126580,234 @@
       "video"
     ]
   },
-  "opencode_go/claude-haiku-5-5": {
+  "opencode/amazon-ergo-1.0": {
+    "cache_creation_input_token_cost": 0.000001375,
+    "cache_read_input_token_cost": 3.3E-8,
+    "input_cost_per_token": 0.0000011,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000033,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": false
+  },
+  "opencode/bge-m3": {
+    "input_cost_per_token": 1E-8,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/big-pickle": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 160000,
+    "max_output_tokens": 32000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode/claude-fable-5": {
+    "cache_creation_input_token_cost": 0.0000125,
+    "cache_creation_input_token_cost_batches": 0.00000625,
+    "cache_read_input_token_cost": 0.000001,
+    "cache_read_input_token_cost_batches": 5E-7,
+    "input_cost_per_token": 0.00001,
+    "input_cost_per_token_batches": 0.000005,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00005,
+    "output_cost_per_token_batches": 0.000025,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-fable-5-1": {
+    "cache_creation_input_token_cost": 0.0000125,
+    "cache_creation_input_token_cost_batches": 0.00000625,
+    "cache_read_input_token_cost": 2.5E-7,
+    "cache_read_input_token_cost_batches": 1.25E-7,
+    "input_cost_per_token": 0.00001,
+    "input_cost_per_token_batches": 0.000005,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00005,
+    "output_cost_per_token_batches": 0.000025,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-fable-5-2": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_batches": 0.000005,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_batches": 0.000004,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_batches": 0.00002,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-haiku-4-5": {
+    "cache_creation_input_token_cost": 0.00000125,
+    "cache_creation_input_token_cost_batches": 6.25E-7,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "input_cost_per_token": 0.000001,
+    "input_cost_per_token_batches": 5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000005,
+    "output_cost_per_token_batches": 0.0000025,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-haiku-5-5": {
     "cache_creation_input_token_cost": 1.25E-7,
+    "cache_creation_input_token_cost_batches": 6.25E-8,
     "cache_read_input_token_cost": 1E-8,
-    "default_reasoning_effort": "medium",
-    "input_cost_per_token": 1.0000000000000001E-7,
-    "litellm_provider": "opencode_go",
+    "cache_read_input_token_cost_batches": 5E-9,
+    "input_cost_per_token": 1E-7,
+    "input_cost_per_token_batches": 5E-8,
+    "litellm_provider": "opencode",
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "output_cost_per_token": 5E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "output_cost_per_token_batches": 2.5E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
       "/v1/messages"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
         "cache_creation_input_token_cost": 1.25E-7,
         "cache_read_input_token_cost": 1E-8,
-        "input_cost_per_token": 1.0000000000000001E-7,
+        "input_cost_per_token": 1E-7,
         "output_cost_per_token": 5E-7,
         "range": [
           0,
@@ -126402,7 +126816,3688 @@
       },
       {
         "cache_creation_input_token_cost": 6.25E-7,
-        "cache_read_input_token_cost": 5.0000000000000004E-8,
+        "cache_read_input_token_cost": 5E-8,
+        "input_cost_per_token": 5E-7,
+        "output_cost_per_token": 0.0000025,
+        "range": [
+          100000,
+          1000000
+        ]
+      }
+    ]
+  },
+  "opencode/claude-opus-4-5": {
+    "cache_creation_input_token_cost": 0.00000625,
+    "cache_creation_input_token_cost_batches": 0.000003125,
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 2.5E-7,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_batches": 0.0000025,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 200000,
+    "max_output_tokens": 64000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000025,
+    "output_cost_per_token_batches": 0.0000125,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-opus-4-6": {
+    "cache_creation_input_token_cost": 0.00000625,
+    "cache_creation_input_token_cost_batches": 0.000003125,
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 2.5E-7,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_batches": 0.0000025,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000025,
+    "output_cost_per_token_batches": 0.0000125,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-opus-4-7": {
+    "cache_creation_input_token_cost": 0.00000625,
+    "cache_creation_input_token_cost_batches": 0.000003125,
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 2.5E-7,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_batches": 0.0000025,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000025,
+    "output_cost_per_token_batches": 0.0000125,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-opus-4-8": {
+    "cache_creation_input_token_cost": 0.00000625,
+    "cache_creation_input_token_cost_batches": 0.000003125,
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 2.5E-7,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_batches": 0.0000025,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000025,
+    "output_cost_per_token_batches": 0.0000125,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-opus-5": {
+    "cache_creation_input_token_cost": 0.00000625,
+    "cache_creation_input_token_cost_batches": 0.000003125,
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 2.5E-7,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_batches": 0.0000025,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000025,
+    "output_cost_per_token_batches": 0.0000125,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-opus-5-5": {
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_batches": 0.0000025,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-opus-5-6": {
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_batches": 0.0000025,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-sonnet-4-6": {
+    "cache_creation_input_token_cost": 0.00000375,
+    "cache_creation_input_token_cost_batches": 0.000001875,
+    "cache_read_input_token_cost": 3E-7,
+    "cache_read_input_token_cost_batches": 1.5E-7,
+    "input_cost_per_token": 0.000003,
+    "input_cost_per_token_batches": 0.0000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.000015,
+    "output_cost_per_token_batches": 0.0000075,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-sonnet-5": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-sonnet-5-5": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/claude-sonnet-5-6": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_vision": true,
+    "thinking_always_on": true
+  },
+  "opencode/codestral-embed": {
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "output_vector_size": 3072,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/cohere-embed-v5-fast": {
+    "input_cost_per_token": 8E-8,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 128000,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "output_vector_size": 2048,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/cohere-embed-v5-pro": {
+    "input_cost_per_token": 1.2E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 128000,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "output_vector_size": 2048,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/deepseek-v4-pro": {
+    "cache_read_input_token_cost": 1.45E-7,
+    "input_cost_per_token": 0.00000174,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000348,
+    "reasoning_effort_levels": [
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 2.4E-9,
+    "input_cost_per_token": 1.2E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "output_cost_per_token": 4.8E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/deepseek-v4.1-flash-fast": {
+    "cache_read_input_token_cost": 1.2E-8,
+    "input_cost_per_token": 6E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000024,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/deepseek-v4.1-flash-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 200000,
+    "max_output_tokens": 32000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/deepseek-v4.1-flash-ultra-fast": {
+    "cache_read_input_token_cost": 2.4E-8,
+    "input_cost_per_token": 0.0000012,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000048,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/flint-v1.1-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": false
+  },
+  "opencode/gemini-3.5-flash": {
+    "cache_read_input_token_cost": 1.5E-7,
+    "input_cost_per_audio_token": 0.0000015,
+    "input_cost_per_token": 0.0000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.000009,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-3.5-flash-lite": {
+    "cache_read_input_token_cost": 3E-8,
+    "cache_read_input_token_cost_batches": 1.5E-8,
+    "input_cost_per_token": 3E-7,
+    "input_cost_per_token_batches": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000025,
+    "output_cost_per_token_batches": 0.00000125,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-3.6-flash": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost_batches": 3.75E-8,
+    "input_cost_per_audio_token": 7.5E-7,
+    "input_cost_per_audio_token_batches": 3.75E-7,
+    "input_cost_per_token": 7.5E-7,
+    "input_cost_per_token_batches": 3.75E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000375,
+    "output_cost_per_token_batches": 0.000001875,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5E-7,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.0000015,
+        "input_cost_per_token": 0.0000015,
+        "output_cost_per_token": 0.0000075
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-3.7-flash": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "input_cost_per_audio_token": 7.5E-7,
+    "input_cost_per_token": 7.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000375,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5E-7,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.0000015,
+        "input_cost_per_token": 0.0000015,
+        "output_cost_per_token": 0.0000075
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-3.8-flash": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost_batches": 3.75E-8,
+    "input_cost_per_audio_token": 7.5E-7,
+    "input_cost_per_audio_token_batches": 3.75E-7,
+    "input_cost_per_token": 7.5E-7,
+    "input_cost_per_token_batches": 3.75E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000375,
+    "output_cost_per_token_batches": 0.000001875,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "scheduled_pricing": [
+      {
+        "cache_read_input_token_cost": 1.5E-7,
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.0000015,
+        "input_cost_per_token": 0.0000015,
+        "output_cost_per_token": 0.0000075
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-3.8-flash-lite-tts": {
+    "input_cost_per_token": 5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "max_output_tokens": 16384,
+    "mode": "audio_speech",
+    "output_cost_per_audio_token": 0.000006,
+    "output_cost_per_token": 0.000006,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_audio_token": 0.000012,
+        "output_cost_per_token": 0.000012
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "audio"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/gemini-3.8-flash-tts": {
+    "input_cost_per_token": 5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "max_output_tokens": 16384,
+    "mode": "audio_speech",
+    "output_cost_per_audio_token": 0.000009,
+    "output_cost_per_token": 0.000009,
+    "scheduled_pricing": [
+      {
+        "effective_at": "2027-01-01T08:00:00Z",
+        "input_cost_per_token": 0.000001,
+        "output_cost_per_audio_token": 0.000018,
+        "output_cost_per_token": 0.000018
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "audio"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/gemini-4-argon": {
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "input_cost_per_audio_token": 0.000004,
+    "input_cost_per_audio_token_batches": 0.000002,
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-4-carbon": {
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "input_cost_per_audio_token": 0.000004,
+    "input_cost_per_audio_token_batches": 0.000002,
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-4-hydrogen": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost_batches": 3.75E-8,
+    "input_cost_per_audio_token": 0.0000015,
+    "input_cost_per_audio_token_batches": 7.5E-7,
+    "input_cost_per_token": 0.0000015,
+    "input_cost_per_token_batches": 7.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000075,
+    "output_cost_per_token_batches": 0.00000375,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-4-neon": {
+    "cache_read_input_audio_token_cost": 1.5E-7,
+    "cache_read_input_token_cost": 1.5E-7,
+    "cache_read_input_token_cost_batches": 7.5E-8,
+    "input_cost_per_audio_token": 0.000003,
+    "input_cost_per_audio_token_batches": 0.0000015,
+    "input_cost_per_token": 0.000003,
+    "input_cost_per_token_batches": 0.0000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.000015,
+    "output_cost_per_token_batches": 0.0000075,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-embedding-001": {
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 2048,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/gemini-embedding-2": {
+    "input_cost_per_token": 2E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "output_vector_size": 3072,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/gemini-helium": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost_batches": 3.75E-8,
+    "input_cost_per_audio_token": 0.0000015,
+    "input_cost_per_audio_token_batches": 7.5E-7,
+    "input_cost_per_token": 0.0000015,
+    "input_cost_per_token_batches": 7.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000075,
+    "output_cost_per_token_batches": 0.00000375,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1beta/models"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gemini-transcribe-1": {
+    "input_cost_per_audio_token": 0.00000125,
+    "input_cost_per_token": 0.00000125,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 262144,
+    "mode": "audio_transcription",
+    "output_cost_per_token": 0.0000075,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/glm-5.3": {
+    "cache_read_input_token_cost": 1.04E-7,
+    "input_cost_per_token": 5.6E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000176,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode/glm-5.3-fast": {
+    "cache_read_input_token_cost": 5.2E-7,
+    "input_cost_per_token": 0.0000028,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000088,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode/glm-5.3-flash": {
+    "cache_read_input_token_cost": 3E-8,
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 5E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5": {
+    "cache_read_input_token_cost": 1.07E-7,
+    "cache_read_input_token_cost_batches": 5.35E-8,
+    "cache_read_input_token_cost_flex": 5.35E-8,
+    "cache_read_input_token_cost_priority": 2.14E-7,
+    "input_cost_per_token": 0.00000107,
+    "input_cost_per_token_batches": 5.35E-7,
+    "input_cost_per_token_flex": 5.35E-7,
+    "input_cost_per_token_priority": 0.00000214,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0000085,
+    "output_cost_per_token_batches": 0.00000425,
+    "output_cost_per_token_flex": 0.00000425,
+    "output_cost_per_token_priority": 0.000017,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5-codex": {
+    "cache_read_input_token_cost": 1.07E-7,
+    "input_cost_per_token": 0.00000107,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0000085,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.1": {
+    "cache_read_input_token_cost": 1.07E-7,
+    "cache_read_input_token_cost_batches": 5.35E-8,
+    "cache_read_input_token_cost_flex": 5.35E-8,
+    "cache_read_input_token_cost_priority": 2.14E-7,
+    "input_cost_per_token": 0.00000107,
+    "input_cost_per_token_batches": 5.35E-7,
+    "input_cost_per_token_flex": 5.35E-7,
+    "input_cost_per_token_priority": 0.00000214,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0000085,
+    "output_cost_per_token_batches": 0.00000425,
+    "output_cost_per_token_flex": 0.00000425,
+    "output_cost_per_token_priority": 0.000017,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.1-codex": {
+    "cache_read_input_token_cost": 1.07E-7,
+    "input_cost_per_token": 0.00000107,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0000085,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.1-codex-max": {
+    "cache_read_input_token_cost": 1.25E-7,
+    "input_cost_per_token": 0.00000125,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00001,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.1-codex-mini": {
+    "cache_read_input_token_cost": 2.5E-8,
+    "input_cost_per_token": 2.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000002,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.2": {
+    "cache_read_input_token_cost": 1.75E-7,
+    "cache_read_input_token_cost_batches": 8.75E-8,
+    "cache_read_input_token_cost_flex": 8.75E-8,
+    "cache_read_input_token_cost_priority": 3.5E-7,
+    "input_cost_per_token": 0.00000175,
+    "input_cost_per_token_batches": 8.75E-7,
+    "input_cost_per_token_flex": 8.75E-7,
+    "input_cost_per_token_priority": 0.0000035,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000014,
+    "output_cost_per_token_batches": 0.000007,
+    "output_cost_per_token_flex": 0.000007,
+    "output_cost_per_token_priority": 0.000028,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.2-codex": {
+    "cache_read_input_token_cost": 1.75E-7,
+    "input_cost_per_token": 0.00000175,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000014,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.3-codex": {
+    "cache_read_input_token_cost": 1.75E-7,
+    "input_cost_per_token": 0.00000175,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000014,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.3-codex-spark": {
+    "cache_read_input_token_cost": 1.75E-7,
+    "input_cost_per_token": 0.00000175,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 128000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000014,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode/gpt-5.4": {
+    "cache_read_input_token_cost": 2.5E-7,
+    "cache_read_input_token_cost_batches": 1.25E-7,
+    "cache_read_input_token_cost_flex": 1.25E-7,
+    "cache_read_input_token_cost_priority": 5E-7,
+    "input_cost_per_token": 0.0000025,
+    "input_cost_per_token_batches": 0.00000125,
+    "input_cost_per_token_flex": 0.00000125,
+    "input_cost_per_token_priority": 0.000005,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000015,
+    "output_cost_per_token_batches": 0.0000075,
+    "output_cost_per_token_flex": 0.0000075,
+    "output_cost_per_token_priority": 0.00003,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_read_input_token_cost": 2.5E-7,
+        "input_cost_per_token": 0.0000025,
+        "output_cost_per_token": 0.000015,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_read_input_token_cost": 5E-7,
+        "input_cost_per_token": 0.000005,
+        "output_cost_per_token": 0.0000225,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-5.4-mini": {
+    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost_batches": 3.75E-8,
+    "cache_read_input_token_cost_flex": 3.75E-8,
+    "cache_read_input_token_cost_priority": 1.5E-7,
+    "input_cost_per_token": 7.5E-7,
+    "input_cost_per_token_batches": 3.75E-7,
+    "input_cost_per_token_flex": 3.75E-7,
+    "input_cost_per_token_priority": 0.0000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0000045,
+    "output_cost_per_token_batches": 0.00000225,
+    "output_cost_per_token_flex": 0.00000225,
+    "output_cost_per_token_priority": 0.000009,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.4-nano": {
+    "cache_read_input_token_cost": 2E-8,
+    "cache_read_input_token_cost_batches": 1E-8,
+    "cache_read_input_token_cost_flex": 1E-8,
+    "input_cost_per_token": 2E-7,
+    "input_cost_per_token_batches": 1E-7,
+    "input_cost_per_token_flex": 1E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 272000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00000125,
+    "output_cost_per_token_batches": 6.25E-7,
+    "output_cost_per_token_flex": 6.25E-7,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.4-pro": {
+    "cache_read_input_token_cost": 0.00003,
+    "cache_read_input_token_cost_flex": 0.000015,
+    "input_cost_per_token": 0.00003,
+    "input_cost_per_token_flex": 0.000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00018,
+    "output_cost_per_token_flex": 0.00009,
+    "reasoning_effort_levels": [
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.5": {
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 2.5E-7,
+    "cache_read_input_token_cost_flex": 2.5E-7,
+    "cache_read_input_token_cost_priority": 0.00000125,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_batches": 0.0000025,
+    "input_cost_per_token_flex": 0.0000025,
+    "input_cost_per_token_priority": 0.0000125,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00003,
+    "output_cost_per_token_batches": 0.000015,
+    "output_cost_per_token_flex": 0.000015,
+    "output_cost_per_token_priority": 0.000075,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_read_input_token_cost": 5E-7,
+        "input_cost_per_token": 0.000005,
+        "output_cost_per_token": 0.00003,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_read_input_token_cost": 0.000001,
+        "input_cost_per_token": 0.00001,
+        "output_cost_per_token": 0.000045,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-5.5-pro": {
+    "cache_read_input_token_cost": 0.00003,
+    "cache_read_input_token_cost_batches": 0.000015,
+    "cache_read_input_token_cost_flex": 0.000015,
+    "input_cost_per_token": 0.00003,
+    "input_cost_per_token_batches": 0.000015,
+    "input_cost_per_token_flex": 0.000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00018,
+    "output_cost_per_token_batches": 0.00009,
+    "output_cost_per_token_flex": 0.00009,
+    "reasoning_effort_levels": [
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_service_tier": true,
+    "supports_vision": true
+  },
+  "opencode/gpt-5.6-luna": {
+    "cache_creation_input_token_cost": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr": 5E-7,
+    "cache_creation_input_token_cost_above_12hr_batches": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_flex": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.000001,
+    "cache_creation_input_token_cost_batches": 1.25E-7,
+    "cache_creation_input_token_cost_flex": 1.25E-7,
+    "cache_creation_input_token_cost_priority": 5E-7,
+    "cache_read_input_token_cost": 2E-8,
+    "cache_read_input_token_cost_batches": 1E-8,
+    "cache_read_input_token_cost_flex": 1E-8,
+    "cache_read_input_token_cost_priority": 4E-8,
+    "input_cost_per_token": 2E-7,
+    "input_cost_per_token_batches": 1E-7,
+    "input_cost_per_token_flex": 1E-7,
+    "input_cost_per_token_priority": 4E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0000012,
+    "output_cost_per_token_batches": 6E-7,
+    "output_cost_per_token_flex": 6E-7,
+    "output_cost_per_token_priority": 0.0000024,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 2.5E-7,
+        "cache_creation_input_token_cost_above_12hr": 5E-7,
+        "cache_read_input_token_cost": 2E-8,
+        "input_cost_per_token": 2E-7,
+        "output_cost_per_token": 0.0000012,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 5E-7,
+        "cache_creation_input_token_cost_above_12hr": 0.000001,
+        "cache_read_input_token_cost": 4E-8,
+        "input_cost_per_token": 4E-7,
+        "output_cost_per_token": 0.0000018,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-5.6-sol": {
+    "cache_creation_input_token_cost": 0.000005,
+    "cache_creation_input_token_cost_above_12hr": 0.00001,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.000005,
+    "cache_creation_input_token_cost_above_12hr_flex": 0.000005,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00002,
+    "cache_creation_input_token_cost_batches": 0.0000025,
+    "cache_creation_input_token_cost_flex": 0.0000025,
+    "cache_creation_input_token_cost_priority": 0.00001,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_batches": 2E-7,
+    "cache_read_input_token_cost_flex": 2E-7,
+    "cache_read_input_token_cost_priority": 8E-7,
+    "input_cost_per_token": 0.000004,
+    "input_cost_per_token_batches": 0.000002,
+    "input_cost_per_token_flex": 0.000002,
+    "input_cost_per_token_priority": 0.000008,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00002,
+    "output_cost_per_token_batches": 0.00001,
+    "output_cost_per_token_flex": 0.00001,
+    "output_cost_per_token_priority": 0.00004,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.000005,
+        "cache_creation_input_token_cost_above_12hr": 0.00001,
+        "cache_read_input_token_cost": 4E-7,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.00002,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.00001,
+        "cache_creation_input_token_cost_above_12hr": 0.00002,
+        "cache_read_input_token_cost": 8E-7,
+        "input_cost_per_token": 0.000008,
+        "output_cost_per_token": 0.00003,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-5.6-terra": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr": 0.000005,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_flex": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00001,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_creation_input_token_cost_flex": 0.00000125,
+    "cache_creation_input_token_cost_priority": 0.000005,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "cache_read_input_token_cost_flex": 1E-7,
+    "cache_read_input_token_cost_priority": 4E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "input_cost_per_token_flex": 0.000001,
+    "input_cost_per_token_priority": 0.000004,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000012,
+    "output_cost_per_token_batches": 0.000006,
+    "output_cost_per_token_flex": 0.000006,
+    "output_cost_per_token_priority": 0.000024,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.0000025,
+        "cache_creation_input_token_cost_above_12hr": 0.000005,
+        "cache_read_input_token_cost": 2E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.000012,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.000005,
+        "cache_creation_input_token_cost_above_12hr": 0.00001,
+        "cache_read_input_token_cost": 4E-7,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000018,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6-astra": {
+    "cache_creation_input_token_cost": 0.0000125,
+    "cache_creation_input_token_cost_above_12hr": 0.000025,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.0000125,
+    "cache_creation_input_token_cost_above_12hr_flex": 0.0000125,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00005,
+    "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00015000000000000001,
+    "cache_creation_input_token_cost_batches": 0.00000625,
+    "cache_creation_input_token_cost_flex": 0.00000625,
+    "cache_creation_input_token_cost_priority": 0.000025,
+    "cache_creation_input_token_cost_ultrafast": 0.000075,
+    "cache_read_input_token_cost": 0.000001,
+    "cache_read_input_token_cost_batches": 5E-7,
+    "cache_read_input_token_cost_flex": 5E-7,
+    "cache_read_input_token_cost_priority": 0.000002,
+    "cache_read_input_token_cost_ultrafast": 0.000006,
+    "input_cost_per_token": 0.00001,
+    "input_cost_per_token_batches": 0.000005,
+    "input_cost_per_token_flex": 0.000005,
+    "input_cost_per_token_priority": 0.00002,
+    "input_cost_per_token_ultrafast": 0.00006,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00005,
+    "output_cost_per_token_batches": 0.000025,
+    "output_cost_per_token_flex": 0.000025,
+    "output_cost_per_token_priority": 0.0001,
+    "output_cost_per_token_ultrafast": 0.00030000000000000003,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.0000125,
+        "cache_creation_input_token_cost_above_12hr": 0.000025,
+        "cache_read_input_token_cost": 0.000001,
+        "input_cost_per_token": 0.00001,
+        "output_cost_per_token": 0.00005,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.000025,
+        "cache_creation_input_token_cost_above_12hr": 0.00005,
+        "cache_read_input_token_cost": 0.000002,
+        "input_cost_per_token": 0.00002,
+        "output_cost_per_token": 0.000075,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6-luna": {
+    "cache_creation_input_token_cost": 1.25E-7,
+    "cache_creation_input_token_cost_above_12hr": 2.5E-7,
+    "cache_creation_input_token_cost_above_12hr_batches": 1.25E-7,
+    "cache_creation_input_token_cost_above_12hr_flex": 1.25E-7,
+    "cache_creation_input_token_cost_above_12hr_priority": 5E-7,
+    "cache_creation_input_token_cost_batches": 6.25E-8,
+    "cache_creation_input_token_cost_flex": 6.25E-8,
+    "cache_creation_input_token_cost_priority": 2.5E-7,
+    "cache_read_input_token_cost": 1E-8,
+    "cache_read_input_token_cost_batches": 5E-9,
+    "cache_read_input_token_cost_flex": 5E-9,
+    "cache_read_input_token_cost_priority": 2E-8,
+    "input_cost_per_token": 1E-7,
+    "input_cost_per_token_batches": 5E-8,
+    "input_cost_per_token_flex": 5E-8,
+    "input_cost_per_token_priority": 2E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 5E-7,
+    "output_cost_per_token_batches": 2.5E-7,
+    "output_cost_per_token_flex": 2.5E-7,
+    "output_cost_per_token_priority": 0.000001,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.25E-7,
+        "cache_creation_input_token_cost_above_12hr": 2.5E-7,
+        "cache_read_input_token_cost": 1E-8,
+        "input_cost_per_token": 1E-7,
+        "output_cost_per_token": 5E-7,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5E-7,
+        "cache_creation_input_token_cost_above_12hr": 5E-7,
+        "cache_read_input_token_cost": 2E-8,
+        "input_cost_per_token": 2E-7,
+        "output_cost_per_token": 7.5E-7,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6-sol": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr": 0.000005,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_flex": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00001,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_creation_input_token_cost_flex": 0.00000125,
+    "cache_creation_input_token_cost_priority": 0.000005,
+    "cache_read_input_token_cost": 2E-7,
+    "cache_read_input_token_cost_batches": 1E-7,
+    "cache_read_input_token_cost_flex": 1E-7,
+    "cache_read_input_token_cost_priority": 4E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "input_cost_per_token_flex": 0.000001,
+    "input_cost_per_token_priority": 0.000004,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "output_cost_per_token_flex": 0.000005,
+    "output_cost_per_token_priority": 0.00002,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.0000025,
+        "cache_creation_input_token_cost_above_12hr": 0.000005,
+        "cache_read_input_token_cost": 2E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.00001,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.000005,
+        "cache_creation_input_token_cost_above_12hr": 0.00001,
+        "cache_read_input_token_cost": 4E-7,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000015,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6.1-sol": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr": 0.000005,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_flex": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00001,
+    "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00003,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_creation_input_token_cost_flex": 0.00000125,
+    "cache_creation_input_token_cost_priority": 0.000005,
+    "cache_creation_input_token_cost_ultrafast": 0.000015,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "cache_read_input_token_cost_flex": 5E-8,
+    "cache_read_input_token_cost_priority": 2E-7,
+    "cache_read_input_token_cost_ultrafast": 6E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "input_cost_per_token_flex": 0.000001,
+    "input_cost_per_token_priority": 0.000004,
+    "input_cost_per_token_ultrafast": 0.000012,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "output_cost_per_token_flex": 0.000005,
+    "output_cost_per_token_priority": 0.00002,
+    "output_cost_per_token_ultrafast": 0.00006,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.0000025,
+        "cache_creation_input_token_cost_above_12hr": 0.000005,
+        "cache_read_input_token_cost": 1E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.00001,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.000005,
+        "cache_creation_input_token_cost_above_12hr": 0.00001,
+        "cache_read_input_token_cost": 2E-7,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000015,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6.2-astra": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_12hr": 0.00002,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.00001,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00004,
+    "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00006,
+    "cache_creation_input_token_cost_batches": 0.000005,
+    "cache_creation_input_token_cost_priority": 0.00002,
+    "cache_creation_input_token_cost_ultrafast": 0.00003,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_batches": 2E-7,
+    "cache_read_input_token_cost_priority": 8E-7,
+    "cache_read_input_token_cost_ultrafast": 0.0000012,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_batches": 0.000004,
+    "input_cost_per_token_priority": 0.000016,
+    "input_cost_per_token_ultrafast": 0.000024,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_batches": 0.00002,
+    "output_cost_per_token_priority": 0.00008,
+    "output_cost_per_token_ultrafast": 0.00012000000000000002,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00012000000000000002,
+        "cache_creation_input_token_cost_ultrafast": 0.00006,
+        "cache_read_input_token_cost_ultrafast": 0.0000024,
+        "effective_at": "2027-03-01T08:00:00Z",
+        "input_cost_per_token_ultrafast": 0.000048,
+        "output_cost_per_token_ultrafast": 0.00024000000000000003
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00001,
+        "cache_creation_input_token_cost_above_12hr": 0.00002,
+        "cache_read_input_token_cost": 4E-7,
+        "input_cost_per_token": 0.000008,
+        "output_cost_per_token": 0.00004,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.00002,
+        "cache_creation_input_token_cost_above_12hr": 0.00004,
+        "cache_read_input_token_cost": 8E-7,
+        "input_cost_per_token": 0.000016,
+        "output_cost_per_token": 0.00006,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6.2-sol": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr": 0.000005,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.0000025,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00001,
+    "cache_creation_input_token_cost_above_12hr_ultrafast": 0.000015,
+    "cache_creation_input_token_cost_batches": 0.00000125,
+    "cache_creation_input_token_cost_priority": 0.000005,
+    "cache_creation_input_token_cost_ultrafast": 0.0000075,
+    "cache_read_input_token_cost": 1E-7,
+    "cache_read_input_token_cost_batches": 5E-8,
+    "cache_read_input_token_cost_priority": 2E-7,
+    "cache_read_input_token_cost_ultrafast": 3E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.000001,
+    "input_cost_per_token_priority": 0.000004,
+    "input_cost_per_token_ultrafast": 0.000006,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00001,
+    "output_cost_per_token_batches": 0.000005,
+    "output_cost_per_token_priority": 0.00002,
+    "output_cost_per_token_ultrafast": 0.00003,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost_above_12hr_ultrafast": 0.00003,
+        "cache_creation_input_token_cost_ultrafast": 0.000015,
+        "cache_read_input_token_cost_ultrafast": 6E-7,
+        "effective_at": "2027-03-01T08:00:00Z",
+        "input_cost_per_token_ultrafast": 0.000012,
+        "output_cost_per_token_ultrafast": 0.00006
+      }
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.0000025,
+        "cache_creation_input_token_cost_above_12hr": 0.000005,
+        "cache_read_input_token_cost": 1E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.00001,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.000005,
+        "cache_creation_input_token_cost_above_12hr": 0.00001,
+        "cache_read_input_token_cost": 2E-7,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000015,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-6.3-astra": {
+    "cache_creation_input_token_cost": 0.00001,
+    "cache_creation_input_token_cost_above_12hr": 0.00002,
+    "cache_creation_input_token_cost_above_12hr_batches": 0.00001,
+    "cache_creation_input_token_cost_above_12hr_priority": 0.00004,
+    "cache_creation_input_token_cost_batches": 0.000005,
+    "cache_creation_input_token_cost_priority": 0.00002,
+    "cache_read_input_audio_token_cost_priority": 8E-7,
+    "cache_read_input_token_cost": 4E-7,
+    "cache_read_input_token_cost_batches": 2E-7,
+    "cache_read_input_token_cost_priority": 8E-7,
+    "input_cost_per_audio_token_batches": 0.000004,
+    "input_cost_per_token": 0.000008,
+    "input_cost_per_token_batches": 0.000004,
+    "input_cost_per_token_priority": 0.000016,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "responses",
+    "output_cost_per_token": 0.00004,
+    "output_cost_per_token_batches": 0.00002,
+    "output_cost_per_token_priority": 0.00008,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_service_tier": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00001,
+        "cache_creation_input_token_cost_above_12hr": 0.00002,
+        "cache_read_input_token_cost": 4E-7,
+        "input_cost_per_token": 0.000008,
+        "output_cost_per_token": 0.00004,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.00002,
+        "cache_creation_input_token_cost_above_12hr": 0.00004,
+        "cache_read_input_token_cost": 8E-7,
+        "input_cost_per_token": 0.000016,
+        "output_cost_per_token": 0.00006,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode/gpt-transcribe": {
+    "input_cost_per_second": 0.000075,
+    "litellm_provider": "opencode",
+    "mode": "audio_transcription",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "text",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/grok-4.5": {
+    "cache_read_input_token_cost": 3E-7,
+    "cache_read_input_token_cost_batches": 2.4E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.0000016,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000006,
+    "output_cost_per_token_batches": 0.0000048,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_read_input_token_cost": 3E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.000006,
+        "range": [
+          0,
+          200000
+        ]
+      },
+      {
+        "cache_read_input_token_cost": 6E-7,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000012,
+        "range": [
+          200000,
+          500000
+        ]
+      }
+    ]
+  },
+  "opencode/grok-4.6": {
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 4E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.0000016,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000006,
+    "output_cost_per_token_batches": 0.0000048,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_read_input_token_cost": 5E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.000006,
+        "range": [
+          0,
+          200000
+        ]
+      },
+      {
+        "cache_read_input_token_cost": 0.000001,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000012,
+        "range": [
+          200000,
+          500000
+        ]
+      }
+    ]
+  },
+  "opencode/grok-4.7": {
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_batches": 4E-7,
+    "input_cost_per_token": 0.000002,
+    "input_cost_per_token_batches": 0.0000016,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 500000,
+    "max_output_tokens": 500000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000006,
+    "output_cost_per_token_batches": 0.0000048,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_read_input_token_cost": 5E-7,
+        "input_cost_per_token": 0.000002,
+        "output_cost_per_token": 0.000006,
+        "range": [
+          0,
+          200000
+        ]
+      },
+      {
+        "cache_read_input_token_cost": 0.000001,
+        "input_cost_per_token": 0.000004,
+        "output_cost_per_token": 0.000012,
+        "range": [
+          200000,
+          500000
+        ]
+      }
+    ]
+  },
+  "opencode/grok-build-0.1": {
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 0.000001,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 256000,
+    "max_output_tokens": 256000,
+    "mode": "responses",
+    "output_cost_per_token": 0.000002,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/grok-voice-transcribe-2.0": {
+    "input_cost_per_second": 0.0000277783333333,
+    "litellm_provider": "opencode",
+    "mode": "audio_transcription",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/grok-voice-tts-1.0": {
+    "input_cost_per_character": 0.000015,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 60000,
+    "mode": "audio_speech",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "audio"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/hy4": {
+    "cache_read_input_token_cost": 4.2E-8,
+    "input_cost_per_token": 8.34E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 983040,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.000002501,
+    "reasoning_effort_levels": [
+      "none",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/hy4-flash-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 983040,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "reasoning_effort_levels": [
+      "none",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/iceman-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": false
+  },
+  "opencode/kimi-k3": {
+    "cache_creation_input_token_cost": 0.000003,
+    "cache_read_input_token_cost": 3E-7,
+    "input_cost_per_token": 0.000003,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.000015,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 0.000002,
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 0.000002,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.00001,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/kimi-k3.1-pro-fast": {
+    "cache_creation_input_token_cost": 0.000004,
+    "cache_read_input_token_cost": 4E-7,
+    "input_cost_per_token": 0.000004,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/kokoro-82m": {
+    "input_cost_per_character": 9.9E-7,
+    "litellm_provider": "opencode",
+    "mode": "audio_speech",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "audio"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/mimo-v2.6-flash-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 200000,
+    "max_output_tokens": 32000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/minimax-m2.5": {
+    "cache_read_input_token_cost": 6E-8,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 204800,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": false
+  },
+  "opencode/minimax-m2.7": {
+    "cache_read_input_token_cost": 6E-8,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 204800,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": false
+  },
+  "opencode/minimax-m3": {
+    "cache_read_input_token_cost": 6E-8,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 512000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/minimax-m3.1-flash": {
+    "cache_creation_input_token_cost": 1.5E-7,
+    "cache_read_input_token_cost": 1.5E-8,
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 524288,
+    "mode": "chat",
+    "output_cost_per_token": 6E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/mistral-embed": {
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8000,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "output_vector_size": 3072,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/mistral-large-4": {
+    "cache_read_input_token_cost": 7E-8,
+    "input_cost_per_token": 6.8E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.00000209,
+    "reasoning_effort_levels": [
+      "none",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode/muse-ember-1.0": {
+    "cache_creation_input_token_cost": 0.0,
+    "cache_read_input_token_cost": 4E-9,
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 270000,
+    "mode": "responses",
+    "output_cost_per_token": 5E-7,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.0,
+        "cache_read_input_token_cost": 4E-9,
+        "input_cost_per_token": 1E-7,
+        "output_cost_per_token": 5E-7,
+        "range": [
+          0,
+          200000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 0.0,
+        "cache_read_input_token_cost": 1.2E-8,
+        "input_cost_per_token": 3E-7,
+        "output_cost_per_token": 0.0000015,
+        "range": [
+          200000,
+          1048576
+        ]
+      }
+    ]
+  },
+  "opencode/muse-ember-1.1": {
+    "cache_read_input_token_cost": 2E-9,
+    "input_cost_per_token": 7E-8,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 270000,
+    "mode": "responses",
+    "output_cost_per_token": 3.5E-7,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/muse-ember-1.1-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 270000,
+    "mode": "responses",
+    "output_cost_per_token": 0.0,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/muse-spark-1.2": {
+    "cache_read_input_token_cost": 1.5E-7,
+    "input_cost_per_token": 0.00000125,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "responses",
+    "output_cost_per_token": 0.00000425,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/muse-spark-1.3": {
+    "cache_read_input_token_cost": 1.5E-7,
+    "input_cost_per_token": 0.00000125,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "responses",
+    "output_cost_per_token": 0.00000425,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/muse-wonder-1.0": {
+    "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_token": 0.000004,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "responses",
+    "output_cost_per_token": 0.00002,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/responses"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/nemotron-3.5-lightning-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode/nemotron-3.5-super-vl": {
+    "cache_read_input_token_cost": 2E-8,
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 5E-7,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/nemotron-3.5-super-vl-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/qwen3-embedding-8b": {
+    "input_cost_per_token": 1E-8,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 32768,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/qwen3.5-plus": {
+    "cache_creation_input_token_cost": 2.5E-7,
+    "cache_read_input_token_cost": 2E-8,
+    "input_cost_per_token": 2E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/qwen3.6-plus": {
+    "cache_creation_input_token_cost": 6.25E-7,
+    "cache_read_input_token_cost": 5E-8,
+    "input_cost_per_token": 5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 65536,
+    "mode": "chat",
+    "output_cost_per_token": 0.000003,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/qwen3.8-flash": {
+    "cache_creation_input_token_cost": 2E-7,
+    "cache_read_input_token_cost": 1.6E-8,
+    "input_cost_per_token": 1.5E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.7E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/qwen3.8-max": {
+    "cache_creation_input_token_cost": 0.0000025,
+    "cache_read_input_token_cost": 2.5E-7,
+    "input_cost_per_token": 0.000002,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.000006,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "opencode/qwen3.8-omni-flash": {
+    "cache_creation_input_token_cost": 1.13E-7,
+    "cache_read_input_token_cost": 1.4E-8,
+    "input_cost_per_token": 1.13E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 3.82E-7,
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode/sonic-3": {
+    "input_cost_per_character": 0.000065,
+    "litellm_provider": "opencode",
+    "mode": "audio_speech",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "audio"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/text-embedding-3-large": {
+    "input_cost_per_token": 1.3E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/text-embedding-3-small": {
+    "input_cost_per_token": 2E-8,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/voxtral-mini-transcribe-3": {
+    "input_cost_per_second": 0.0000583333333333,
+    "litellm_provider": "opencode",
+    "mode": "audio_transcription",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/voxtral-small-transcribe-3": {
+    "input_cost_per_second": 0.0000666666666667,
+    "litellm_provider": "opencode",
+    "mode": "audio_transcription",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/voxtral-tts-3": {
+    "input_cost_per_character": 0.000013,
+    "litellm_provider": "opencode",
+    "mode": "audio_speech",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/speech"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supported_output_modalities": [
+      "audio"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/voyage-4": {
+    "input_cost_per_token": 6E-8,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 32000,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/voyage-code-4": {
+    "input_cost_per_token": 1.2E-7,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 32000,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/whisper-large-v3": {
+    "input_cost_per_second": 0.0000075,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 448,
+    "max_output_tokens": 448,
+    "mode": "audio_transcription",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode/whisper-large-v3-turbo": {
+    "input_cost_per_second": 0.00000333333333333,
+    "litellm_provider": "opencode",
+    "max_input_tokens": 448,
+    "max_output_tokens": 448,
+    "mode": "audio_transcription",
+    "source": "https://opencode.ai/inference/v1/models",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
+  },
+  "opencode_go/beam-contributor": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode_go/claude-haiku-5-5": {
+    "cache_creation_input_token_cost": 1.25E-7,
+    "cache_read_input_token_cost": 1E-8,
+    "default_reasoning_effort": "medium",
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 5E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/messages"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.25E-7,
+        "cache_read_input_token_cost": 1E-8,
+        "input_cost_per_token": 1E-7,
+        "output_cost_per_token": 5E-7,
+        "range": [
+          0,
+          100000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 6.25E-7,
+        "cache_read_input_token_cost": 5E-8,
         "input_cost_per_token": 5E-7,
         "output_cost_per_token": 0.0000025,
         "range": [
@@ -126448,12 +130543,20 @@
       ]
     },
     "output_cost_per_token": 0.00000396,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": false
   },
   "opencode_go/deepseek-v4.1-flash": {
@@ -126492,29 +130595,175 @@
       ]
     },
     "output_cost_per_token": 0.0000012,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode_go/deepseek-v4.1-flash-fast": {
+    "cache_read_input_token_cost": 1.2E-8,
+    "input_cost_per_token": 6E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 6E-9,
+      "input_cost_per_token": 3E-7,
+      "output_cost_per_token": 0.0000012,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 0.0000024,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true
   },
   "opencode_go/gemini-4-argon": {
     "cache_read_input_token_cost": 2E-7,
+    "input_cost_per_audio_token": 0.000004,
     "input_cost_per_token": 0.000004,
     "litellm_provider": "opencode_go",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 0.00002,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1beta/models"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video",
+      "audio"
+    ],
+    "supports_audio_input": true,
     "supports_function_calling": true,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
+  },
+  "opencode_go/gemini-decision-1": {
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 262144,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_pdf_input": true,
+    "supports_reasoning": false,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode_go/gemini-decision-2": {
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 262144,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
+    "supports_function_calling": false,
+    "supports_pdf_input": true,
+    "supports_reasoning": false,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode_go/gemini-embedding-2": {
+    "input_cost_per_token": 2E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "output_vector_size": 3072,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
   },
   "opencode_go/glm-5.3": {
     "cache_read_input_token_cost": 2.6E-7,
@@ -126524,12 +130773,46 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000044,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": false
+  },
+  "opencode_go/glm-5.3-fast": {
+    "cache_read_input_token_cost": 5.2E-7,
+    "input_cost_per_token": 0.0000028,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000088,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": false
   },
   "opencode_go/glm-5.3-flash": {
@@ -126540,12 +130823,24 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 5E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/glm-5.4": {
@@ -126556,37 +130851,62 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000044,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true
   },
   "opencode_go/gpt-5.6-luna": {
     "cache_creation_input_token_cost": 2.5E-7,
     "cache_creation_input_token_cost_above_12hr": 5E-7,
     "cache_read_input_token_cost": 2E-8,
-    "input_cost_per_token": 2.0000000000000002E-7,
+    "input_cost_per_token": 2E-7,
     "litellm_provider": "opencode_go",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
     "output_cost_per_token": 0.0000012,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/responses"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
         "cache_creation_input_token_cost": 2.5E-7,
         "cache_creation_input_token_cost_above_12hr": 5E-7,
         "cache_read_input_token_cost": 2E-8,
-        "input_cost_per_token": 2.0000000000000002E-7,
+        "input_cost_per_token": 2E-7,
         "output_cost_per_token": 0.0000012,
         "range": [
           0,
@@ -126597,8 +130917,8 @@
         "cache_creation_input_token_cost": 5E-7,
         "cache_creation_input_token_cost_above_12hr": 0.000001,
         "cache_read_input_token_cost": 4E-8,
-        "input_cost_per_token": 4.0000000000000003E-7,
-        "output_cost_per_token": 0.0000018000000000000001,
+        "input_cost_per_token": 4E-7,
+        "output_cost_per_token": 0.0000018,
         "range": [
           272000,
           1050000
@@ -126610,25 +130930,39 @@
     "cache_creation_input_token_cost": 1.25E-7,
     "cache_creation_input_token_cost_above_12hr": 2.5E-7,
     "cache_read_input_token_cost": 1E-8,
-    "input_cost_per_token": 1.0000000000000001E-7,
+    "input_cost_per_token": 1E-7,
     "litellm_provider": "opencode_go",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
     "output_cost_per_token": 5E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "none",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/responses"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
         "cache_creation_input_token_cost": 1.25E-7,
         "cache_creation_input_token_cost_above_12hr": 2.5E-7,
         "cache_read_input_token_cost": 1E-8,
-        "input_cost_per_token": 1.0000000000000001E-7,
+        "input_cost_per_token": 1E-7,
         "output_cost_per_token": 5E-7,
         "range": [
           0,
@@ -126639,8 +130973,55 @@
         "cache_creation_input_token_cost": 2.5E-7,
         "cache_creation_input_token_cost_above_12hr": 5E-7,
         "cache_read_input_token_cost": 2E-8,
-        "input_cost_per_token": 2.0000000000000002E-7,
+        "input_cost_per_token": 2E-7,
         "output_cost_per_token": 7.5E-7,
+        "range": [
+          272000,
+          1050000
+        ]
+      }
+    ]
+  },
+  "opencode_go/gpt-6-luna-decision": {
+    "cache_creation_input_token_cost": 1.25E-7,
+    "cache_creation_input_token_cost_above_12hr": 2.5E-7,
+    "cache_read_input_token_cost": 1E-8,
+    "input_cost_per_token": 1E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 922000,
+    "max_output_tokens": 128000,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": true,
+    "tiered_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.25E-7,
+        "cache_creation_input_token_cost_above_12hr": 2.5E-7,
+        "cache_read_input_token_cost": 1E-8,
+        "input_cost_per_token": 1E-7,
+        "output_cost_per_token": 0.0,
+        "range": [
+          0,
+          272000
+        ]
+      },
+      {
+        "cache_creation_input_token_cost": 2.5E-7,
+        "cache_creation_input_token_cost_above_12hr": 5E-7,
+        "cache_read_input_token_cost": 2E-8,
+        "input_cost_per_token": 2E-7,
+        "output_cost_per_token": 0.0,
         "range": [
           272000,
           1050000
@@ -126656,12 +131037,23 @@
     "max_output_tokens": 500000,
     "mode": "responses",
     "output_cost_per_token": 0.000006,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/responses"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
@@ -126693,9 +131085,17 @@
     "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 0.000002501,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "none",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
     ],
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -126709,12 +131109,80 @@
     "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 2.81E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "none",
+      "high"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode_go/iceman-contributor-free": {
+    "cache_read_input_token_cost": 0.0,
+    "input_cost_per_token": 0.0,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 917504,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": false
+  },
+  "opencode_go/jev-1.14": {
+    "input_cost_per_token": 4.2E-8,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 64000,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "opencode_go/jev-1.16": {
+    "input_cost_per_token": 2.1E-8,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 64000,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/decisions",
+      "/v1/systemone"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_response_schema": true,
     "supports_vision": true
   },
   "opencode_go/kimi-k3": {
@@ -126726,12 +131194,22 @@
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.000015,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/kimi-k3.1-pro": {
@@ -126743,12 +131221,82 @@
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.00001,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode_go/kimi-k3.1-pro-fast": {
+    "cache_creation_input_token_cost": 0.000004,
+    "cache_read_input_token_cost": 4E-7,
+    "input_cost_per_token": 0.000004,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.00002,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
+  },
+  "opencode_go/kimi-k3.2-flash": {
+    "cache_creation_input_token_cost": 3E-7,
+    "cache_read_input_token_cost": 6E-9,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000012,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/longcat-2.5": {
@@ -126760,9 +131308,13 @@
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.0000012,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image"
     ],
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -126776,12 +131328,20 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 2.8E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/mimo-v2.6-pro": {
@@ -126792,12 +131352,20 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 8.7E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "audio",
+      "video"
+    ],
+    "supports_audio_input": true,
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/minimax-m3": {
@@ -126808,12 +131376,18 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000012,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/messages"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_video_input": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
@@ -126844,12 +131418,25 @@
     "max_output_tokens": 524288,
     "mode": "chat",
     "output_cost_per_token": 6E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/minimax-m4": {
@@ -126860,68 +131447,104 @@
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.0000031,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
-    "supports_function_calling": true,
-    "supports_reasoning": true,
-    "supports_vision": true
-  },
-  "opencode_go/muse-spark-1.2-contributor": {
-    "cache_read_input_token_cost": 2E-9,
-    "input_cost_per_token": 1.0000000000000001E-7,
-    "litellm_provider": "opencode_go",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 131072,
-    "mode": "responses",
-    "output_cost_per_token": 2.0000000000000002E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
-    "supported_endpoints": [
-      "/v1/responses"
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
     ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
-  "opencode_go/muse-spark-1.3-contributor": {
+  "opencode_go/muse-ember-1.1": {
     "cache_read_input_token_cost": 2E-9,
-    "input_cost_per_token": 1.0000000000000001E-7,
+    "input_cost_per_token": 7E-8,
     "litellm_provider": "opencode_go",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 270000,
     "mode": "responses",
-    "output_cost_per_token": 2.0000000000000002E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "output_cost_per_token": 3.5E-7,
+    "reasoning_effort_levels": [
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/responses"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
+  },
+  "opencode_go/qwen3-embedding-8b": {
+    "input_cost_per_token": 1E-8,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 32768,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
   },
   "opencode_go/qwen3.7-plus": {
     "cache_creation_input_token_cost": 5E-7,
     "cache_read_input_token_cost": 4E-8,
-    "input_cost_per_token": 4.0000000000000003E-7,
+    "input_cost_per_token": 4E-7,
     "litellm_provider": "opencode_go",
     "max_input_tokens": 1000000,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 0.0000016000000000000001,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "output_cost_per_token": 0.0000016,
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/messages"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_video_input": true,
     "supports_vision": true,
     "tiered_pricing": [
       {
         "cache_creation_input_token_cost": 5E-7,
         "cache_read_input_token_cost": 4E-8,
-        "input_cost_per_token": 4.0000000000000003E-7,
-        "output_cost_per_token": 0.0000016000000000000001,
+        "input_cost_per_token": 4E-7,
+        "output_cost_per_token": 0.0000016,
         "range": [
           0,
           256000
@@ -126940,20 +131563,32 @@
     ]
   },
   "opencode_go/qwen3.8-flash": {
-    "cache_creation_input_token_cost": 2.0000000000000002E-7,
+    "cache_creation_input_token_cost": 2E-7,
     "cache_read_input_token_cost": 1.6E-8,
     "input_cost_per_token": 1.5E-7,
     "litellm_provider": "opencode_go",
     "max_input_tokens": 1000000,
     "max_output_tokens": 131072,
     "mode": "chat",
-    "output_cost_per_token": 4.6999999999999995E-7,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "output_cost_per_token": 4.7E-7,
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/messages"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/qwen3.8-max": {
@@ -126965,12 +131600,24 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.000006,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/messages"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/qwen4-max": {
@@ -126983,12 +131630,24 @@
     "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.0000045,
-    "source": "https://opencode.ai/v2/docs/console/go/",
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "xhigh"
+    ],
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/messages"
     ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
+    ],
     "supports_function_calling": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
     "supports_vision": true
   },
   "opencode_go/step-5": {
@@ -127006,9 +131665,14 @@
       "xhigh",
       "max"
     ],
-    "source": "https://opencode.ai/zen/go/v1/models",
+    "source": "https://opencode.ai/inference/go/v1/models",
     "supported_endpoints": [
       "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "text",
+      "image",
+      "video"
     ],
     "supports_function_calling": true,
     "supports_reasoning": true,
@@ -127037,6 +131701,23 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_vision": true
+  },
+  "opencode_go/text-embedding-3-small": {
+    "input_cost_per_token": 2E-8,
+    "litellm_provider": "opencode_go",
+    "max_input_tokens": 8192,
+    "mode": "embedding",
+    "output_cost_per_token": 0.0,
+    "source": "https://opencode.ai/inference/go/v1/models",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ],
+    "supported_modalities": [
+      "text"
+    ],
+    "supports_function_calling": false,
+    "supports_reasoning": false,
+    "supports_vision": false
   },
   "openinfer/@oi/GLM-5.3-Flash": {
     "input_cost_per_token": 1.95E-7,
@@ -151887,6 +156568,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -151926,6 +156608,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -152044,6 +156727,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -152083,6 +156767,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -152227,6 +156912,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -154270,6 +158956,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
@@ -154331,6 +159018,7 @@
     "gemini_requires_thought_signature": true,
     "gemini_supports_function_call_id": true,
     "gemini_supports_integer_enums": true,
+    "gemini_supports_media_resolution": true,
     "gemini_supports_penalty_parameters": false,
     "gemini_supports_response_json_schema": true,
     "gemini_uses_thinking_level": true,
