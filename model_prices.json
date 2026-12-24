@@ -2422,6 +2422,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000125,
     "cache_creation_input_token_cost_above_1hr": 0.00002,
     "cache_creation_input_token_cost_batches": 0.00000625,
@@ -2488,6 +2489,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000125,
     "cache_creation_input_token_cost_above_1hr": 0.00002,
     "cache_creation_input_token_cost_batches": 0.00000625,
@@ -2555,6 +2557,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001,
     "cache_creation_input_token_cost_above_1hr": 0.000016,
     "cache_creation_input_token_cost_batches": 0.000005,
@@ -2725,6 +2728,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.25E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 6.25E-7,
     "cache_creation_input_token_cost_above_1hr": 2E-7,
@@ -2862,6 +2866,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001,
     "cache_creation_input_token_cost_above_1hr": 0.000016,
     "cache_creation_input_token_cost_batches": 0.000005,
@@ -3162,6 +3167,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000625,
     "cache_creation_input_token_cost_above_1hr": 0.00001,
     "cache_creation_input_token_cost_batches": 0.000003125,
@@ -3227,6 +3233,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000625,
     "cache_creation_input_token_cost_above_1hr": 0.00001,
     "cache_creation_input_token_cost_batches": 0.000003125,
@@ -3292,6 +3299,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000625,
     "cache_creation_input_token_cost_above_1hr": 0.00001,
     "cache_read_input_token_cost": 5E-7,
@@ -3357,6 +3365,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000005,
     "cache_creation_input_token_cost_above_1hr": 0.000008,
     "cache_creation_input_token_cost_batches": 0.0000025,
@@ -3426,6 +3435,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000005,
     "cache_creation_input_token_cost_above_1hr": 0.000008,
     "cache_read_input_token_cost": 2E-7,
@@ -3667,6 +3677,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_1hr": 0.000004,
     "cache_creation_input_token_cost_batches": 0.00000125,
@@ -3738,6 +3749,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_1hr": 0.000004,
     "cache_creation_input_token_cost_batches": 0.00000125,
@@ -3810,6 +3822,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_1hr": 0.000004,
     "cache_read_input_token_cost": 1E-7,
@@ -5053,6 +5066,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -5264,6 +5278,7 @@
         "region": "ap-northeast-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -5689,6 +5704,7 @@
         "region": "ap-southeast-4"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -5818,6 +5834,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -6097,6 +6114,7 @@
         "region": "ap-southeast-4"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -6560,6 +6578,7 @@
         "region": "ap-southeast-4"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -26830,6 +26849,7 @@
       "supports_compaction": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000125,
     "cache_creation_input_token_cost_above_1hr": 0.00002,
     "cache_creation_input_token_cost_batches": 0.00000625,
@@ -27229,6 +27249,7 @@
       "supports_thinking_cache_preservation": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000625,
     "cache_creation_input_token_cost_above_1hr": 0.00001,
     "cache_creation_input_token_cost_batches": 0.000003125,
@@ -33183,6 +33204,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -33243,6 +33265,7 @@
         "model": "anthropic.claude-haiku-4-5-20251001-v1:0"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000001375,
     "cache_creation_input_token_cost_above_1hr": 0.0000022,
     "cache_read_input_token_cost": 1.1E-7,
@@ -33294,6 +33317,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -33355,6 +33379,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -33420,6 +33445,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -33484,6 +33510,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -33551,6 +33578,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000055,
     "cache_creation_input_token_cost_above_1hr": 0.0000088,
     "cache_creation_input_token_cost_batches": 0.00000275,
@@ -33620,6 +33648,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -35714,6 +35743,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000015,
     "cache_creation_input_token_cost_above_1hr": 0.000024,
     "cache_creation_input_token_cost_batches": 0.0000075,
@@ -35766,6 +35796,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000012,
     "cache_creation_input_token_cost_above_1hr": 0.0000192,
     "cache_creation_input_token_cost_batches": 0.000006,
@@ -35875,6 +35906,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.5E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 7.5E-7,
     "cache_creation_input_token_cost_above_1hr": 2.4E-7,
@@ -35932,6 +35964,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000012,
     "cache_creation_input_token_cost_above_1hr": 0.0000192,
     "cache_creation_input_token_cost_batches": 0.000006,
@@ -35986,6 +36019,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000075,
     "cache_creation_input_token_cost_above_1hr": 0.000012,
     "cache_creation_input_token_cost_batches": 0.00000375,
@@ -36035,6 +36069,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": false,
     "cache_creation_input_token_cost": 0.0000075,
     "cache_creation_input_token_cost_above_1hr": 0.000012,
     "cache_read_input_token_cost": 6E-7,
@@ -36085,6 +36120,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_creation_input_token_cost_batches": 0.000003,
@@ -36140,6 +36176,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_read_input_token_cost": 2.4E-7,
@@ -36243,6 +36280,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -36298,6 +36336,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -36355,6 +36394,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_read_input_token_cost": 1.2E-7,
@@ -36856,6 +36896,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000015,
     "cache_creation_input_token_cost_above_1hr": 0.000024,
     "cache_creation_input_token_cost_batches": 0.0000075,
@@ -36918,6 +36959,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000012,
     "cache_creation_input_token_cost_above_1hr": 0.0000192,
     "cache_creation_input_token_cost_batches": 0.000006,
@@ -37037,6 +37079,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.5E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 7.5E-7,
     "cache_creation_input_token_cost_above_1hr": 2.4E-7,
@@ -37099,6 +37142,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000012,
     "cache_creation_input_token_cost_above_1hr": 0.0000192,
     "cache_creation_input_token_cost_batches": 0.000006,
@@ -37158,6 +37202,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000075,
     "cache_creation_input_token_cost_above_1hr": 0.000012,
     "cache_creation_input_token_cost_batches": 0.00000375,
@@ -37217,6 +37262,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": false,
     "cache_creation_input_token_cost": 0.0000075,
     "cache_creation_input_token_cost_above_1hr": 0.000012,
     "cache_read_input_token_cost": 6E-7,
@@ -37277,6 +37323,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_creation_input_token_cost_batches": 0.000003,
@@ -37342,6 +37389,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_read_input_token_cost": 2.4E-7,
@@ -37455,6 +37503,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -37520,6 +37569,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -37587,6 +37637,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_read_input_token_cost": 1.2E-7,
@@ -38681,6 +38732,7 @@
   },
   "bedrock_mantle/anthropic.claude-fable-5": {
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -38759,6 +38811,7 @@
   "bedrock_mantle/anthropic.claude-haiku-5-5": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.375E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 6.875E-7,
     "cache_creation_input_token_cost_above_1hr": 2.2E-7,
@@ -38805,6 +38858,7 @@
   },
   "bedrock_mantle/anthropic.claude-mythos-5": {
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -38847,6 +38901,7 @@
   "bedrock_mantle/anthropic.claude-opus-4-7": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -38893,6 +38948,7 @@
   "bedrock_mantle/anthropic.claude-opus-4-8": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -38939,6 +38995,7 @@
   },
   "bedrock_mantle/anthropic.claude-opus-5": {
     "bedrock_converse_supports_strict_tools": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -38986,6 +39043,7 @@
   },
   "bedrock_mantle/anthropic.claude-opus-5-5": {
     "bedrock_converse_supports_strict_tools": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000055,
     "cache_creation_input_token_cost_above_1hr": 0.0000088,
     "cache_creation_input_token_cost_batches": 0.00000275,
@@ -39036,6 +39094,7 @@
   "bedrock_mantle/anthropic.claude-sonnet-5": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -39084,6 +39143,7 @@
   "bedrock_mantle/anthropic.claude-sonnet-5-5": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -49864,6 +49924,7 @@
   },
   "bedrock_mantle/us-gov-west-1/anthropic.claude-fable-5-1": {
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000015,
     "cache_creation_input_token_cost_above_1hr": 0.000024,
     "cache_creation_input_token_cost_batches": 0.0000075,
@@ -49907,6 +49968,7 @@
   "bedrock_mantle/us-gov-west-1/anthropic.claude-haiku-5-5": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.5E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 7.5E-7,
     "cache_creation_input_token_cost_above_1hr": 2.4E-7,
@@ -49954,6 +50016,7 @@
   "bedrock_mantle/us-gov-west-1/anthropic.claude-opus-4-8": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000075,
     "cache_creation_input_token_cost_above_1hr": 0.000012,
     "cache_creation_input_token_cost_batches": 0.00000375,
@@ -49995,6 +50058,7 @@
   },
   "bedrock_mantle/us-gov-west-1/anthropic.claude-opus-5": {
     "bedrock_converse_supports_strict_tools": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000075,
     "cache_creation_input_token_cost_above_1hr": 0.000012,
     "cache_creation_input_token_cost_batches": 0.00000375,
@@ -50037,6 +50101,7 @@
   },
   "bedrock_mantle/us-gov-west-1/anthropic.claude-opus-5-5": {
     "bedrock_converse_supports_strict_tools": false,
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_creation_input_token_cost_batches": 0.000003,
@@ -50082,6 +50147,7 @@
   "bedrock_mantle/us-gov-west-1/anthropic.claude-sonnet-5": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -50125,6 +50191,7 @@
   "bedrock_mantle/us-gov-west-1/anthropic.claude-sonnet-5-5": {
     "bedrock_converse_supports_strict_tools": false,
     "bedrock_output_config_effort_ceiling": "xhigh",
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -51102,6 +51169,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.375E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 6.875E-7,
     "cache_creation_input_token_cost_above_1hr": 2.2E-7,
@@ -51162,6 +51230,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -66826,6 +66895,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -67127,6 +67197,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000011,
     "cache_creation_input_token_cost_above_1hr": 0.0000176,
     "cache_creation_input_token_cost_batches": 0.0000055,
@@ -67398,6 +67469,7 @@
         "region": "eu-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -67914,6 +67986,7 @@
         "region": "eu-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -68116,11 +68189,17 @@
     ]
   },
   "exa_ai/search": {
+    "cost_per_additional_result": 0.001,
+    "input_cost_per_query": 0.007,
     "litellm_provider": "exa_ai",
+    "metadata": {
+      "notes": "Base price per /search request, covering up to 10 results. All modes use cost_per_additional_result above 10 results and output_cost_per_billable_unit per summarized page. Lite has no summaries. Exa's reported costDollars.total takes precedence when present, unless an operator priced this entry. tiered_pricing keeps what older releases bill for this entry, with its first tier at the base price. Source: https://exa.ai/pricing (2026-10-15)"
+    },
     "mode": "search",
+    "output_cost_per_billable_unit": 0.001,
     "tiered_pricing": [
       {
-        "input_cost_per_query": 0.005,
+        "input_cost_per_query": 0.007,
         "max_results_range": [
           0,
           25
@@ -68134,6 +68213,46 @@
         ]
       }
     ]
+  },
+  "exa_ai/search-deep": {
+    "input_cost_per_query": 0.012,
+    "litellm_provider": "exa_ai",
+    "metadata": {
+      "notes": "Base price per /search request with type deep, covering up to 10 results. Source: https://exa.ai/pricing (2026-10-15)"
+    },
+    "mode": "search"
+  },
+  "exa_ai/search-deep-lite": {
+    "input_cost_per_query": 0.012,
+    "litellm_provider": "exa_ai",
+    "metadata": {
+      "notes": "Base price per /search request with type deep-lite, covering up to 10 results. Source: https://exa.ai/docs/reference/pricing (2026-10-27)"
+    },
+    "mode": "search"
+  },
+  "exa_ai/search-deep-reasoning": {
+    "input_cost_per_query": 0.015,
+    "litellm_provider": "exa_ai",
+    "metadata": {
+      "notes": "Base price per /search request with type deep-reasoning, covering up to 10 results. Source: https://exa.ai/pricing (2026-10-15)"
+    },
+    "mode": "search"
+  },
+  "exa_ai/search-instant": {
+    "input_cost_per_query": 0.004,
+    "litellm_provider": "exa_ai",
+    "metadata": {
+      "notes": "Base price per /search request with type instant, covering up to 10 results. Source: https://exa.ai/pricing (2026-10-15)"
+    },
+    "mode": "search"
+  },
+  "exa_ai/search-lite": {
+    "input_cost_per_query": 0.004,
+    "litellm_provider": "exa_ai",
+    "metadata": {
+      "notes": "Base price per /search request with type lite, covering up to 10 results. Source: https://exa.ai/pricing (2026-10-22)"
+    },
+    "mode": "search"
   },
   "fal_ai/alibaba/happy-horse/image-to-video": {
     "litellm_provider": "fal_ai",
@@ -84871,6 +84990,18 @@
         "pattern": "claude-[a-z]+-(?:4[-._](?:[5-9]|[1-9]\\d)(?!\\d)|[5-9](?!\\d)(?:[-._]\\d{1,2}(?!\\d))?)"
       },
       {
+        "description": "Claude at version 4.5 or higher, with the same id shapes and version boundaries as claude-per-turn-control. On 2026-12-23 Bedrock InvokeModel in us-east-1 answered 200 with the thinking-token-count-2026-05-13 beta on Haiku 4.5, Sonnet 4.5, Opus 4.5, Sonnet 4.6, Opus 4.6, 4.7 and 4.8, Sonnet 5, Opus 5, Haiku 5.5, Sonnet 5.5, Opus 5.5, Sonnet 5.6, Opus 5.6, Fable 5.1 and Fable 5.2, and 400 invalid beta flag on Opus 4.1. Claude 3.7, Sonnet 4 and Opus 4 had reached end of life there. With the beta, streamed thinking carries estimated_tokens. Bedrock Invoke forwards the beta only where this flag is set. A deployment overrides the flag with model_info supports_thinking_token_count.",
+        "fill_missing_for_providers": [
+          "bedrock",
+          "bedrock_converse"
+        ],
+        "model_info": {
+          "supports_thinking_token_count": true
+        },
+        "name": "claude-thinking-token-count",
+        "pattern": "claude-[a-z]+-(?:4[-._](?:[5-9]|[1-9]\\d)(?!\\d)|[5-9](?!\\d)(?:[-._]\\d{1,2}(?!\\d))?)"
+      },
+      {
         "description": "Claude at version 5.1 or higher, in any id shape that contains claude-<family>-<major>-<minor>. The flag means the model accepts output_config on a message inside messages, which is how Claude Code sets effort per turn. On 2026-12-02 Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1 and Fable 5.2 answered 200 to such a message with the per-turn-control-2026-07-01 and mid-conversation-output-config-2026-07-01 betas on the Anthropic API, Bedrock InvokeModel (us-east-1) and Azure AI Foundry, and the three 5.5 models did on Vertex AI. Haiku 4.5, Opus 4.5 through 4.8, Sonnet 4.6, Sonnet 5 and Fable 5 answered 400 on every provider that served them. Opus 5 answered 200 on the Anthropic API and Vertex AI and 400 on Bedrock, so it is flagged on its own Anthropic and Vertex rows instead of here. On 2026-12-15 Databricks' Anthropic Messages route answered the same way, 200 on Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.1 and Fable 5.2 and 400 on Haiku 4.5, Opus 4.7, Opus 4.8, Sonnet 4.6, Sonnet 5 and Opus 5. A model without the flag has output_config removed from its messages when drop_params is on. A deployment overrides the flag with model_info supports_per_turn_effort.",
         "fill_missing_for_providers": [
           "anthropic",
@@ -99308,6 +99439,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000125,
     "cache_creation_input_token_cost_above_1hr": 0.00002,
     "cache_creation_input_token_cost_batches": 0.00000625,
@@ -99684,6 +99816,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001,
     "cache_creation_input_token_cost_above_1hr": 0.000016,
     "cache_creation_input_token_cost_batches": 0.000005,
@@ -99862,6 +99995,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000625,
     "cache_creation_input_token_cost_above_1hr": 0.00001,
     "cache_creation_input_token_cost_batches": 0.000003125,
@@ -100448,6 +100582,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_1hr": 0.000004,
     "cache_creation_input_token_cost_batches": 0.00000125,
@@ -100520,6 +100655,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.0000025,
     "cache_creation_input_token_cost_above_1hr": 0.000004,
     "cache_read_input_token_cost": 1E-7,
@@ -111624,6 +111760,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -111676,6 +111813,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -111731,6 +111869,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_read_input_token_cost": 1.1E-7,
@@ -113171,6 +113310,7 @@
         "region": "ap-northeast-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -113634,6 +113774,7 @@
         "region": "ap-northeast-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -143286,6 +143427,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000015,
     "cache_creation_input_token_cost_above_1hr": 0.000024,
     "cache_creation_input_token_cost_batches": 0.0000075,
@@ -143349,6 +143491,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000012,
     "cache_creation_input_token_cost_above_1hr": 0.0000192,
     "cache_creation_input_token_cost_batches": 0.000006,
@@ -143420,6 +143563,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 1.5E-7,
     "cache_creation_input_token_cost_above_100k_tokens": 7.5E-7,
     "cache_creation_input_token_cost_above_1hr": 2.4E-7,
@@ -143482,6 +143626,7 @@
       "supports_parallel_tool_use_config": true,
       "supports_tool_schema_defs": true
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000012,
     "cache_creation_input_token_cost_above_1hr": 0.0000192,
     "cache_creation_input_token_cost_batches": 0.000006,
@@ -143665,6 +143810,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_creation_input_token_cost_batches": 0.000003,
@@ -143730,6 +143876,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006,
     "cache_creation_input_token_cost_above_1hr": 0.0000096,
     "cache_read_input_token_cost": 2.4E-7,
@@ -143850,6 +143997,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -143916,6 +144064,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_creation_input_token_cost_batches": 0.0000015,
@@ -143983,6 +144132,7 @@
         "region": "us-gov-west-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000003,
     "cache_creation_input_token_cost_above_1hr": 0.0000048,
     "cache_read_input_token_cost": 1.2E-7,
@@ -144780,6 +144930,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00001375,
     "cache_creation_input_token_cost_above_1hr": 0.000022,
     "cache_creation_input_token_cost_batches": 0.000006875,
@@ -145231,6 +145382,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000011,
     "cache_creation_input_token_cost_above_1hr": 0.0000176,
     "cache_creation_input_token_cost_batches": 0.0000055,
@@ -145537,6 +145689,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.000006875,
     "cache_creation_input_token_cost_above_1hr": 0.000011,
     "cache_creation_input_token_cost_batches": 0.0000034375,
@@ -146123,6 +146276,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_creation_input_token_cost_batches": 0.000001375,
@@ -146195,6 +146349,7 @@
         "region": "us-east-1"
       }
     },
+    "bedrock_supports_native_structured_output_by_default_v2": true,
     "cache_creation_input_token_cost": 0.00000275,
     "cache_creation_input_token_cost_above_1hr": 0.0000044,
     "cache_read_input_token_cost": 1.1E-7,
