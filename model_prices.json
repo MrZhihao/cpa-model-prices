@@ -414,7 +414,20 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_responses_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning.effort"
+    ],
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning.effort",
+      "reasoning_effort"
+    ]
   },
   "aiand/google/gemma-4-31b-it": {
     "cache_read_input_token_cost": 5E-8,
@@ -22090,7 +22103,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 24,
+    "token_count_thinking_on_by_default": true
   },
   "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "cache_read_input_token_cost": 7E-9,
@@ -22106,7 +22121,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 24,
+    "token_count_thinking_on_by_default": true
   },
   "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast": {
     "cache_read_input_token_cost": 1.4E-8,
@@ -22122,7 +22139,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 24,
+    "token_count_thinking_on_by_default": true
   },
   "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "cache_read_input_token_cost": 5E-9,
@@ -22138,7 +22157,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 24,
+    "token_count_thinking_on_by_default": true
   },
   "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast": {
     "cache_read_input_token_cost": 1E-8,
@@ -22154,7 +22175,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 24,
+    "token_count_thinking_on_by_default": true
   },
   "baseten/deepseek-ai/DeepSeek-V4.1-Flash-Fast": {
     "cache_read_input_token_cost": 1.4E-8,
@@ -22170,7 +22193,9 @@
     "supports_reasoning": true,
     "supports_response_schema": false,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 24,
+    "token_count_thinking_on_by_default": true
   },
   "baseten/deepseek-flash-latest": {
     "alias_of": "baseten/deepseek-ai/DeepSeek-V4-Flash-0731"
@@ -48321,24 +48346,24 @@
     "use_openai_responses_path": true
   },
   "bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol": {
-    "cache_creation_input_token_cost": 0.0000055,
-    "cache_creation_input_token_cost_above_272k_tokens": 0.000011,
-    "cache_read_input_token_cost": 4.4E-7,
-    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
-    "input_cost_per_token": 0.0000044,
-    "input_cost_per_token_above_272k_tokens": 0.0000088,
+    "cache_creation_input_token_cost": 0.000006875,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00001375,
+    "cache_read_input_token_cost": 5.5E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 0.0000011,
+    "input_cost_per_token": 0.0000055,
+    "input_cost_per_token_above_272k_tokens": 0.000011,
     "litellm_provider": "bedrock_mantle",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "responses",
-    "output_cost_per_token": 0.000022,
-    "output_cost_per_token_above_272k_tokens": 0.000033,
+    "output_cost_per_token": 0.000033,
+    "output_cost_per_token_above_272k_tokens": 0.0000495,
     "search_context_cost_per_query": {
       "search_context_size_high": 0.012,
       "search_context_size_low": 0.012,
       "search_context_size_medium": 0.012
     },
-    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html",
+    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supported_endpoints": [
       "/v1/responses"
     ],
@@ -53630,7 +53655,13 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning_effort"
+    ]
   },
   "clf_ai_gateway/glm-4.7-flash": {
     "input_cost_per_token": 2.4E-8,
@@ -62716,7 +62747,14 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort"
+    ]
   },
   "deepinfra/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "cache_read_input_token_cost": 4.2E-9,
@@ -62732,7 +62770,14 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort"
+    ]
   },
   "deepinfra/google/gemini-2.5-flash": {
     "input_cost_per_token": 3E-7,
@@ -64746,7 +64791,19 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_system_messages": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_responses_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled"
+    ],
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "empiriolabs/deepseek-v4-1-flash-1214": {
     "cache_read_input_token_cost": 2.25E-9,
@@ -86135,7 +86192,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/models/deepseek-v4p1-flash-1214": {
     "cache_read_input_token_cost": 3E-9,
@@ -86630,6 +86695,24 @@
     "output_cost_per_token": 2.81E-7,
     "output_cost_per_token_priority": 3.5125E-7,
     "source": "https://fireworks.ai/models/fireworks/hy4-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "fireworks_ai/accounts/fireworks/models/hy4p1-flash": {
+    "cache_read_input_token_cost": 3E-9,
+    "cache_read_input_token_cost_priority": 3.75E-9,
+    "input_cost_per_token": 7E-8,
+    "input_cost_per_token_priority": 8.75E-8,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 524288,
+    "mode": "chat",
+    "output_cost_per_token": 2.81E-7,
+    "output_cost_per_token_priority": 3.5125E-7,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -88540,7 +88623,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-flex-spot": {
     "cache_read_input_token_cost": 1.5E-9,
@@ -88574,7 +88665,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ultrafast": {
     "cache_read_input_token_cost": 2.4E-8,
@@ -88591,7 +88690,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us": {
     "cache_read_input_token_cost": 9E-9,
@@ -88610,7 +88717,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot": {
     "cache_read_input_token_cost": 4.5E-9,
@@ -88746,7 +88861,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us": {
     "cache_read_input_token_cost": 9E-9,
@@ -88766,7 +88889,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-us-spot": {
     "cache_read_input_token_cost": 4.5E-9,
@@ -89669,7 +89800,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "fireworks_ai/glm-4p7": {
     "cache_read_input_token_cost": 3E-7,
@@ -101902,25 +102041,25 @@
       "supports_converse_tool_result_images": false,
       "supports_runtime_chat_completions_response_format": true
     },
-    "cache_creation_input_token_cost": 0.000005,
-    "cache_creation_input_token_cost_above_272k_tokens": 0.00001,
-    "cache_read_input_token_cost": 4E-7,
-    "cache_read_input_token_cost_above_272k_tokens": 8E-7,
-    "input_cost_per_token": 0.000004,
-    "input_cost_per_token_above_272k_tokens": 0.000008,
+    "cache_creation_input_token_cost": 0.00000625,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.0000125,
+    "cache_read_input_token_cost": 5E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 0.000001,
+    "input_cost_per_token": 0.000005,
+    "input_cost_per_token_above_272k_tokens": 0.00001,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "openai_chat_model_config": {
-      "cache_creation_input_token_cost_above_272k_tokens": 0.00001,
-      "cache_read_input_token_cost_above_272k_tokens": 8E-7,
-      "input_cost_per_token_above_272k_tokens": 0.000008,
-      "output_cost_per_token_above_272k_tokens": 0.00003
+      "cache_creation_input_token_cost_above_272k_tokens": 0.0000125,
+      "cache_read_input_token_cost_above_272k_tokens": 0.000001,
+      "input_cost_per_token_above_272k_tokens": 0.00001,
+      "output_cost_per_token_above_272k_tokens": 0.000045
     },
-    "output_cost_per_token": 0.00002,
-    "output_cost_per_token_above_272k_tokens": 0.00003,
-    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html",
+    "output_cost_per_token": 0.00003,
+    "output_cost_per_token_above_272k_tokens": 0.000045,
+    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses"
@@ -111588,6 +111727,51 @@
     "supports_response_schema": true,
     "supports_vision": true
   },
+  "huawei_maas/deepseek-v4.1-flash-1214": {
+    "cache_read_input_token_cost": 6E-9,
+    "input_cost_per_token": 3E-7,
+    "litellm_provider": "huawei_maas",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3E-9,
+      "input_cost_per_token": 1.5E-7,
+      "output_cost_per_token": 6E-7,
+      "weekday_timezone": "Asia/Shanghai",
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-01:00",
+            "04:00-06:00",
+            "10:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 0.0000012,
+    "source": "https://support.huaweicloud.com/intl/en-us/price-maas/price-maas-0002.html",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
   "huawei_maas/glm-5.2": {
     "cache_read_input_token_cost": 2.6E-7,
     "deprecation_date": "2026-11-30",
@@ -116292,7 +116476,15 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "lyceum/deepseek/deepseek-v4.1-flash-1017": {
     "cache_read_input_token_cost": 3.3E-8,
@@ -116307,7 +116499,15 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "lyceum/deepseek/deepseek-v4.1-flash-1214": {
     "cache_read_input_token_cost": 3.3E-8,
@@ -118150,7 +118350,11 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_switches": [
+      "reasoning_effort"
+    ]
   },
   "mistral/devstral-latest": {
     "cache_read_input_token_cost": 4E-8,
@@ -120933,7 +121137,14 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort"
+    ]
   },
   "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
     "cache_read_input_token_cost": 1.2E-8,
@@ -120946,7 +121157,15 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort"
+    ],
+    "token_count_tool_framing": 93
   },
   "nebius/google/gemma-3-27b-it": {
     "cache_read_input_token_cost": 4E-8,
@@ -135079,7 +135298,15 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "publicai/BSC-LT/ALIA-40b-instruct_Q8_0": {
     "input_cost_per_token": 0.0,
@@ -139268,7 +139495,14 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": false
+    "supports_vision": false,
+    "token_count_framing": 22,
+    "token_count_non_thinking_framing": 23,
+    "token_count_thinking_framing": 47,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning_effort"
+    ]
   },
   "refuseless/deepseek-v4.1-flash-fast": {
     "cache_read_input_token_cost": 3E-9,
@@ -139289,7 +139523,12 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": false
+    "supports_vision": false,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning_effort"
+    ]
   },
   "refuseless/glm-5.3-abliterated": {
     "cache_read_input_token_cost": 1.5E-7,
@@ -142905,7 +143144,21 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "token_count_responses_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning.effort"
+    ],
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort"
+    ]
   },
   "sail/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "cache_read_input_token_cost": 6E-9,
@@ -143271,7 +143524,15 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": false,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "sarvam/deepseekv4.1-flash-1017-interactive": {
     "cache_read_input_token_cost": 5.319148936E-9,
@@ -143291,7 +143552,15 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": false,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.enable_thinking",
+      "chat_template_kwargs.thinking",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "sarvam/gemma4": {
     "cache_read_input_token_cost": 1.063829787E-7,
@@ -145062,7 +145331,15 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "streamlake/deepseek-v4.1-flash-260910": {
     "cache_read_input_token_cost": 6E-9,
@@ -145076,7 +145353,15 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "streamlake/glm-5": {
     "cache_read_input_token_cost": 2E-7,
@@ -147257,7 +147542,9 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
     "cache_read_input_token_cost": 6E-9,
@@ -147273,7 +147560,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
     "cache_read_input_token_cost": 1.2E-8,
@@ -147289,7 +147578,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot": {
     "cache_read_input_token_cost": 4E-9,
@@ -147305,7 +147596,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
     "cache_read_input_token_cost": 4.8E-9,
@@ -147321,7 +147614,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast": {
     "cache_read_input_token_cost": 9.6E-9,
@@ -147337,7 +147632,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot": {
     "cache_read_input_token_cost": 1.2E-9,
@@ -147353,7 +147650,9 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-pro-latest": {
     "alias_of": "together_ai/deepseek-ai/DeepSeek-V4-Pro-0813"
@@ -152446,25 +152745,25 @@
       "supports_converse_tool_result_images": false,
       "supports_runtime_chat_completions_response_format": true
     },
-    "cache_creation_input_token_cost": 0.0000055,
-    "cache_creation_input_token_cost_above_272k_tokens": 0.000011,
-    "cache_read_input_token_cost": 4.4E-7,
-    "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
-    "input_cost_per_token": 0.0000044,
-    "input_cost_per_token_above_272k_tokens": 0.0000088,
+    "cache_creation_input_token_cost": 0.000006875,
+    "cache_creation_input_token_cost_above_272k_tokens": 0.00001375,
+    "cache_read_input_token_cost": 5.5E-7,
+    "cache_read_input_token_cost_above_272k_tokens": 0.0000011,
+    "input_cost_per_token": 0.0000055,
+    "input_cost_per_token_above_272k_tokens": 0.000011,
     "litellm_provider": "bedrock_converse",
     "max_input_tokens": 922000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "openai_chat_model_config": {
-      "cache_creation_input_token_cost_above_272k_tokens": 0.000011,
-      "cache_read_input_token_cost_above_272k_tokens": 8.8E-7,
-      "input_cost_per_token_above_272k_tokens": 0.0000088,
-      "output_cost_per_token_above_272k_tokens": 0.000033
+      "cache_creation_input_token_cost_above_272k_tokens": 0.00001375,
+      "cache_read_input_token_cost_above_272k_tokens": 0.0000011,
+      "input_cost_per_token_above_272k_tokens": 0.000011,
+      "output_cost_per_token_above_272k_tokens": 0.0000495
     },
-    "output_cost_per_token": 0.000022,
-    "output_cost_per_token_above_272k_tokens": 0.000033,
-    "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-daybreak-blue-56-sol.html",
+    "output_cost_per_token": 0.000033,
+    "output_cost_per_token_above_272k_tokens": 0.0000495,
+    "source": "https://aws.amazon.com/bedrock/pricing/",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses"
@@ -156454,7 +156753,15 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.thinking",
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort",
+      "thinking"
+    ]
   },
   "vertex_ai/deepseek-ai/deepseek-v4.1-flash-maas": {
     "cache_read_input_token_cost": 3E-8,
@@ -156477,7 +156784,14 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_switches": [
+      "chat_template_kwargs.thinking",
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort"
+    ]
   },
   "vertex_ai/gemini-2.0-flash": {
     "cache_read_input_audio_token_cost": 2.5E-7,
@@ -165363,7 +165677,18 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
-    "supports_tool_choice": true
+    "supports_tool_choice": true,
+    "token_count_responses_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled"
+    ],
+    "token_count_thinking_framing": 23,
+    "token_count_thinking_on_by_default": true,
+    "token_count_thinking_switches": [
+      "reasoning.effort",
+      "reasoning.enabled",
+      "reasoning_effort"
+    ]
   },
   "zerogpu/glm-5.3-flash": {
     "cache_read_input_token_cost": 1.5E-8,
