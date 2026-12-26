@@ -144563,6 +144563,7 @@
   },
   "soniox/stt-rt-preview": {
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -144585,6 +144586,7 @@
     "deprecation_date": "2025-10-31",
     "deprecation_source": "https://docs.soniox.com/stt/models",
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -144608,6 +144610,7 @@
     "deprecation_date": "2026-02-28",
     "deprecation_source": "https://docs.soniox.com/stt/models",
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -144629,6 +144632,7 @@
   },
   "soniox/stt-rt-v3-preview": {
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -144651,6 +144655,7 @@
     "deprecation_date": "2026-06-30",
     "deprecation_source": "https://docs.soniox.com/stt/models",
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -144674,6 +144679,7 @@
     "deprecation_date": "2026-12-15",
     "deprecation_source": "https://docs.soniox.com/stt/models",
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
@@ -144695,6 +144701,7 @@
   },
   "soniox/stt-rt-v6": {
     "input_cost_per_second": 0.00003333,
+    "input_cost_per_token": 0.000004,
     "litellm_provider": "soniox",
     "metadata": {
       "calculation": "$0.12/3600 seconds = $0.00003333 per second",
