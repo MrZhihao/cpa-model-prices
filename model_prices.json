@@ -89287,6 +89287,23 @@
     "supports_tool_choice": true,
     "supports_vision": false
   },
+  "fireworks_ai/accounts/fireworks/routers/glm-5p4-spot": {
+    "cache_read_input_token_cost": 1.3E-7,
+    "input_cost_per_token": 7E-7,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 0.0000022,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "fireworks_ai/accounts/fireworks/routers/glm-fast-latest": {
     "cache_read_input_token_cost": 3.9E-7,
     "input_cost_per_token": 0.0000021,
@@ -104420,7 +104437,7 @@
     "cache_creation_input_audio_token_cost": 3E-7,
     "cache_read_input_token_cost": 3E-7,
     "cache_read_input_token_cost_batches": 1.5E-7,
-    "deprecation_date": "2027-01-20",
+    "deprecation_date": "2026-05-07",
     "deprecation_source": "https://developers.openai.com/api/docs/deprecations",
     "input_cost_per_audio_token": 0.00001,
     "input_cost_per_audio_token_batches": 3E-7,
@@ -130550,6 +130567,7 @@
     "max_input_tokens": 524288,
     "max_output_tokens": 262144,
     "mode": "chat",
+    "opencode_supports_thinking_content_parts": true,
     "output_cost_per_token": 0.00000209,
     "reasoning_effort_levels": [
       "none",
@@ -148051,13 +148069,13 @@
     "token_count_thinking_on_by_default": true
   },
   "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot": {
-    "cache_read_input_token_cost": 1.2E-9,
-    "input_cost_per_token": 6E-8,
+    "cache_read_input_token_cost": 1.5E-9,
+    "input_cost_per_token": 7.5E-8,
     "litellm_provider": "together_ai",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 2.4E-7,
+    "output_cost_per_token": 3E-7,
     "source": "https://api.together.ai/v1/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -161433,6 +161451,8 @@
   "vertex_ai/xai/grok-4.1-fast-non-reasoning": {
     "cache_read_input_token_cost": 5E-8,
     "cache_read_input_token_cost_batches": 2.5E-8,
+    "deprecation_date": "2026-08-20",
+    "deprecation_source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#July_08_2026",
     "input_cost_per_token": 2E-7,
     "input_cost_per_token_batches": 1E-7,
     "litellm_provider": "vertex_ai",
@@ -161453,6 +161473,8 @@
   "vertex_ai/xai/grok-4.1-fast-reasoning": {
     "cache_read_input_token_cost": 5E-8,
     "cache_read_input_token_cost_batches": 2.5E-8,
+    "deprecation_date": "2026-08-20",
+    "deprecation_source": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#July_08_2026",
     "input_cost_per_token": 2E-7,
     "input_cost_per_token_batches": 1E-7,
     "litellm_provider": "vertex_ai",
