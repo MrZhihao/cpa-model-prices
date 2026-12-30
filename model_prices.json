@@ -19806,7 +19806,9 @@
   "azure_ai/doc-intelligence/prebuilt-layout": {
     "litellm_provider": "azure_ai",
     "mode": "ocr",
+    "ocr_add_on_cost_per_page": 0.006,
     "ocr_cost_per_page": 0.01,
+    "ocr_query_fields_cost_per_page": 0.01,
     "source": "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/",
     "supported_endpoints": [
       "/v1/ocr"
@@ -19815,6 +19817,7 @@
   "azure_ai/doc-intelligence/prebuilt-read": {
     "litellm_provider": "azure_ai",
     "mode": "ocr",
+    "ocr_add_on_cost_per_page": 0.006,
     "ocr_cost_per_page": 0.0015,
     "source": "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/",
     "supported_endpoints": [
@@ -19869,8 +19872,10 @@
     "token_count_framing": 161,
     "token_count_responses_framing": 167,
     "token_count_responses_tool_framing": 183,
+    "token_count_tool_call_framing": 22,
     "token_count_tool_framing": 314,
-    "token_count_tool_template": "grok-4.1"
+    "token_count_tool_template": "grok-4.1",
+    "token_count_user_turn_framing": 3
   },
   "azure_ai/eu/grok-4-1-fast-reasoning": {
     "deprecation_date": "2027-05-19",
@@ -21377,8 +21382,10 @@
     "token_count_framing": 161,
     "token_count_responses_framing": 167,
     "token_count_responses_tool_framing": 183,
+    "token_count_tool_call_framing": 22,
     "token_count_tool_framing": 314,
-    "token_count_tool_template": "grok-4.1"
+    "token_count_tool_template": "grok-4.1",
+    "token_count_user_turn_framing": 3
   },
   "azure_ai/grok-4-1-fast-reasoning": {
     "deprecation_date": "2027-05-19",
@@ -21929,8 +21936,10 @@
     "token_count_framing": 161,
     "token_count_responses_framing": 167,
     "token_count_responses_tool_framing": 183,
+    "token_count_tool_call_framing": 22,
     "token_count_tool_framing": 314,
-    "token_count_tool_template": "grok-4.1"
+    "token_count_tool_template": "grok-4.1",
+    "token_count_user_turn_framing": 3
   },
   "azure_ai/us/grok-4-1-fast-reasoning": {
     "deprecation_date": "2027-05-19",
@@ -69447,9 +69456,13 @@
     "mode": "image_generation",
     "output_cost_per_image": 0.048,
     "output_cost_per_image_1.5K": 0.07,
+    "output_cost_per_image_1.5k": 0.07,
     "output_cost_per_image_1K": 0.048,
+    "output_cost_per_image_1k": 0.048,
     "output_cost_per_image_2K": 0.1,
+    "output_cost_per_image_2k": 0.1,
     "output_cost_per_image_4K": 0.607,
+    "output_cost_per_image_4k": 0.607,
     "source": "https://fal.ai/models/blackforestlabs/flux-3/edit-image",
     "supported_endpoints": [
       "/v1/images/edits",
@@ -69739,9 +69752,13 @@
     "mode": "image_generation",
     "output_cost_per_image": 0.048,
     "output_cost_per_image_1.5K": 0.07,
+    "output_cost_per_image_1.5k": 0.07,
     "output_cost_per_image_1K": 0.048,
+    "output_cost_per_image_1k": 0.048,
     "output_cost_per_image_2K": 0.1,
+    "output_cost_per_image_2k": 0.1,
     "output_cost_per_image_4K": 0.607,
+    "output_cost_per_image_4k": 0.607,
     "source": "https://fal.ai/models/blackforestlabs/flux-3/text-to-image",
     "supported_endpoints": [
       "/v1/images/generations"
@@ -100024,6 +100041,7 @@
     "supports_tool_choice": true
   },
   "global.amazon.ergo-1.0": {
+    "bedrock_converse_reasoning_signer": "amazon",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_stop_sequences": false
@@ -101486,6 +101504,7 @@
   },
   "global.openai.gpt-5.4": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
@@ -101529,6 +101548,7 @@
   },
   "global.openai.gpt-5.5": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
@@ -101572,6 +101592,7 @@
   },
   "global.openai.gpt-5.6-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101615,6 +101636,7 @@
   },
   "global.openai.gpt-5.6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101665,6 +101687,7 @@
   },
   "global.openai.gpt-5.6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101715,6 +101738,7 @@
   },
   "global.openai.gpt-5.6-terra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101765,6 +101789,7 @@
   },
   "global.openai.gpt-6-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101825,6 +101850,7 @@
   },
   "global.openai.gpt-6-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101872,6 +101898,7 @@
   },
   "global.openai.gpt-6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101924,6 +101951,7 @@
   },
   "global.openai.gpt-6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -101976,6 +102004,7 @@
   },
   "global.openai.gpt-6.1-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -102036,6 +102065,7 @@
   },
   "global.openai.gpt-6.1-terra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -102088,6 +102118,7 @@
   },
   "global.openai.gpt-6.2-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -102161,6 +102192,7 @@
   },
   "global.openai.gpt-6.2-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -102211,6 +102243,7 @@
   },
   "global.openai.gpt-6.2-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -102262,6 +102295,7 @@
   },
   "global.openai.gpt-6.3-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -102313,6 +102347,7 @@
   },
   "global.openai.gpt-daybreak-blue-5.6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_converse_tool_result_images": false,
@@ -102361,6 +102396,7 @@
   },
   "global.openai.gpt-daybreak-blue-6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_converse_tool_result_images": false,
@@ -102409,6 +102445,7 @@
   },
   "global.openai.gpt-daybreak-blue-6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_converse_tool_result_images": false,
@@ -102480,6 +102517,7 @@
   },
   "global.xai.grok-4.6": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "xai",
     "bedrock_provider_config": {
       "supports_regex_lookaround": false,
       "supports_runtime_chat_completions_response_format": true,
@@ -102519,6 +102557,7 @@
   },
   "global.xai.grok-4.7": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "xai",
     "bedrock_provider_config": {
       "supports_regex_lookaround": false,
       "supports_runtime_chat_completions_response_format": true,
@@ -112827,6 +112866,7 @@
   },
   "in.openai.gpt-5.6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "use_openai_responses_path": true
     },
@@ -112875,6 +112915,7 @@
   },
   "in.openai.gpt-5.6-terra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "use_openai_responses_path": true
     },
@@ -127038,6 +127079,7 @@
   },
   "openai.gpt-6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true
@@ -127083,6 +127125,7 @@
   },
   "openai.gpt-6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true
@@ -127128,6 +127171,7 @@
   },
   "openai.gpt-6.2-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true
@@ -127195,6 +127239,7 @@
   },
   "openai.gpt-6.2-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true
@@ -134389,7 +134434,8 @@
     "supports_web_search": true,
     "token_count_framing": 204,
     "token_count_tool_framing": 340,
-    "token_count_tool_template": "grok-4.3"
+    "token_count_tool_template": "grok-4.3",
+    "token_count_user_turn_framing": 19
   },
   "perplexity/xai/grok-4.5": {
     "cache_read_input_token_cost": 3E-7,
@@ -150141,6 +150187,7 @@
   },
   "us-gov.openai.gpt-5.4": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
@@ -150179,6 +150226,7 @@
   },
   "us-gov.openai.gpt-5.6-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -150221,6 +150269,7 @@
   },
   "us-gov.openai.gpt-5.6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -150271,6 +150320,7 @@
   },
   "us-gov.openai.gpt-5.6-terra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -150381,6 +150431,7 @@
   },
   "us-gov.xai.grok-4.6": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "xai",
     "bedrock_provider_config": {
       "supports_regex_lookaround": false,
       "supports_runtime_chat_completions_response_format": true,
@@ -150419,6 +150470,7 @@
   },
   "us-gov.xai.grok-4.7": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "xai",
     "bedrock_provider_config": {
       "supports_regex_lookaround": false,
       "supports_runtime_chat_completions_response_format": true,
@@ -150455,6 +150507,7 @@
     "token_count_tool_template": "grok-4.3"
   },
   "us.amazon.ergo-1.0": {
+    "bedrock_converse_reasoning_signer": "amazon",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_stop_sequences": false
@@ -152631,6 +152684,7 @@
   },
   "us.openai.gpt-5.4": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
@@ -152674,6 +152728,7 @@
   },
   "us.openai.gpt-5.5": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_chat_completions_minimal_reasoning_effort": true,
       "supports_converse_tool_result_images": false
@@ -152717,6 +152772,7 @@
   },
   "us.openai.gpt-5.6-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -152760,6 +152816,7 @@
   },
   "us.openai.gpt-5.6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -152810,6 +152867,7 @@
   },
   "us.openai.gpt-5.6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -152860,6 +152918,7 @@
   },
   "us.openai.gpt-5.6-terra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -152910,6 +152969,7 @@
   },
   "us.openai.gpt-6-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -152970,6 +153030,7 @@
   },
   "us.openai.gpt-6-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153017,6 +153078,7 @@
   },
   "us.openai.gpt-6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153069,6 +153131,7 @@
   },
   "us.openai.gpt-6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153121,6 +153184,7 @@
   },
   "us.openai.gpt-6.1-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153181,6 +153245,7 @@
   },
   "us.openai.gpt-6.1-terra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153233,6 +153298,7 @@
   },
   "us.openai.gpt-6.2-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153306,6 +153372,7 @@
   },
   "us.openai.gpt-6.2-cyber": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153356,6 +153423,7 @@
   },
   "us.openai.gpt-6.2-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153407,6 +153475,7 @@
   },
   "us.openai.gpt-6.3-astra": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_tool_result_images": false,
       "supports_openai_prompt_cache_breakpoint": true,
@@ -153458,6 +153527,7 @@
   },
   "us.openai.gpt-daybreak-blue-5.6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_converse_tool_result_images": false,
@@ -153506,6 +153576,7 @@
   },
   "us.openai.gpt-daybreak-blue-6-luna": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_converse_tool_result_images": false,
@@ -153554,6 +153625,7 @@
   },
   "us.openai.gpt-daybreak-blue-6-sol": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "oai",
     "bedrock_provider_config": {
       "supports_converse_reasoning_effort_block": true,
       "supports_converse_tool_result_images": false,
@@ -153805,6 +153877,7 @@
   },
   "us.xai.grok-4.6": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "xai",
     "bedrock_provider_config": {
       "supports_regex_lookaround": false,
       "supports_runtime_chat_completions_response_format": true,
@@ -153844,6 +153917,7 @@
   },
   "us.xai.grok-4.7": {
     "bedrock_converse_min_max_tokens": 16,
+    "bedrock_converse_reasoning_signer": "xai",
     "bedrock_provider_config": {
       "supports_regex_lookaround": false,
       "supports_runtime_chat_completions_response_format": true,
