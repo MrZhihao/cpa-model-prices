@@ -86470,6 +86470,18 @@
     "mode": "chat",
     "output_cost_per_token": 5E-7
   },
+  "fireworks_ai/accounts/fireworks/models/drex": {
+    "cache_read_input_token_cost": 7E-9,
+    "input_cost_per_token": 3.5E-8,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 262144,
+    "mode": "decisions",
+    "output_cost_per_token": 0.0,
+    "source": "https://fireworks.ai/models/fireworks/drex",
+    "supported_endpoints": [
+      "/v1/systemone"
+    ]
+  },
   "fireworks_ai/accounts/fireworks/models/ember-1": {
     "cache_read_input_token_cost": 3E-7,
     "cache_read_input_token_cost_priority": 3.75E-7,
@@ -89803,6 +89815,20 @@
     "max_input_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.000002125,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "fireworks_ai/accounts/fireworks/routers/muse-spark-open-ultrafast": {
+    "cache_read_input_token_cost": 3.75E-7,
+    "input_cost_per_token": 0.000003125,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 0.000010625,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
     "supports_function_calling": true,
     "supports_mid_conversation_system": true,
@@ -103677,6 +103703,37 @@
     "mode": "chat",
     "output_cost_per_token": 2.5E-7,
     "source": "https://ie-api.gmicloud.ai/v1/artifact/get_public_artifacts"
+  },
+  "gnani/evon-v3.5": {
+    "cache_read_input_token_cost": 4.301578E-8,
+    "comment": "Free and pay-as-you-go limits (https://docs.gnani.ai/api/LLM/limits): 64K combined context, 62K input and 16K output. Prices per million tokens are INR 14 input, INR 4 cached input and INR 55 output (https://app.gnani.ai/voice/pricing), converted using the ECB rates on 2026-12-02 (EUR 1 = INR 100.9490 = USD 1.0856).",
+    "input_cost_per_token": 1.5055523E-7,
+    "litellm_provider": "gnani",
+    "max_input_tokens": 63488,
+    "max_output_tokens": 16384,
+    "mode": "chat",
+    "output_cost_per_token": 5.9146698E-7,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high"
+    ],
+    "source": "https://docs.gnani.ai/api/LLM/chat-completions",
+    "supported_endpoints": [
+      "/v1/chat/completions",
+      "/v1/responses",
+      "/v1/messages"
+    ],
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_system_messages": true,
+    "supports_tool_choice": true,
+    "supports_web_search": true
   },
   "gnani/prisma-v2.5": {
     "litellm_provider": "gnani",
@@ -141270,6 +141327,12 @@
     "output_cost_per_image": 0.1,
     "source": "https://replicate.com/ideogram-ai/ideogram-v4-quality"
   },
+  "replicate/ideogram-ai/ideogram-v4-turbo": {
+    "litellm_provider": "replicate",
+    "mode": "image_generation",
+    "output_cost_per_image": 0.03,
+    "source": "https://replicate.com/ideogram-ai/ideogram-v4-turbo"
+  },
   "replicate/ideogram-ai/layerize": {
     "litellm_provider": "replicate",
     "mode": "image_generation",
@@ -142255,6 +142318,12 @@
     "output_cost_per_image": 0.3,
     "source": "https://replicate.com/recraft-ai/recraft-v4-pro-svg"
   },
+  "replicate/recraft-ai/recraft-v4-styles": {
+    "litellm_provider": "replicate",
+    "mode": "image_generation",
+    "output_cost_per_image": 0.035,
+    "source": "https://replicate.com/recraft-ai/recraft-v4-styles"
+  },
   "replicate/recraft-ai/recraft-v4-styles-pro": {
     "litellm_provider": "replicate",
     "mode": "image_generation",
@@ -142266,6 +142335,12 @@
     "mode": "image_generation",
     "output_cost_per_image": 0.12,
     "source": "https://replicate.com/recraft-ai/recraft-v4-styles-pro-svg"
+  },
+  "replicate/recraft-ai/recraft-v4-styles-svg": {
+    "litellm_provider": "replicate",
+    "mode": "image_generation",
+    "output_cost_per_image": 0.05,
+    "source": "https://replicate.com/recraft-ai/recraft-v4-styles-svg"
   },
   "replicate/recraft-ai/recraft-v4-svg": {
     "litellm_provider": "replicate",
