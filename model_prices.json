@@ -58622,22 +58622,35 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-2-5-flash-lite": {
-    "cache_creation_input_token_cost": 1.2502E-7,
-    "cache_read_input_audio_token_cost": 3.752E-8,
-    "cache_read_input_token_cost": 1.253E-8,
-    "input_cost_per_audio_token": 3.7499E-7,
-    "input_cost_per_image_token": 1.2502E-7,
-    "input_cost_per_token": 1.2502E-7,
+    "cache_creation_input_token_cost": 1.0002E-7,
+    "cache_read_input_audio_token_cost": 3.002E-8,
+    "cache_read_input_token_cost": 1.002E-8,
+    "input_cost_per_audio_token": 2.9999E-7,
+    "input_cost_per_image_token": 1.0002E-7,
+    "input_cost_per_token": 1.0002E-7,
     "input_dbu_cost_per_token": 0.000001786,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 5.0001E-7,
+    "output_cost_per_token": 4.0001E-7,
     "output_dbu_cost_per_token": 0.000007143,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 1.2502E-7,
+        "cache_read_input_audio_token_cost": 3.752E-8,
+        "cache_read_input_token_cost": 1.253E-8,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_audio_token": 3.7499E-7,
+        "input_cost_per_image_token": 1.2502E-7,
+        "input_cost_per_token": 1.2502E-7,
+        "output_cost_per_token": 5.0001E-7,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -58693,19 +58706,31 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-1-flash-image": {
-    "cache_creation_input_token_cost": 6.2503E-7,
-    "cache_read_input_token_cost": 6.2503E-7,
-    "input_cost_per_image_token": 6.2503E-7,
-    "input_cost_per_token": 6.2503E-7,
+    "cache_creation_input_token_cost": 5.0002E-7,
+    "cache_read_input_token_cost": 5.0002E-7,
+    "input_cost_per_image_token": 5.0002E-7,
+    "input_cost_per_token": 5.0002E-7,
     "litellm_provider": "databricks",
     "max_input_tokens": 131072,
     "max_output_tokens": 32768,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_image_token": 0.00007500003,
-    "output_cost_per_token": 0.00000374997,
+    "output_cost_per_image_token": 0.00006000002,
+    "output_cost_per_token": 0.00000299998,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.2503E-7,
+        "cache_read_input_token_cost": 6.2503E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_image_token": 6.2503E-7,
+        "input_cost_per_token": 6.2503E-7,
+        "output_cost_per_image_token": 0.00007500003,
+        "output_cost_per_token": 0.00000374997,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -58719,28 +58744,47 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-1-flash-lite": {
-    "cache_creation_input_token_cost": 3.1248E-7,
-    "cache_creation_input_token_cost_priority": 5.6252E-7,
-    "cache_read_input_audio_token_cost": 6.251E-8,
-    "cache_read_input_audio_token_cost_priority": 1.1249E-7,
-    "cache_read_input_token_cost": 3.122E-8,
-    "cache_read_input_token_cost_priority": 5.628E-8,
-    "input_cost_per_audio_token": 6.2503E-7,
-    "input_cost_per_audio_token_priority": 0.00000112497,
-    "input_cost_per_image_token": 3.1248E-7,
-    "input_cost_per_token": 3.1248E-7,
-    "input_cost_per_token_priority": 5.6252E-7,
+    "cache_creation_input_token_cost": 2.4998E-7,
+    "cache_creation_input_token_cost_priority": 4.5002E-7,
+    "cache_read_input_audio_token_cost": 5.001E-8,
+    "cache_read_input_audio_token_cost_priority": 8.999E-8,
+    "cache_read_input_token_cost": 2.498E-8,
+    "cache_read_input_token_cost_priority": 4.502E-8,
+    "input_cost_per_audio_token": 5.0002E-7,
+    "input_cost_per_audio_token_priority": 8.9998E-7,
+    "input_cost_per_image_token": 2.4998E-7,
+    "input_cost_per_token": 2.4998E-7,
+    "input_cost_per_token_priority": 4.5002E-7,
     "input_dbu_cost_per_token": 0.000004464,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation."
+      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000187502,
-    "output_cost_per_token_priority": 0.00000337498,
+    "output_cost_per_token": 0.00000150002,
+    "output_cost_per_token_priority": 0.00000269998,
     "output_dbu_cost_per_token": 0.000026786,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.1248E-7,
+        "cache_creation_input_token_cost_priority": 5.6252E-7,
+        "cache_read_input_audio_token_cost": 6.251E-8,
+        "cache_read_input_audio_token_cost_priority": 1.1249E-7,
+        "cache_read_input_token_cost": 3.122E-8,
+        "cache_read_input_token_cost_priority": 5.628E-8,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_audio_token": 6.2503E-7,
+        "input_cost_per_audio_token_priority": 0.00000112497,
+        "input_cost_per_image_token": 3.1248E-7,
+        "input_cost_per_token": 3.1248E-7,
+        "input_cost_per_token_priority": 5.6252E-7,
+        "output_cost_per_token": 0.00000187502,
+        "output_cost_per_token_priority": 0.00000337498,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -58759,21 +58803,33 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-1-flash-lite-image": {
-    "cache_creation_input_token_cost": 3.1248E-7,
-    "cache_read_input_token_cost": 3.1248E-7,
-    "input_cost_per_image_token": 3.1248E-7,
-    "input_cost_per_token": 3.1248E-7,
+    "cache_creation_input_token_cost": 2.4998E-7,
+    "cache_read_input_token_cost": 2.4998E-7,
+    "input_cost_per_image_token": 2.4998E-7,
+    "input_cost_per_token": 2.4998E-7,
     "input_dbu_cost_per_token": 0.000004464,
     "litellm_provider": "databricks",
     "max_input_tokens": 65536,
     "max_output_tokens": 4096,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_image_token": 0.00003749998,
-    "output_cost_per_token": 0.00000187502,
+    "output_cost_per_image_token": 0.00002999998,
+    "output_cost_per_token": 0.00000150002,
     "output_dbu_cost_per_token": 0.000026786,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.1248E-7,
+        "cache_read_input_token_cost": 3.1248E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_image_token": 3.1248E-7,
+        "input_cost_per_token": 3.1248E-7,
+        "output_cost_per_image_token": 0.00003749998,
+        "output_cost_per_token": 0.00000187502,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -58787,29 +58843,49 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-1-pro": {
-    "cache_creation_input_token_cost": 0.00000249998,
-    "cache_creation_input_token_cost_priority": 0.00000450002,
-    "cache_read_input_token_cost": 2.4997E-7,
-    "cache_read_input_token_cost_above_200k_tokens": 5.0001E-7,
-    "cache_read_input_token_cost_above_200k_tokens_priority": 8.9999E-7,
-    "cache_read_input_token_cost_priority": 4.5003E-7,
-    "input_cost_per_token": 0.00000249998,
-    "input_cost_per_token_above_200k_tokens": 0.00000500003,
-    "input_cost_per_token_above_200k_tokens_priority": 0.00000899997,
-    "input_cost_per_token_priority": 0.00000450002,
+    "cache_creation_input_token_cost": 0.00000199998,
+    "cache_creation_input_token_cost_priority": 0.00000360002,
+    "cache_read_input_token_cost": 1.9998E-7,
+    "cache_read_input_token_cost_above_200k_tokens": 4.0001E-7,
+    "cache_read_input_token_cost_above_200k_tokens_priority": 7.1999E-7,
+    "cache_read_input_token_cost_priority": 3.6002E-7,
+    "input_cost_per_token": 0.00000199998,
+    "input_cost_per_token_above_200k_tokens": 0.00000400002,
+    "input_cost_per_token_above_200k_tokens_priority": 0.00000719998,
+    "input_cost_per_token_priority": 0.00000360002,
     "input_dbu_cost_per_token": 0.000035714,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation."
+      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00001500002,
-    "output_cost_per_token_above_200k_tokens": 0.0000225,
-    "output_cost_per_token_above_200k_tokens_priority": 0.00004049997,
-    "output_cost_per_token_priority": 0.00002699998,
+    "output_cost_per_token": 0.00001200002,
+    "output_cost_per_token_above_200k_tokens": 0.00001800002,
+    "output_cost_per_token_above_200k_tokens_priority": 0.00003239998,
+    "output_cost_per_token_priority": 0.00002159998,
     "output_dbu_cost_per_token": 0.000214286,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000249998,
+        "cache_creation_input_token_cost_priority": 0.00000450002,
+        "cache_read_input_token_cost": 2.4997E-7,
+        "cache_read_input_token_cost_above_200k_tokens": 5.0001E-7,
+        "cache_read_input_token_cost_above_200k_tokens_priority": 8.9999E-7,
+        "cache_read_input_token_cost_priority": 4.5003E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000249998,
+        "input_cost_per_token_above_200k_tokens": 0.00000500003,
+        "input_cost_per_token_above_200k_tokens_priority": 0.00000899997,
+        "input_cost_per_token_priority": 0.00000450002,
+        "output_cost_per_token": 0.00001500002,
+        "output_cost_per_token_above_200k_tokens": 0.00002250003,
+        "output_cost_per_token_above_200k_tokens_priority": 0.00004049997,
+        "output_cost_per_token_priority": 0.00002699998,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -58829,23 +58905,37 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-5-flash": {
-    "cache_creation_input_token_cost": 0.00000187502,
-    "cache_creation_input_token_cost_priority": 0.00000337498,
-    "cache_read_input_token_cost": 1.8753E-7,
-    "cache_read_input_token_cost_priority": 3.3747E-7,
-    "input_cost_per_token": 0.00000187502,
-    "input_cost_per_token_priority": 0.00000337498,
+    "cache_creation_input_token_cost": 0.00000150002,
+    "cache_creation_input_token_cost_priority": 0.00000269998,
+    "cache_read_input_token_cost": 1.5002E-7,
+    "cache_read_input_token_cost_priority": 2.6998E-7,
+    "input_cost_per_token": 0.00000150002,
+    "input_cost_per_token_priority": 0.00000269998,
     "input_dbu_cost_per_token": 0.000026786,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00001124998,
-    "output_cost_per_token_priority": 0.00002025002,
+    "output_cost_per_token": 0.00000899998,
+    "output_cost_per_token_priority": 0.00001620002,
     "output_dbu_cost_per_token": 0.000160714,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000187502,
+        "cache_creation_input_token_cost_priority": 0.00000337498,
+        "cache_read_input_token_cost": 1.8753E-7,
+        "cache_read_input_token_cost_priority": 3.3747E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000187502,
+        "input_cost_per_token_priority": 0.00000337498,
+        "output_cost_per_token": 0.00001124998,
+        "output_cost_per_token_priority": 0.00002025002,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "supported_modalities": [
       "text",
@@ -58865,23 +58955,37 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-5-flash-lite": {
-    "cache_creation_input_token_cost": 3.7499E-7,
-    "cache_creation_input_token_cost_priority": 6.7501E-7,
-    "cache_read_input_token_cost": 3.752E-8,
-    "cache_read_input_token_cost_priority": 6.748E-8,
-    "input_cost_per_token": 3.7499E-7,
-    "input_cost_per_token_priority": 6.7501E-7,
+    "cache_creation_input_token_cost": 2.9999E-7,
+    "cache_creation_input_token_cost_priority": 5.4001E-7,
+    "cache_read_input_token_cost": 3.002E-8,
+    "cache_read_input_token_cost_priority": 5.398E-8,
+    "input_cost_per_token": 2.9999E-7,
+    "input_cost_per_token_priority": 5.4001E-7,
     "input_dbu_cost_per_token": 0.000005357,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000312501,
-    "output_cost_per_token_priority": 0.00000562499,
+    "output_cost_per_token": 0.00000250001,
+    "output_cost_per_token_priority": 0.00000449999,
     "output_dbu_cost_per_token": 0.000044643,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.7499E-7,
+        "cache_creation_input_token_cost_priority": 6.7501E-7,
+        "cache_read_input_token_cost": 3.752E-8,
+        "cache_read_input_token_cost_priority": 6.748E-8,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 3.7499E-7,
+        "input_cost_per_token_priority": 6.7501E-7,
+        "output_cost_per_token": 0.00000312501,
+        "output_cost_per_token_priority": 0.00000562499,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "supported_modalities": [
       "text",
@@ -59014,28 +59118,47 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-3-flash": {
-    "cache_creation_input_token_cost": 6.2503E-7,
-    "cache_creation_input_token_cost_priority": 0.00000112497,
-    "cache_read_input_audio_token_cost": 1.2502E-7,
-    "cache_read_input_audio_token_cost_priority": 2.2498E-7,
-    "cache_read_input_token_cost": 6.251E-8,
-    "cache_read_input_token_cost_priority": 1.1249E-7,
-    "input_cost_per_audio_token": 0.00000124999,
-    "input_cost_per_audio_token_priority": 0.00000225001,
-    "input_cost_per_image_token": 6.2503E-7,
-    "input_cost_per_token": 6.2503E-7,
-    "input_cost_per_token_priority": 0.00000112497,
+    "cache_creation_input_token_cost": 5.0002E-7,
+    "cache_creation_input_token_cost_priority": 8.9998E-7,
+    "cache_read_input_audio_token_cost": 1.0002E-7,
+    "cache_read_input_audio_token_cost_priority": 1.7998E-7,
+    "cache_read_input_token_cost": 5.001E-8,
+    "cache_read_input_token_cost_priority": 8.999E-8,
+    "input_cost_per_audio_token": 9.9999E-7,
+    "input_cost_per_audio_token_priority": 0.00000180001,
+    "input_cost_per_image_token": 5.0002E-7,
+    "input_cost_per_token": 5.0002E-7,
+    "input_cost_per_token_priority": 8.9998E-7,
     "input_dbu_cost_per_token": 0.000008929,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation."
+      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000374997,
-    "output_cost_per_token_priority": 0.00000675003,
+    "output_cost_per_token": 0.00000299998,
+    "output_cost_per_token_priority": 0.00000540002,
     "output_dbu_cost_per_token": 0.000053571,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.2503E-7,
+        "cache_creation_input_token_cost_priority": 0.00000112497,
+        "cache_read_input_audio_token_cost": 1.2502E-7,
+        "cache_read_input_audio_token_cost_priority": 2.2498E-7,
+        "cache_read_input_token_cost": 6.251E-8,
+        "cache_read_input_token_cost_priority": 1.1249E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.00000124999,
+        "input_cost_per_audio_token_priority": 0.00000225001,
+        "input_cost_per_image_token": 6.2503E-7,
+        "input_cost_per_token": 6.2503E-7,
+        "input_cost_per_token_priority": 0.00000112497,
+        "output_cost_per_token": 0.00000374997,
+        "output_cost_per_token_priority": 0.00000675003,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -59073,19 +59196,31 @@
     "supports_tool_choice": true
   },
   "databricks/databricks-gemini-3-pro-image": {
-    "cache_creation_input_token_cost": 0.00000249998,
-    "cache_read_input_token_cost": 0.00000249998,
-    "input_cost_per_image_token": 0.00000249998,
-    "input_cost_per_token": 0.00000249998,
+    "cache_creation_input_token_cost": 0.00000199998,
+    "cache_read_input_token_cost": 0.00000199998,
+    "input_cost_per_image_token": 0.00000199998,
+    "input_cost_per_token": 0.00000199998,
     "litellm_provider": "databricks",
     "max_input_tokens": 65536,
     "max_output_tokens": 32768,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_image_token": 0.00014999999,
-    "output_cost_per_token": 0.00001500002,
+    "output_cost_per_image_token": 0.00011999999,
+    "output_cost_per_token": 0.00001200002,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000249998,
+        "cache_read_input_token_cost": 0.00000249998,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_image_token": 0.00000249998,
+        "input_cost_per_token": 0.00000249998,
+        "output_cost_per_image_token": 0.00014999999,
+        "output_cost_per_token": 0.00001500002,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -59135,23 +59270,37 @@
     "supports_vision": true
   },
   "databricks/databricks-gemini-4-carbon": {
-    "cache_creation_input_token_cost": 0.00000500003,
-    "cache_creation_input_token_cost_priority": 0.00000899997,
-    "cache_read_input_token_cost": 2.4997E-7,
-    "cache_read_input_token_cost_priority": 4.5003E-7,
-    "input_cost_per_token": 0.00000500003,
-    "input_cost_per_token_priority": 0.00000899997,
+    "cache_creation_input_token_cost": 0.00000400002,
+    "cache_creation_input_token_cost_priority": 0.00000719998,
+    "cache_read_input_token_cost": 1.9998E-7,
+    "cache_read_input_token_cost_priority": 3.6002E-7,
+    "input_cost_per_token": 0.00000400002,
+    "input_cost_per_token_priority": 0.00000719998,
     "input_dbu_cost_per_token": 0.000071429,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The page lists no cache write rate, so cache writes bill at the input rate. Gemini 4 Carbon is available only through Unity Gateway with the model service name system.ai.gemini-4-carbon."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The page lists no cache write rate, so cache writes bill at the input rate. Gemini 4 Carbon is available only through Unity Gateway with the model service name system.ai.gemini-4-carbon. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00002500001,
-    "output_cost_per_token_priority": 0.00004499999,
+    "output_cost_per_token": 0.00002000001,
+    "output_cost_per_token_priority": 0.00003599999,
     "output_dbu_cost_per_token": 0.000357143,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000500003,
+        "cache_creation_input_token_cost_priority": 0.00000899997,
+        "cache_read_input_token_cost": 2.4997E-7,
+        "cache_read_input_token_cost_priority": 4.5003E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000500003,
+        "input_cost_per_token_priority": 0.00000899997,
+        "output_cost_per_token": 0.00002500001,
+        "output_cost_per_token_priority": 0.00004499999,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61236,19 +61385,31 @@
     "thinking_always_on": true
   },
   "databricks/system.ai.databricks-gemini-3-1-flash-image": {
-    "cache_creation_input_token_cost": 6.2503E-7,
-    "cache_read_input_token_cost": 6.2503E-7,
-    "input_cost_per_image_token": 6.2503E-7,
-    "input_cost_per_token": 6.2503E-7,
+    "cache_creation_input_token_cost": 5.0002E-7,
+    "cache_read_input_token_cost": 5.0002E-7,
+    "input_cost_per_image_token": 5.0002E-7,
+    "input_cost_per_token": 5.0002E-7,
     "litellm_provider": "databricks",
     "max_input_tokens": 131072,
     "max_output_tokens": 32768,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_image_token": 0.00007500003,
-    "output_cost_per_token": 0.00000374997,
+    "output_cost_per_image_token": 0.00006000002,
+    "output_cost_per_token": 0.00000299998,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.2503E-7,
+        "cache_read_input_token_cost": 6.2503E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_image_token": 6.2503E-7,
+        "input_cost_per_token": 6.2503E-7,
+        "output_cost_per_image_token": 0.00007500003,
+        "output_cost_per_token": 0.00000374997,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61262,19 +61423,31 @@
     "supports_vision": true
   },
   "databricks/system.ai.databricks-gemini-3-pro-image": {
-    "cache_creation_input_token_cost": 0.00000249998,
-    "cache_read_input_token_cost": 0.00000249998,
-    "input_cost_per_image_token": 0.00000249998,
-    "input_cost_per_token": 0.00000249998,
+    "cache_creation_input_token_cost": 0.00000199998,
+    "cache_read_input_token_cost": 0.00000199998,
+    "input_cost_per_image_token": 0.00000199998,
+    "input_cost_per_token": 0.00000199998,
     "litellm_provider": "databricks",
     "max_input_tokens": 65536,
     "max_output_tokens": 32768,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_image_token": 0.00014999999,
-    "output_cost_per_token": 0.00001500002,
+    "output_cost_per_image_token": 0.00011999999,
+    "output_cost_per_token": 0.00001200002,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000249998,
+        "cache_read_input_token_cost": 0.00000249998,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_image_token": 0.00000249998,
+        "input_cost_per_token": 0.00000249998,
+        "output_cost_per_image_token": 0.00014999999,
+        "output_cost_per_token": 0.00001500002,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61492,28 +61665,47 @@
     "token_count_framing": 97
   },
   "databricks/system.ai.gemini-3-1-flash-lite": {
-    "cache_creation_input_token_cost": 3.1248E-7,
-    "cache_creation_input_token_cost_priority": 5.6252E-7,
-    "cache_read_input_audio_token_cost": 6.251E-8,
-    "cache_read_input_audio_token_cost_priority": 1.1249E-7,
-    "cache_read_input_token_cost": 3.122E-8,
-    "cache_read_input_token_cost_priority": 5.628E-8,
-    "input_cost_per_audio_token": 6.2503E-7,
-    "input_cost_per_audio_token_priority": 0.00000112497,
-    "input_cost_per_image_token": 3.1248E-7,
-    "input_cost_per_token": 3.1248E-7,
-    "input_cost_per_token_priority": 5.6252E-7,
+    "cache_creation_input_token_cost": 2.4998E-7,
+    "cache_creation_input_token_cost_priority": 4.5002E-7,
+    "cache_read_input_audio_token_cost": 5.001E-8,
+    "cache_read_input_audio_token_cost_priority": 8.999E-8,
+    "cache_read_input_token_cost": 2.498E-8,
+    "cache_read_input_token_cost_priority": 4.502E-8,
+    "input_cost_per_audio_token": 5.0002E-7,
+    "input_cost_per_audio_token_priority": 8.9998E-7,
+    "input_cost_per_image_token": 2.4998E-7,
+    "input_cost_per_token": 2.4998E-7,
+    "input_cost_per_token_priority": 4.5002E-7,
     "input_dbu_cost_per_token": 0.000004464,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation."
+      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000187502,
-    "output_cost_per_token_priority": 0.00000337498,
+    "output_cost_per_token": 0.00000150002,
+    "output_cost_per_token_priority": 0.00000269998,
     "output_dbu_cost_per_token": 0.000026786,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.1248E-7,
+        "cache_creation_input_token_cost_priority": 5.6252E-7,
+        "cache_read_input_audio_token_cost": 6.251E-8,
+        "cache_read_input_audio_token_cost_priority": 1.1249E-7,
+        "cache_read_input_token_cost": 3.122E-8,
+        "cache_read_input_token_cost_priority": 5.628E-8,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_audio_token": 6.2503E-7,
+        "input_cost_per_audio_token_priority": 0.00000112497,
+        "input_cost_per_image_token": 3.1248E-7,
+        "input_cost_per_token": 3.1248E-7,
+        "input_cost_per_token_priority": 5.6252E-7,
+        "output_cost_per_token": 0.00000187502,
+        "output_cost_per_token_priority": 0.00000337498,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61532,29 +61724,49 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-3-1-pro": {
-    "cache_creation_input_token_cost": 0.00000249998,
-    "cache_creation_input_token_cost_priority": 0.00000450002,
-    "cache_read_input_token_cost": 2.4997E-7,
-    "cache_read_input_token_cost_above_200k_tokens": 5.0001E-7,
-    "cache_read_input_token_cost_above_200k_tokens_priority": 8.9999E-7,
-    "cache_read_input_token_cost_priority": 4.5003E-7,
-    "input_cost_per_token": 0.00000249998,
-    "input_cost_per_token_above_200k_tokens": 0.00000500003,
-    "input_cost_per_token_above_200k_tokens_priority": 0.00000899997,
-    "input_cost_per_token_priority": 0.00000450002,
+    "cache_creation_input_token_cost": 0.00000199998,
+    "cache_creation_input_token_cost_priority": 0.00000360002,
+    "cache_read_input_token_cost": 1.9998E-7,
+    "cache_read_input_token_cost_above_200k_tokens": 4.0001E-7,
+    "cache_read_input_token_cost_above_200k_tokens_priority": 7.1999E-7,
+    "cache_read_input_token_cost_priority": 3.6002E-7,
+    "input_cost_per_token": 0.00000199998,
+    "input_cost_per_token_above_200k_tokens": 0.00000400002,
+    "input_cost_per_token_above_200k_tokens_priority": 0.00000719998,
+    "input_cost_per_token_priority": 0.00000360002,
     "input_dbu_cost_per_token": 0.000035714,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation."
+      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00001500002,
-    "output_cost_per_token_above_200k_tokens": 0.0000225,
-    "output_cost_per_token_above_200k_tokens_priority": 0.00004049997,
-    "output_cost_per_token_priority": 0.00002699998,
+    "output_cost_per_token": 0.00001200002,
+    "output_cost_per_token_above_200k_tokens": 0.00001800002,
+    "output_cost_per_token_above_200k_tokens_priority": 0.00003239998,
+    "output_cost_per_token_priority": 0.00002159998,
     "output_dbu_cost_per_token": 0.000214286,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000249998,
+        "cache_creation_input_token_cost_priority": 0.00000450002,
+        "cache_read_input_token_cost": 2.4997E-7,
+        "cache_read_input_token_cost_above_200k_tokens": 5.0001E-7,
+        "cache_read_input_token_cost_above_200k_tokens_priority": 8.9999E-7,
+        "cache_read_input_token_cost_priority": 4.5003E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000249998,
+        "input_cost_per_token_above_200k_tokens": 0.00000500003,
+        "input_cost_per_token_above_200k_tokens_priority": 0.00000899997,
+        "input_cost_per_token_priority": 0.00000450002,
+        "output_cost_per_token": 0.00001500002,
+        "output_cost_per_token_above_200k_tokens": 0.00002250003,
+        "output_cost_per_token_above_200k_tokens_priority": 0.00004049997,
+        "output_cost_per_token_priority": 0.00002699998,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61574,23 +61786,37 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-3-5-flash": {
-    "cache_creation_input_token_cost": 0.00000187502,
-    "cache_creation_input_token_cost_priority": 0.00000337498,
-    "cache_read_input_token_cost": 1.8753E-7,
-    "cache_read_input_token_cost_priority": 3.3747E-7,
-    "input_cost_per_token": 0.00000187502,
-    "input_cost_per_token_priority": 0.00000337498,
+    "cache_creation_input_token_cost": 0.00000150002,
+    "cache_creation_input_token_cost_priority": 0.00000269998,
+    "cache_read_input_token_cost": 1.5002E-7,
+    "cache_read_input_token_cost_priority": 2.6998E-7,
+    "input_cost_per_token": 0.00000150002,
+    "input_cost_per_token_priority": 0.00000269998,
     "input_dbu_cost_per_token": 0.000026786,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00001124998,
-    "output_cost_per_token_priority": 0.00002025002,
+    "output_cost_per_token": 0.00000899998,
+    "output_cost_per_token_priority": 0.00001620002,
     "output_dbu_cost_per_token": 0.000160714,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000187502,
+        "cache_creation_input_token_cost_priority": 0.00000337498,
+        "cache_read_input_token_cost": 1.8753E-7,
+        "cache_read_input_token_cost_priority": 3.3747E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000187502,
+        "input_cost_per_token_priority": 0.00000337498,
+        "output_cost_per_token": 0.00001124998,
+        "output_cost_per_token_priority": 0.00002025002,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "supported_modalities": [
       "text",
@@ -61610,23 +61836,37 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-3-5-flash-lite": {
-    "cache_creation_input_token_cost": 3.7499E-7,
-    "cache_creation_input_token_cost_priority": 6.7501E-7,
-    "cache_read_input_token_cost": 3.752E-8,
-    "cache_read_input_token_cost_priority": 6.748E-8,
-    "input_cost_per_token": 3.7499E-7,
-    "input_cost_per_token_priority": 6.7501E-7,
+    "cache_creation_input_token_cost": 2.9999E-7,
+    "cache_creation_input_token_cost_priority": 5.4001E-7,
+    "cache_read_input_token_cost": 3.002E-8,
+    "cache_read_input_token_cost_priority": 5.398E-8,
+    "input_cost_per_token": 2.9999E-7,
+    "input_cost_per_token_priority": 5.4001E-7,
     "input_dbu_cost_per_token": 0.000005357,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000312501,
-    "output_cost_per_token_priority": 0.00000562499,
+    "output_cost_per_token": 0.00000250001,
+    "output_cost_per_token_priority": 0.00000449999,
     "output_dbu_cost_per_token": 0.000044643,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 3.7499E-7,
+        "cache_creation_input_token_cost_priority": 6.7501E-7,
+        "cache_read_input_token_cost": 3.752E-8,
+        "cache_read_input_token_cost_priority": 6.748E-8,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 3.7499E-7,
+        "input_cost_per_token_priority": 6.7501E-7,
+        "output_cost_per_token": 0.00000312501,
+        "output_cost_per_token_priority": 0.00000562499,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://docs.databricks.com/aws/en/machine-learning/foundation-model-apis/supported-models",
     "supported_modalities": [
       "text",
@@ -61719,28 +61959,47 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-3-flash": {
-    "cache_creation_input_token_cost": 6.2503E-7,
-    "cache_creation_input_token_cost_priority": 0.00000112497,
-    "cache_read_input_audio_token_cost": 1.2502E-7,
-    "cache_read_input_audio_token_cost_priority": 2.2498E-7,
-    "cache_read_input_token_cost": 6.251E-8,
-    "cache_read_input_token_cost_priority": 1.1249E-7,
-    "input_cost_per_audio_token": 0.00000124999,
-    "input_cost_per_audio_token_priority": 0.00000225001,
-    "input_cost_per_image_token": 6.2503E-7,
-    "input_cost_per_token": 6.2503E-7,
-    "input_cost_per_token_priority": 0.00000112497,
+    "cache_creation_input_token_cost": 5.0002E-7,
+    "cache_creation_input_token_cost_priority": 8.9998E-7,
+    "cache_read_input_audio_token_cost": 1.0002E-7,
+    "cache_read_input_audio_token_cost_priority": 1.7998E-7,
+    "cache_read_input_token_cost": 5.001E-8,
+    "cache_read_input_token_cost_priority": 8.999E-8,
+    "input_cost_per_audio_token": 9.9999E-7,
+    "input_cost_per_audio_token_priority": 0.00000180001,
+    "input_cost_per_image_token": 5.0002E-7,
+    "input_cost_per_token": 5.0002E-7,
+    "input_cost_per_token_priority": 8.9998E-7,
     "input_dbu_cost_per_token": 0.000008929,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation."
+      "notes": "Input/output cost per token is dbu cost * $0.070. Number provided for reference, '*_dbu_cost_per_token' used in actual calculation. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000374997,
-    "output_cost_per_token_priority": 0.00000675003,
+    "output_cost_per_token": 0.00000299998,
+    "output_cost_per_token_priority": 0.00000540002,
     "output_dbu_cost_per_token": 0.000053571,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 6.2503E-7,
+        "cache_creation_input_token_cost_priority": 0.00000112497,
+        "cache_read_input_audio_token_cost": 1.2502E-7,
+        "cache_read_input_audio_token_cost_priority": 2.2498E-7,
+        "cache_read_input_token_cost": 6.251E-8,
+        "cache_read_input_token_cost_priority": 1.1249E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_audio_token": 0.00000124999,
+        "input_cost_per_audio_token_priority": 0.00000225001,
+        "input_cost_per_image_token": 6.2503E-7,
+        "input_cost_per_token": 6.2503E-7,
+        "input_cost_per_token_priority": 0.00000112497,
+        "output_cost_per_token": 0.00000374997,
+        "output_cost_per_token_priority": 0.00000675003,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61759,23 +62018,37 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-4-carbon": {
-    "cache_creation_input_token_cost": 0.00000500003,
-    "cache_creation_input_token_cost_priority": 0.00000899997,
-    "cache_read_input_token_cost": 2.4997E-7,
-    "cache_read_input_token_cost_priority": 4.5003E-7,
-    "input_cost_per_token": 0.00000500003,
-    "input_cost_per_token_priority": 0.00000899997,
+    "cache_creation_input_token_cost": 0.00000400002,
+    "cache_creation_input_token_cost_priority": 0.00000719998,
+    "cache_read_input_token_cost": 1.9998E-7,
+    "cache_read_input_token_cost_priority": 3.6002E-7,
+    "input_cost_per_token": 0.00000400002,
+    "input_cost_per_token_priority": 0.00000719998,
     "input_dbu_cost_per_token": 0.000071429,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The page lists no cache write rate, so cache writes bill at the input rate. Gemini 4 Carbon is available only through Unity Gateway with the model service name system.ai.gemini-4-carbon."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The page lists no cache write rate, so cache writes bill at the input rate. Gemini 4 Carbon is available only through Unity Gateway with the model service name system.ai.gemini-4-carbon. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00002500001,
-    "output_cost_per_token_priority": 0.00004499999,
+    "output_cost_per_token": 0.00002000001,
+    "output_cost_per_token_priority": 0.00003599999,
     "output_dbu_cost_per_token": 0.000357143,
+    "scheduled_pricing": [
+      {
+        "cache_creation_input_token_cost": 0.00000500003,
+        "cache_creation_input_token_cost_priority": 0.00000899997,
+        "cache_read_input_token_cost": 2.4997E-7,
+        "cache_read_input_token_cost_priority": 4.5003E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000500003,
+        "input_cost_per_token_priority": 0.00000899997,
+        "output_cost_per_token": 0.00002500001,
+        "output_cost_per_token_priority": 0.00004499999,
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      }
+    ],
     "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving",
     "supported_modalities": [
       "text",
@@ -61795,28 +62068,40 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-4-hydrogen": {
-    "cache_creation_input_token_cost": 0.00000187502,
-    "cache_creation_input_token_cost_priority": 0.00000337498,
-    "cache_read_input_token_cost": 9.373E-8,
-    "cache_read_input_token_cost_priority": 1.6877E-7,
-    "input_cost_per_token": 0.00000187502,
-    "input_cost_per_token_priority": 0.00000337498,
+    "cache_creation_input_token_cost": 0.00000150002,
+    "cache_creation_input_token_cost_priority": 0.00000269998,
+    "cache_read_input_token_cost": 7.498E-8,
+    "cache_read_input_token_cost_priority": 1.3502E-7,
+    "input_cost_per_token": 0.00000150002,
+    "input_cost_per_token_priority": 0.00000269998,
     "input_dbu_cost_per_token": 0.000026786,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Hydrogen (33.482 DBU per 1M tokens, 60.268 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Hydrogen on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-hydrogen on a global endpoint, and Databricks accepts text, image, video, and audio inputs."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Hydrogen (33.482 DBU per 1M tokens, 60.268 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Hydrogen on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-hydrogen on a global endpoint, and Databricks accepts text, image, video, and audio inputs. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00000937503,
-    "output_cost_per_token_priority": 0.00001687497,
+    "output_cost_per_token": 0.00000750002,
+    "output_cost_per_token_priority": 0.00001349998,
     "output_dbu_cost_per_token": 0.000133929,
     "scheduled_pricing": [
       {
+        "cache_creation_input_token_cost": 0.00000187499,
+        "cache_creation_input_token_cost_priority": 0.00000337501,
+        "effective_at": "2027-01-12T08:00:00Z",
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      },
+      {
         "cache_creation_input_token_cost": 0.00000234374,
         "cache_creation_input_token_cost_priority": 0.00000421876,
-        "effective_at": "2027-01-12T08:00:00Z",
+        "cache_read_input_token_cost": 9.373E-8,
+        "cache_read_input_token_cost_priority": 1.6877E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000187502,
+        "input_cost_per_token_priority": 0.00000337498,
+        "output_cost_per_token": 0.00000937503,
+        "output_cost_per_token_priority": 0.00001687497,
         "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
       }
     ],
@@ -61837,28 +62122,40 @@
     "supports_vision": true
   },
   "databricks/system.ai.gemini-4-neon": {
-    "cache_creation_input_token_cost": 0.00000374997,
-    "cache_creation_input_token_cost_priority": 0.00000675003,
-    "cache_read_input_token_cost": 1.8753E-7,
-    "cache_read_input_token_cost_priority": 3.3747E-7,
-    "input_cost_per_token": 0.00000374997,
-    "input_cost_per_token_priority": 0.00000675003,
+    "cache_creation_input_token_cost": 0.00000299998,
+    "cache_creation_input_token_cost_priority": 0.00000540002,
+    "cache_read_input_token_cost": 1.5002E-7,
+    "cache_read_input_token_cost_priority": 2.6998E-7,
+    "input_cost_per_token": 0.00000299998,
+    "input_cost_per_token_priority": 0.00000540002,
     "input_dbu_cost_per_token": 0.000053571,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "metadata": {
-      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Neon (66.964 DBU per 1M tokens, 120.536 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Neon on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-neon."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields. The Databricks pricing page says cache write pricing for Gemini 4 Neon (66.964 DBU per 1M tokens, 120.536 Priority) is effective as of January 12, 2027, so until then cache writes bill at the input rate. Gemini 4 Neon on Databricks is available only through Unity Gateway with the model service name system.ai.gemini-4-neon. The dollar costs are 20% below the published DBU rates because the Databricks pricing page says the rates shown for this model do not include a promotional discount of 20% that expires on January 31, 2027. The regular rates in scheduled_pricing apply from February 1, 2027."
     },
     "mode": "chat",
-    "output_cost_per_token": 0.00001874999,
-    "output_cost_per_token_priority": 0.00003375001,
+    "output_cost_per_token": 0.00001499999,
+    "output_cost_per_token_priority": 0.00002700001,
     "output_dbu_cost_per_token": 0.000267857,
     "scheduled_pricing": [
       {
+        "cache_creation_input_token_cost": 0.00000374998,
+        "cache_creation_input_token_cost_priority": 0.00000675002,
+        "effective_at": "2027-01-12T08:00:00Z",
+        "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
+      },
+      {
         "cache_creation_input_token_cost": 0.00000468748,
         "cache_creation_input_token_cost_priority": 0.00000843752,
-        "effective_at": "2027-01-12T08:00:00Z",
+        "cache_read_input_token_cost": 1.8753E-7,
+        "cache_read_input_token_cost_priority": 3.3747E-7,
+        "effective_at": "2027-02-01T08:00:00Z",
+        "input_cost_per_token": 0.00000374997,
+        "input_cost_per_token_priority": 0.00000675003,
+        "output_cost_per_token": 0.00001874999,
+        "output_cost_per_token_priority": 0.00003375001,
         "source": "https://www.databricks.com/product/pricing/proprietary-foundation-model-serving"
       }
     ],
@@ -67109,7 +67406,7 @@
     "input_cost_per_token_above_32k_tokens": 0.00000125,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 202745,
-    "max_output_tokens": 128000,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000038,
     "output_cost_per_token_above_32k_tokens": 0.0000042,
@@ -67252,7 +67549,7 @@
     "input_cost_per_token": 9.5E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 262144,
-    "max_output_tokens": 16000,
+    "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.000004,
     "source": "https://empiriolabs.ai/models/kimi-k2-6",
@@ -67268,7 +67565,7 @@
     "input_cost_per_token": 9.5E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 262144,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.000004,
     "search_context_cost_per_query": {
@@ -67334,7 +67631,7 @@
     "input_cost_per_token": 0.000003,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.000015,
     "search_context_cost_per_query": {
@@ -67356,7 +67653,7 @@
     "input_cost_per_token": 0.000002,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 131072,
+    "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 0.00001,
     "source": "https://empiriolabs.ai/models/kimi-k3-1-pro",
@@ -67843,7 +68140,7 @@
     "input_cost_per_token_above_128k_tokens": 3.8E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 258048,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 0.00000135,
     "output_cost_per_token_above_128k_tokens": 0.000003,
@@ -67864,7 +68161,7 @@
     "input_cost_per_token_above_128k_tokens": 2.9E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 258048,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 0.000001,
     "output_cost_per_token_above_128k_tokens": 0.0000023,
@@ -67885,7 +68182,7 @@
     "input_cost_per_token_above_128k_tokens": 2.29E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 258048,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 4.59E-7,
     "output_cost_per_token_above_128k_tokens": 0.000001835,
@@ -67906,7 +68203,7 @@
     "input_cost_per_token_above_128k_tokens": 5.5E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 258048,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 0.0000015,
     "output_cost_per_token_above_128k_tokens": 0.0000033,
@@ -67958,7 +68255,7 @@
     "input_cost_per_token": 9E-8,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 995904,
-    "max_output_tokens": 32768,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 3.68E-7,
     "search_context_cost_per_query": {
@@ -68082,7 +68379,7 @@
     "input_cost_per_token": 5E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 229376,
-    "max_output_tokens": 64000,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "output_cost_per_token": 0.000003,
     "search_context_cost_per_query": {
@@ -68209,7 +68506,7 @@
     "input_cost_per_token_above_32k_tokens": 1E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 983616,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 1.3E-7,
     "output_cost_per_token_above_256k_tokens": 8E-7,
@@ -68237,7 +68534,7 @@
     "input_cost_per_token_above_32k_tokens": 9.2E-8,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 983616,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 1.2E-7,
     "output_cost_per_token_above_256k_tokens": 7.2E-7,
@@ -68261,7 +68558,7 @@
     "input_cost_per_token": 0.0000025,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 983616,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000075,
     "search_context_cost_per_query": {
@@ -68282,7 +68579,7 @@
     "input_cost_per_token": 0.00000185,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 983616,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000055,
     "search_context_cost_per_query": {
@@ -68305,7 +68602,7 @@
     "input_cost_per_token_above_256k_tokens": 0.0000012,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 983616,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000016,
     "output_cost_per_token_above_256k_tokens": 0.0000048,
@@ -68330,7 +68627,7 @@
     "input_cost_per_token_above_256k_tokens": 9.5E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 983616,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.00000125,
     "output_cost_per_token_above_256k_tokens": 0.00000375,
@@ -68520,7 +68817,7 @@
     "input_cost_per_token_above_128k_tokens": 0.0000011,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 229096,
-    "max_output_tokens": 128000,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000033,
     "output_cost_per_token_above_128k_tokens": 0.0000066,
@@ -68538,7 +68835,7 @@
     "input_cost_per_token_above_128k_tokens": 5.4E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 229096,
-    "max_output_tokens": 128000,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.00000215,
     "output_cost_per_token_above_128k_tokens": 0.0000043,
@@ -68558,7 +68855,7 @@
     "input_cost_per_token_above_128k_tokens": 2.2E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 229156,
-    "max_output_tokens": 128000,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 4.4E-7,
     "output_cost_per_token_above_128k_tokens": 8.8E-7,
@@ -68578,7 +68875,7 @@
     "input_cost_per_token_above_128k_tokens": 0.0000011,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 229096,
-    "max_output_tokens": 128000,
+    "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 0.0000033,
     "output_cost_per_token_above_128k_tokens": 0.0000066,
@@ -68595,7 +68892,7 @@
     "input_cost_per_token": 5.5E-7,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 229093,
-    "max_output_tokens": 65536,
+    "max_output_tokens": 262144,
     "mode": "chat",
     "output_cost_per_token": 0.00000275,
     "source": "https://empiriolabs.ai/models/seed-2-1-turbo",
@@ -126497,11 +126794,21 @@
   },
   "nvidia_nim/nvidia/nemotron-3.5-embed-1b": {
     "litellm_provider": "nvidia_nim",
-    "source": "https://integrate.api.nvidia.com/v1/models"
+    "mode": "embedding",
+    "output_vector_size": 2048,
+    "source": "https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b.md",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ]
   },
   "nvidia_nim/nvidia/nemotron-3.5-embed-8b": {
     "litellm_provider": "nvidia_nim",
-    "source": "https://integrate.api.nvidia.com/v1/models"
+    "mode": "embedding",
+    "output_vector_size": 4096,
+    "source": "https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b.md",
+    "supported_endpoints": [
+      "/v1/embeddings"
+    ]
   },
   "nvidia_nim/nvidia/nemotron-3.5-lightning-30b-a3b": {
     "litellm_provider": "nvidia_nim",
@@ -158697,13 +159004,13 @@
     "cache_read_input_token_cost_batches": 1E-7,
     "default_reasoning_effort": "medium",
     "input_cost_per_token": 0.000004,
-    "input_cost_per_token_batches": 0.0000025,
+    "input_cost_per_token_batches": 0.000002,
     "litellm_provider": "vertex_ai-anthropic_models",
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "output_cost_per_token": 0.00002,
-    "output_cost_per_token_batches": 0.0000125,
+    "output_cost_per_token_batches": 0.00001,
     "prompt_cache_min_tokens": 512,
     "regional_endpoint_uplift_multiplier": 1.1,
     "search_context_cost_per_query": {
@@ -158750,13 +159057,13 @@
     "cache_read_input_token_cost_batches": 1E-7,
     "default_reasoning_effort": "medium",
     "input_cost_per_token": 0.000004,
-    "input_cost_per_token_batches": 0.0000025,
+    "input_cost_per_token_batches": 0.000002,
     "litellm_provider": "vertex_ai-anthropic_models",
     "max_input_tokens": 1000000,
     "max_output_tokens": 128000,
     "mode": "chat",
     "output_cost_per_token": 0.00002,
-    "output_cost_per_token_batches": 0.0000125,
+    "output_cost_per_token_batches": 0.00001,
     "prompt_cache_min_tokens": 512,
     "regional_endpoint_uplift_multiplier": 1.1,
     "search_context_cost_per_query": {
