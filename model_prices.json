@@ -98083,12 +98083,12 @@
     "web_search_billing_unit": "per_query"
   },
   "gemini/gemini-3.7-flash": {
-    "cache_read_input_token_cost": 7.5E-8,
-    "cache_read_input_token_cost_batches": 3.75E-8,
-    "cache_read_input_token_cost_flex": 3.75E-8,
-    "cache_read_input_token_cost_priority": 1.35E-7,
+    "cache_read_input_token_cost": 1.5E-7,
+    "cache_read_input_token_cost_batches": 7.5E-8,
+    "cache_read_input_token_cost_flex": 7.5E-8,
+    "cache_read_input_token_cost_priority": 2.7E-7,
     "gemini_chat_model_config": {
-      "output_cost_per_reasoning_token": 0.00000375,
+      "output_cost_per_reasoning_token": 0.0000075,
       "requires_thought_signature": true,
       "supports_function_call_id": true,
       "supports_integer_enums": true,
@@ -98112,40 +98112,21 @@
     "gemini_uses_thinking_level": true,
     "gemini_uses_v1alpha_api": true,
     "google_maps_grounding_cost_per_query": 0.014,
-    "input_cost_per_token": 7.5E-7,
-    "input_cost_per_token_batches": 3.75E-7,
-    "input_cost_per_token_flex": 3.75E-7,
-    "input_cost_per_token_priority": 0.00000135,
+    "input_cost_per_token": 0.0000015,
+    "input_cost_per_token_batches": 7.5E-7,
+    "input_cost_per_token_flex": 7.5E-7,
+    "input_cost_per_token_priority": 0.0000027,
     "litellm_provider": "gemini",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_reasoning_token": 0.00000375,
-    "output_cost_per_token": 0.00000375,
-    "output_cost_per_token_batches": 0.000001875,
-    "output_cost_per_token_flex": 0.000001875,
-    "output_cost_per_token_priority": 0.00000675,
+    "output_cost_per_reasoning_token": 0.0000075,
+    "output_cost_per_token": 0.0000075,
+    "output_cost_per_token_batches": 0.00000375,
+    "output_cost_per_token_flex": 0.00000375,
+    "output_cost_per_token_priority": 0.0000135,
     "prompt_cache_min_tokens": 4096,
     "rpm": 2000,
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5E-7,
-        "cache_read_input_token_cost_batches": 7.5E-8,
-        "cache_read_input_token_cost_flex": 7.5E-8,
-        "cache_read_input_token_cost_priority": 2.7E-7,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_token": 0.0000015,
-        "input_cost_per_token_batches": 7.5E-7,
-        "input_cost_per_token_flex": 7.5E-7,
-        "input_cost_per_token_priority": 0.0000027,
-        "output_cost_per_reasoning_token": 0.0000075,
-        "output_cost_per_token": 0.0000075,
-        "output_cost_per_token_batches": 0.00000375,
-        "output_cost_per_token_flex": 0.00000375,
-        "output_cost_per_token_priority": 0.0000135,
-        "source": "https://ai.google.dev/gemini-api/docs/pricing"
-      }
-    ],
     "search_context_cost_per_query": {
       "search_context_size_high": 0.014,
       "search_context_size_low": 0.014,
@@ -130338,32 +130319,23 @@
     "supports_vision": true
   },
   "opencode/gemini-3.6-flash": {
-    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost": 1.5E-7,
     "cache_read_input_token_cost_batches": 3.75E-8,
-    "input_cost_per_audio_token": 7.5E-7,
+    "input_cost_per_audio_token": 0.0000015,
     "input_cost_per_audio_token_batches": 3.75E-7,
-    "input_cost_per_token": 7.5E-7,
+    "input_cost_per_token": 0.0000015,
     "input_cost_per_token_batches": 3.75E-7,
     "litellm_provider": "opencode",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 0.00000375,
+    "output_cost_per_token": 0.0000075,
     "output_cost_per_token_batches": 0.000001875,
     "reasoning_effort_levels": [
       "minimal",
       "low",
       "medium",
       "high"
-    ],
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5E-7,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_audio_token": 0.0000015,
-        "input_cost_per_token": 0.0000015,
-        "output_cost_per_token": 0.0000075
-      }
     ],
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
@@ -130384,27 +130356,18 @@
     "supports_vision": true
   },
   "opencode/gemini-3.7-flash": {
-    "cache_read_input_token_cost": 7.5E-8,
-    "input_cost_per_audio_token": 7.5E-7,
-    "input_cost_per_token": 7.5E-7,
+    "cache_read_input_token_cost": 1.5E-7,
+    "input_cost_per_audio_token": 0.0000015,
+    "input_cost_per_token": 0.0000015,
     "litellm_provider": "opencode",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 0.00000375,
+    "output_cost_per_token": 0.0000075,
     "reasoning_effort_levels": [
       "low",
       "medium",
       "high"
-    ],
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5E-7,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_audio_token": 0.0000015,
-        "input_cost_per_token": 0.0000015,
-        "output_cost_per_token": 0.0000075
-      }
     ],
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
@@ -130425,31 +130388,22 @@
     "supports_vision": true
   },
   "opencode/gemini-3.8-flash": {
-    "cache_read_input_token_cost": 7.5E-8,
+    "cache_read_input_token_cost": 1.5E-7,
     "cache_read_input_token_cost_batches": 3.75E-8,
-    "input_cost_per_audio_token": 7.5E-7,
+    "input_cost_per_audio_token": 0.0000015,
     "input_cost_per_audio_token_batches": 3.75E-7,
-    "input_cost_per_token": 7.5E-7,
+    "input_cost_per_token": 0.0000015,
     "input_cost_per_token_batches": 3.75E-7,
     "litellm_provider": "opencode",
     "max_input_tokens": 1048576,
     "max_output_tokens": 65536,
     "mode": "chat",
-    "output_cost_per_token": 0.00000375,
+    "output_cost_per_token": 0.0000075,
     "output_cost_per_token_batches": 0.000001875,
     "reasoning_effort_levels": [
       "low",
       "medium",
       "high"
-    ],
-    "scheduled_pricing": [
-      {
-        "cache_read_input_token_cost": 1.5E-7,
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_audio_token": 0.0000015,
-        "input_cost_per_token": 0.0000015,
-        "output_cost_per_token": 0.0000075
-      }
     ],
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
@@ -130470,21 +130424,13 @@
     "supports_vision": true
   },
   "opencode/gemini-3.8-flash-lite-tts": {
-    "input_cost_per_token": 5E-7,
+    "input_cost_per_token": 0.000001,
     "litellm_provider": "opencode",
     "max_input_tokens": 8192,
     "max_output_tokens": 16384,
     "mode": "audio_speech",
-    "output_cost_per_audio_token": 0.000006,
-    "output_cost_per_token": 0.000006,
-    "scheduled_pricing": [
-      {
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_token": 0.000001,
-        "output_cost_per_audio_token": 0.000012,
-        "output_cost_per_token": 0.000012
-      }
-    ],
+    "output_cost_per_audio_token": 0.000012,
+    "output_cost_per_token": 0.000012,
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
       "/v1/audio/speech"
@@ -130500,21 +130446,13 @@
     "supports_vision": false
   },
   "opencode/gemini-3.8-flash-tts": {
-    "input_cost_per_token": 5E-7,
+    "input_cost_per_token": 0.000001,
     "litellm_provider": "opencode",
     "max_input_tokens": 8192,
     "max_output_tokens": 16384,
     "mode": "audio_speech",
-    "output_cost_per_audio_token": 0.000009,
-    "output_cost_per_token": 0.000009,
-    "scheduled_pricing": [
-      {
-        "effective_at": "2027-01-01T08:00:00Z",
-        "input_cost_per_token": 0.000001,
-        "output_cost_per_audio_token": 0.000018,
-        "output_cost_per_token": 0.000018
-      }
-    ],
+    "output_cost_per_audio_token": 0.000018,
+    "output_cost_per_token": 0.000018,
     "source": "https://opencode.ai/inference/v1/models",
     "supported_endpoints": [
       "/v1/audio/speech"
